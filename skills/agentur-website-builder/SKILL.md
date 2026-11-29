@@ -4,7 +4,7 @@ description: Baut komplette Kundenwebsites mit Astro und Cloudflare Pages nach A
 license: Proprietär, That's it. Marketing / VFDESIGN LTD
 metadata:
   author: That's it. Marketing / Henneberg Webdesign
-  version: 2.27.0
+  version: 2.28.0
 ---
 
 # Agentur Website Builder
@@ -391,7 +391,7 @@ Schwesterskill.
 | `references/moodboard-und-stylescape.md` | Phase 2 und 3, vor dem Bau: Moodboard intern, Stylescape zur Abnahme der Richtung |
 | `references/kundenabstimmung.md` | Phase 2, 3 und 6: Rollen beim Kunden, Präsentation, Rückmeldungen einsortieren |
 | `references/aenderungsrunden-und-layoutschutz.md` | jede Änderung an einer gebauten Seite: Rückmeldungen bündeln, Auftrag mit Sektion und „bleibt", Prüfung danach, eigene Sitzung für Text und Leistung, Block für die Projekt-`CLAUDE.md` |
-| `references/tracking-einbauen.md` | sobald Tracking, Pixel, Conversions API oder GA4 erwähnt wird: Fragen, Trackingplan, Schritte, Abnahme, Vorlagen in `assets/tracking/` |
+| `references/tracking-einbauen.md` | sobald Tracking, Pixel, Conversions API oder GA4 erwähnt wird: Fragen, Trackingplan, Schritte, Abnahme, Vorlagen in `assets/tracking/`. Bei Funnelprojekten (mehrstufige Strecke, Quiz, Bewerbung, Terminstrecke, Landingpage mit hoher Hürde) zusätzlich `references/clarity-bei-funnels.md`: Microsoft Clarity vorschlagen, nur nach Einwilligung, mit Maskierung |
 | `references/slop-pruefung.md` | Phase 3 (Vermeideliste) und Phase 5 (Lauf, Schwellen, Ausnahmen mit Grund, Behebungsschleife) |
 | `references/brand-extraktion.md` | jeder Relaunch und jede Brandingübernahme per URL: Farben, Schriften, Logo der eigenen Bestandsseite messen |
 | `references/firecrawl-recherche.md` | eine bekannte, alte oder fremde Seite crawlen oder scrapen, für Relaunch-Inventar oder Design-Referenz |

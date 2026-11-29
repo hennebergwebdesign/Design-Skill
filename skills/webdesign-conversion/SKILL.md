@@ -4,7 +4,7 @@ description: "Regelwerk für conversion orientiertes Webdesign im DACH Raum. Nut
 license: MIT
 metadata:
   author: Henneberg Webdesign
-  version: 2.30.0
+  version: 2.31.0
 ---
 
 # Webdesign Conversion System

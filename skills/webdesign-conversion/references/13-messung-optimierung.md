@@ -39,7 +39,7 @@ monatlicher Anruf, irgendetwas.
 |---|---|---|
 | Google Analytics 4 | Sitzungen, Quellen, Conversions | ja |
 | Google Tag Manager | Auslieferung der Tags | ja (Consent Mode) |
-| Microsoft Clarity / Hotjar | Heatmaps, Sitzungsaufzeichnungen | ja |
+| Microsoft Clarity / Hotjar | Heatmaps, Sitzungsaufzeichnungen. Agenturstandard: Clarity bei Funnelprojekten, sonst nicht (`../../agentur-website-builder/references/clarity-bei-funnels.md`) | ja |
 | Google Search Console | Rankings, Klicks, Indexierung, Core Web Vitals | nein |
 | Plausible, Matomo (self-hosted, anonymisiert) | Grundzahlen | je nach Konfiguration ggf. nein |
 | Serverlogs | Fehler, Bots, Statuscodes | nein |

@@ -32,6 +32,7 @@ Gebündelt stellen, vor dem ersten Code. Jede Frage löst eine Entscheidung aus,
 | Besteht schon ein Consent Banner mit den Kategorien Statistik und Marketing? | sonst zuerst `consent-und-dienste.md`, Tracking ohne Banner wird nicht gebaut |
 | Soll eine Zählmeldung ohne Einwilligung gesendet werden? | **Entscheidung des Kunden**, mit Absatz in der Datenschutzerklärung und Rechtsprüfung. Standard: nein |
 | Wo werden Anfragen gespeichert (D1, Supabase, nur Mail)? Gibt es Spalten für die Herkunft? | ohne Speicher gibt es keine belastbare Herkunftszahl (Kapitel 56, Abschnitt 6) |
+| Ist das ein Funnelprojekt (Strecke mit mehr als einem Schritt)? | dann Microsoft Clarity vorschlagen, Ablauf in `clarity-bei-funnels.md`. Ohne Funnel nicht |
 | Wer pflegt Anzeigen und Konten nach der Übergabe? | der Agent ändert nie ein Werbekonto (Abschnitt 6) |
 
 ## 2. Trackingplan
