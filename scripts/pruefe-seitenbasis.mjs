@@ -25,6 +25,8 @@
     8. <img> ohne width und height und ohne aspect-ratio im style: Layoutsprung (CLS).
     9. Keine og:image, keine theme-color, kein Favicon (nicht auf noindex- und 404-Seiten).
    10. Link mit href="#", leerem href oder javascript: ohne Ziel: ein toter Button.
+   11. Eingabefeld oder Textfeld mit onpaste, das abbricht (return false, preventDefault):
+       das Einfuegen ist gesperrt, Passwortmanager und Codes scheitern (WCAG 3.3.8).
 
   WAS NICHT GEPRUEFT WIRD
   Titel, Beschreibung, h1 und Ueberschriftenebenen pruefe-geo.mjs. Kontrast pruefe-kontrast.mjs,
@@ -131,6 +133,11 @@ export function seiteBasisAnalysieren(html, datei = '') {
 
   const tot = tagsFinden(sauber, 'a').filter((t) => 'href' in t.a && (t.a.href.trim() === '' || t.a.href.trim() === '#' || /^javascript:\s*(void\(0\))?;?$/i.test(t.a.href.trim())));
   if (tot.length) w('toter-link', `${tot.length} Link${tot.length > 1 ? 's' : ''} ohne Ziel (href="#" oder leer)`, 'Ein Ziel setzen oder statt des Links einen <button> verwenden.');
+
+  // 11 Einfuegen blockiert: onpaste, das abbricht, an einem Eingabefeld (Passwortmanager, WCAG 3.3.8)
+  const gesperrt = [...tagsFinden(sauber, 'input'), ...tagsFinden(sauber, 'textarea')]
+    .filter((t) => /\bonpaste\b/i.test(Object.keys(t.a).join(' ')) && /return\s+false|preventDefault/i.test(t.a.onpaste || ''));
+  if (gesperrt.length) w('einfuegen-gesperrt', `${gesperrt.length} Feld${gesperrt.length > 1 ? 'er' : ''} blockier${gesperrt.length > 1 ? 'en' : 't'} das Einfügen (onpaste)`, 'onpaste entfernen. Passwortmanager und Bestätigungscodes brauchen Einfügen (formulare-und-resend.md, Fehlerführung).');
 
   return { fehler, warnungen };
 }

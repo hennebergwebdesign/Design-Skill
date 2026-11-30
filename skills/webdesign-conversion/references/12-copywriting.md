@@ -425,7 +425,7 @@ im Kriterium „Floskeln".
 | Selbstbeantwortete Frage | „Das Ergebnis? Drei Tage schneller." | „Drei Tage schneller." Die Frage weglassen |
 | Nachgeschobenes Anhängsel | „Alles aus einer Hand: Planung, Umsetzung, Betreuung, und vieles mehr." | Beim Wesentlichen aufhören |
 
-Weitere Muster (Bedeutungsaufblähung, Tiefsinn-Floskel, inszenierter Anlauf, Chatbot-Rest, Deutungsanhang, wiederholter Satzanfang) und der
+Weitere Muster (Bedeutungsaufblähung, Tiefsinn-Floskel, inszenierter Anlauf, Chatbot-Rest, Deutungsanhang, wiederholter Satzanfang, Selbstattest, Seitenerzählung) und der
 Ablauf beim Überarbeiten eines Modelltextes stehen in `51-text-entmaschinisieren.md`.
 
 **Eine Umformulierung mit Synonymen ersetzt nur ein Muster durch das nächste.** Wer „nicht X,

@@ -110,6 +110,10 @@ const SATZMUSTER = [
     tipp: 'Hülle des Chats entfernen, den Inhalt behalten. Dieser Rest ist das sicherste Zeichen für ungeprüften Modelltext und steht nie auf einer Kundenseite.' },
   { name: 'Deutungsanhang', re: /,\s+(?:was|womit|wodurch|und\s+damit)\s+[^.!?;]{5,90}\b(?:unterstreicht|verdeutlicht|widerspiegelt|spiegelt\s+wider|sicherstellt|gewährleistet|untermauert)\b/i,
     tipp: 'Die Tatsache stehen lassen, den angehängten Deutungssatz streichen: „Wir antworten innerhalb eines Tages" statt „…, was unseren Anspruch an Servicequalität unterstreicht".' },
+  { name: 'Selbstattest', re: /\b(?:ehrlich|aufrichtig|gewissenhaft|sorgfältig|sorgfaeltig)(?:e|er|es|en|em)?\s+(?:Beratung|Preise|Arbeit|Handwerk|Kommunikation|Antworten|Angebote|Leistungen|Worte|Zusammenarbeit)\b/i,
+    tipp: 'Eine Seite nennt sich nicht selbst ehrlich oder sorgfältig, das zeigt sie. Statt „ehrliche Beratung": die Angabe, die es belegt („Wir nennen den Preis vor dem Termin").' },
+  { name: 'Seitenerzählung', re: /(?:^|[.!?]\s+)(?:auf\s+dieser\s+seite\s+(?:finden|erfahren|erhalten)\s+sie|im\s+folgenden\s+(?:zeigen|stellen|erklären|erläutern)\s+wir|hier\s+(?:sind|finden\s+sie)\s+(?:drei|vier|fünf|\d+)\s+gründe|unten\s+finden\s+sie|wir\s+haben\s+(?:für\s+sie\s+)?(?:zusammengestellt|zusammengefasst))/i,
+    tipp: 'Die Seite erzählt nicht von sich selbst. Den Inhalt direkt sagen: „Drei Gründe für eine Dachsanierung vor dem Winter" statt „Hier sind drei Gründe …".' },
   { name: 'Runde Kundenzahl', re: /\b(?:\d{1,3}(?:[.\s]?000)+|[1-9]00)\s*\+?\s*(?:zufriedene|glückliche|glueckliche|begeisterte|happy)\s+[A-Za-zÄÖÜäöüß]+/i,
     tipp: 'Die runde Zahl mit „zufrieden" ist das Kennzeichen eines Platzhalters, der stehen blieb. Echte Zahl des Kunden mit Quelle und Stand, sonst [[FEHLT: Anzahl Kunden, Quelle]] (harte Grenze keine erfundenen Zahlen).' },
 ];

@@ -11,6 +11,7 @@ Dieses Kapitel regelt die technische Umsetzung im Agenturstack.
 - Serverroute
 - Honigtopf
 - Validierung
+- Fehlerführung
 - Turnstile
 - Rate Limit
 - Zustände im Frontend
@@ -97,6 +98,24 @@ Zum Einwilligungshäkchen: In
 Kontaktformular mit Mailversand über einen Auftragsverarbeiter ist genau das der Fall. Das
 Häkchen bleibt, unvorbelegt, mit Link auf die Datenschutzerklärung, und wird nicht als
 optionales Conversionelement behandelt.
+
+## Fehlerführung
+
+Stand der Quelle: ui-ux-pro-max 2.15.0 (30.11.2026), Zeilen 109 und 131 bis 139 der `ux-guidelines.csv`, dazu taste-skill 2.5.1, dort die Datei `system.md` im Ordner `references`, Abschnitt Formulare.
+Als Agenturstandard gesetzt. Grund: Ein Formular, das nach einem Fehler Eingaben löscht oder den Fokus verliert, kostet genau die Anfrage, für die die Seite gebaut ist.
+
+| Regel | Umsetzung | Grund |
+|---|---|---|
+| Fokus nach fehlgeschlagenem Absenden | das erste fehlerhafte Feld bekommt den Fokus, die Statuszeile (`role="status"`) nennt die Anzahl („2 Angaben fehlen") | Tastatur und Screenreader landen sonst am Seitenanfang |
+| Lange Formulare | ab etwa sechs Feldern zusätzlich eine Fehlerzusammenfassung am Formularanfang mit Verweisen auf die Felder, der Fokus geht auf ihre Überschrift. Die Fehler am Feld bleiben | die Zusammenfassung ersetzt das Feldsignal nicht, sie ergänzt es |
+| Eingaben bleiben erhalten | nach einem Fehler steht alles, was getippt wurde, wieder im Formular, auch bei einem Serverfehler. Ausnahme: Passwörter | eine verlorene Nachricht kommt nicht wieder |
+| Zeitpunkt der Prüfung | beim Absenden, danach pro Feld nach dem Verlassen. Nicht beim ersten Tastendruck | eine Fehlermeldung vor dem Ende der Eingabe ist falsch |
+| Fehler verschwindet bei Korrektur | ein Feld mit Fehler wird bei jeder Eingabe neu geprüft, die Meldung geht weg, sobald es stimmt | eine stehende Meldung zu einem behobenen Fehler wirkt wie ein neuer Fehler |
+| Meldung nennt Feld und Weg | „Schreiben Sie eine E-Mail Adresse mit @", nicht „Ungültige Eingabe" | der Besucher weiß sonst nicht, was zu tun ist |
+| Absenden nicht vorab sperren | der Knopf ist bedienbar und zeigt die Fehler; gesperrt ist er nur, während gesendet wird | ein toter Knopf sagt nicht, was fehlt |
+| Einfügen nie blockieren | kein `onpaste` mit Abbruch, auch nicht bei E-Mail Bestätigung, Passwort oder Code | Passwortmanager und Barrierefreiheit (WCAG 3.3.8) |
+| Nachsichtiges Format | vor der Prüfung bereinigen: Leerzeichen am Rand, Leerzeichen und Bindestriche in Telefonnummern, Postleitzahl ohne Zwang | strenge Formate verlieren Anfragen. Passt zu „nicht auf ein starres Format" oben |
+| Keine Doppeleingabe | eine Angabe nur einmal verlangen (WCAG 3.3.7) | |
 
 ## Turnstile
 

@@ -91,3 +91,19 @@ test('Startliste des Pakets 2026: Rundum-Sorglos und Game Changer', () => {
   assert.ok(meldet('Unser Rundum-Sorglos-Paket für Ihr Dach.', 'rundum-sorglos'));
   assert.ok(meldet('Ein echter Game Changer für Ihren Betrieb.', 'game changer'));
 });
+
+test('Selbstattest „ehrliche Beratung" wird gefunden', () => {
+  assert.ok(meldet('Bei uns gibt es ehrliche Beratung und sorgfältige Arbeit.', 'Selbstattest'));
+});
+
+test('Selbstattest: ein Adjektiv ohne das Selbstlob-Substantiv ist erlaubt', () => {
+  assert.ok(!meldet('Das Haus liegt in einer ruhigen Straße, die Ausführung war sorgfältig dokumentiert.', 'Selbstattest'));
+});
+
+test('Seitenerzählung „Auf dieser Seite finden Sie" wird gefunden', () => {
+  assert.ok(meldet('Auf dieser Seite finden Sie alles zu unseren Leistungen.', 'Seitenerzählung'));
+});
+
+test('Seitenerzählung: ein Satz über Gründe mit Inhalt ist erlaubt', () => {
+  assert.ok(!meldet('Drei Gründe sprechen für die Sanierung vor dem Winter: Frost, Feuchte, Heizkosten.', 'Seitenerzählung'));
+});

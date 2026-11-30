@@ -151,15 +151,18 @@ installiere web-quality-audit "web-quality-skills (addyosmani)" \
 installiere icon-set-generator "design-assets (jezweb)" \
   jezweb/claude-skills --skill icon-set-generator --agent claude-code || FEHLER=1
 
-# Taste Skill (Leonxlnx/taste-skill): destilliert in 26-geschmack-und-ki-tells.md,
-# 27-redesign-bestand.md und 28-ki-bildentwuerfe.md, bewusst NICHT voreingestellt. Die
-# Originale empfehlen Platzhalterfotos von picsum.photos, fremde Logos ueber ein CDN und
-# "organische" erfundene Zahlen, alles gegen die harten Grenzen. Mit beiden Regelwerken im
-# Kontext pendelt ein Modell genau an diesen Stellen. Auf ausdruecklichen Wunsch einzeln:
+# Taste Skill (Leonxlnx/taste-skill), Stand 2.5.1 vom 07.11.2026: destilliert in 26-geschmack-und-ki-tells.md,
+# 27-redesign-bestand.md, 28-ki-bildentwuerfe.md und seit 4.30 in 51-text-entmaschinisieren.md (4a),
+# bewusst NICHT voreingestellt. Der Zuschnitt hat sich seit Version 4.1 geaendert (laut CHANGELOG des
+# Repositories): es ist ein Skill (design-taste-frontend, die Umgestaltung ist eingebaut), die Bildskills
+# liegen in Leonxlnx/imagegen-skills, die klassischen Skills in Leonxlnx/taste-skill-classics,
+# full-output-enforcement ist entfernt. Die Fassung 2.5 baut aus einem eigenen Kit (Node 22+, Chrome) und
+# empfiehlt Platzhalterfotos aus Netzquellen (Unsplash, Wikimedia Commons), das steht gegen die harten
+# Grenzen dieses Skills (keine Stockbilder). Auf ausdruecklichen Wunsch einzeln:
 #   npx --yes skills add https://github.com/Leonxlnx/taste-skill --skill "design-taste-frontend" --agent claude-code
-#   npx --yes skills add https://github.com/Leonxlnx/taste-skill --skill "redesign-existing-projects" --agent claude-code
-#   npx --yes skills add https://github.com/Leonxlnx/taste-skill --skill "imagegen-frontend-web" --agent claude-code
-#   npx --yes skills add https://github.com/Leonxlnx/taste-skill --skill "full-output-enforcement" --agent claude-code
+#   npx --yes skills add https://github.com/Leonxlnx/imagegen-skills --skill "imagegen-frontend-web" --agent claude-code
+# Vorher lesen (arbeitsdisziplin.md, 9a): die Kopfzeile der SKILL.md enthaelt einen Stop Hook, der gate.mjs
+# sucht und startet, dazu scripts/ und photos.mjs. Nicht gelesen in 4.30, nur die Kopfzeile.
 
 # Version 4.21: sieben weitere Quellen sind destilliert (50 bis 54, arbeitsdisziplin.md,
 # browser-pruefung-mit-playwright-cli.md, zahlungen-umsetzung.md), bewusst NICHT voreingestellt.
@@ -218,10 +221,10 @@ echo "                              hundred-million-offers: Verknappung und Drin
 echo "                              als Werkzeug kollidieren mit der UWG-Regel in 12."
 echo "  awwwards-Stilskills         Stilgeneratoren. Bento- und Broken-Grids als"
 echo "                              Voreinstellung sind die naechste Schablonengeneration."
-echo "  taste-skill (Leonxlnx)      13 Skills, destilliert in 26, 27 und 28. Die Originale"
-echo "                              empfehlen picsum-Fotos, fremde Logos per CDN und"
-echo "                              erfundene krumme Zahlen, gegen die harten Grenzen."
-echo "                              Befehle auf Zuruf stehen oben im Skript."
+echo "  taste-skill (Leonxlnx)      Stand 2.5.1, ein Skill, destilliert in 26, 27, 28 und 51. Das"
+echo "                              Original empfiehlt Platzhalterfotos aus Netzquellen, gegen"
+echo "                              die harten Grenzen. Befehle auf Zuruf und Hinweise zur"
+echo "                              Vorabprüfung stehen oben im Skript."
 echo
 echo "  Version 4.21                scroll-craft, humanizer, agent-skills, stripe-best-practices,"
 echo "                              playwright-cli, hyperframes sind destilliert (Kapitel 50 bis 54,"

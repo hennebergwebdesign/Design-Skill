@@ -79,3 +79,10 @@ test('Tags in Kommentaren und Skripten werden nicht gezählt', () => {
   const k = '<!-- <img src="x.jpg"> --><script>const h = "<img src=y>";</script>';
   assert.deepEqual(regeln(seiteBasisAnalysieren(seite(k))), []);
 });
+
+test('gesperrtes Einfügen wird gemeldet, ein onpaste ohne Abbruch und normale Felder nicht', () => {
+  const gesperrt = seiteBasisAnalysieren(seite('<label for="p">Code</label><input id="p" onpaste="return false">'));
+  assert.deepEqual(gesperrt.warnungen.map((b) => b.regel), ['einfuegen-gesperrt']);
+  assert.deepEqual(regeln(seiteBasisAnalysieren(seite('<label for="p">Code</label><input id="p" onpaste="zaehle()">'))), []);
+  assert.deepEqual(regeln(seiteBasisAnalysieren(seite('<label for="p">Code</label><input id="p">'))), []);
+});

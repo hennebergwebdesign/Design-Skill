@@ -22,6 +22,7 @@ einen zweiten Durchgang durch ein anderes Modell und die Einsicht, dass ein Prü
 - 2\. Der Ablauf in vier Schritten
 - 3\. Stimme
 - 4\. Die Muster
+- 4a. Zweite Generation, Überkorrektur und was kein Tell ist
 - 5\. Was im Deutschen anders ist
 - 6\. Wann nicht eingreifen
 - 7\. Das Skript
@@ -151,6 +152,67 @@ Relevanz für Webseiten: Gilt für Rückmeldungen an den Kunden, Berichte (`qa-u
 Chat, kaum für Seitentexte. Gerade im Abschlussbericht beginnt die Entscheidung („Abnahmebereit bis auf drei Punkte"), die Diagnose
 folgt.
 
+## 4a. Zweite Generation, Überkorrektur und was kein Tell ist
+
+Stand der Quelle: taste-skill 2.5.1 (07.11.2026), Datei `copy-tells.md` im Ordner `references` der Quelle, vollständig gelesen, nichts wörtlich übernommen.
+Die deutschen Beispiele sind neu gebaut, nicht aus gezählten Seiten. Grund für den Abschnitt: Die erste Generation (Wortlisten wie „ganzheitlich")
+wird von neueren Modellen weitgehend vermieden. Die zweite Generation sieht aus wie gutes Schreiben und übersteht deshalb die Durchsicht.
+Ein einzelnes Muster beweist wenig, die Häufung auf einer Seite und die Wiederholung über Seiten sind das Signal.
+
+### Die Muster der zweiten Generation
+
+| Muster | Achten auf | Stattdessen | Prüfung |
+|---|---|---|---|
+| **Hausstimme** | dieselbe warme, trockene, leicht literarische Stimme bei jedem Kunden | ein Register je Kunde (`37-stilrichtung-nach-kundensprache.md`) | von Hand: Entwürfe verschiedener Kunden nebeneinanderlegen |
+| **Erfundene Spezifika** | „6:12 Uhr, aus dem Fenster von Zimmer 9", „Charge Nr. 047", „38 % weniger Nacharbeit" | nur Angaben aus dem Brief, sonst ein schlichterer Satz (harte Grenze, `35-autoritaet-im-text.md`) | `pruefe-platzhalter.mjs` zum Teil, sonst von Hand |
+| **Kennzahlenleiste** | drei oder vier Zahlen über Einwortetiketten unter dem Held | jede Zahl in dem Satz, den sie belegt; eine Leiste nur aus Fakten des Briefs (Preis, Öffnungszeit, Anzahl) | von Hand |
+| **Zwei Satzfragmente als Überschrift** | „Zwölf Zimmer. Drei Arten zu bleiben." | ein Name mit Aussage, ein Verb mit der Sache, ein ganzer Satz | `pruefe-geschmack.mjs` ab zwei Überschriften je Seite (`zwei-fragmente`) |
+| **Zahlenpaar als Überschrift** | „Vier Projekte, vier ganz verschiedene Aufgaben", „Drei Wege, ein Ziel" | sagen, was der Abschnitt enthält | `pruefe-geschmack.mjs` ab zwei je Seite (`zahlenpaar`) |
+| **Selbstattest** | „ehrliche Beratung", „sorgfältige Arbeit", „aufrichtige Preise" | die Angabe, die es belegt („Wir nennen den Preis vor dem Termin") | `deslop-check.mjs` (Selbstattest) |
+| **Trockener Schlusssatz** | „Mehr gibt es dazu nicht." am Ende fast jedes Absatzes | auf einer Information enden, der Humor wandert in den Mikrotext | von Hand |
+| **Abschluss im Fuß** | „Gebaut in Hamm, gebrannt bei 1.260 Grad." statt der Rechtszeile | im Fuß nur Impressum, Datenschutz, Adresse, Jahr | von Hand |
+| **Namensmetapher bis zum Überdruss** | eine Marke „Glut", die jeden Abschnitt „entfacht" | einmal oder gar nicht | von Hand |
+| **Ursprungsschablone** | „2012 fanden A und B eine alte Werkstatt und behielten ein Detail" | die echte Geschichte aus dem Brief, ohne Brief keine Geschichtssektion | von Hand, siehe `26-geschmack-und-ki-tells.md` |
+| **Geschliffene Kundenstimmen** | immer drei, jede eine Miniatur mit Zahl und Pointe | nur wörtliche Stimmen mit Freigabe, sonst keine (harte Grenze) | `pruefe-platzhalter.mjs` zum Teil |
+| **Immer dieselben Namen** | dieselben Vornamen und Firmennamen quer über Entwürfe | Namen nur aus dem Brief, sonst `[[FEHLT: Name]]` | von Hand: Entwürfe vergleichen |
+| **Abschnittsschablone** | Kicker, Claim, Einleitung, drei Karten in jeder Sektion; „Kundenstimmen" über Zitaten; Schrittnummern bei parallelen Leistungen; „Beliebtester Tarif" in der Mitte | Form aus den Fragen des Lesers (`57-erstentwurf-kern.md`, Regeln 2 und 4) | `pruefe-geschmack.mjs` zum Teil (Kicker, Nummern) |
+| **Antwortversprechen** | „Antwort innerhalb von 24 Stunden" auf Seite nach Seite | eines, aus dem Brief, überall gleich formuliert | von Hand |
+| **„Seit [Jahr]" überall** | in Kopf, Held, Über uns und Fuß | einmal, dort, wo es zählt | von Hand |
+| **Beweiszahlen ohne Quelle** | „98 % zufrieden", „über 500 Projekte", rund und glatt | nur Zahlen des Briefs, mit Einheit, im Satz | `deslop-check.mjs` (Runde Kundenzahl) zum Teil |
+| **Gleichmaß** | jede Karte gleich lang, jeder Absatz derselbe Bogen | Worte dort, wo der Brief am meisten weiß; ein Abschnitt darf lang sein, einer zwei Zeilen | von Hand |
+| **Ungeschriebener Mikrotext** | handgeschliffener Held über einer Standardfehlermeldung und einem Standarddank | beides im Register des Kunden schreiben (`formulare-und-resend.md`) | von Hand |
+| **Seitenerzählung** | „Auf dieser Seite finden Sie", „Im Folgenden zeigen wir", „Hier sind drei Gründe" | den Inhalt direkt sagen | `deslop-check.mjs` (Seitenerzählung) |
+| **Veraltetes Jahr** | Copyright ein Jahr zurück | aktuelles Jahr oder ein Bereich bis heute | `pruefe-aktualitaet.mjs` |
+
+### Überkorrektur: was die Regeln selbst erzeugen
+
+Grund: Wer ein Muster verbietet, ohne die Gegenbewegung zu nennen, bekommt das nächstliegende Ersatzmuster. Jede Regel dieses Kapitels braucht deshalb eine Richtung, nicht nur ein Verbot.
+
+| Regel | Gewohnheit, die sie erzeugt | Gegenmittel |
+|---|---|---|
+| keine Gedankenstriche | Kommaketten, nur noch Punkte | Doppelpunkt, Klammer oder Semikolon dort, wo sie natürlich sind. Der Strich bleibt verboten |
+| keine Kontrastfigur | „statt", „anstelle von", „ohne die", „und nicht" | alle zusammen zählen, die positive Tatsache allein sagen |
+| keine Hype-Wörter | ruhige Wörter: ehrlich, ruhig, verlässlich, sorgfältig | eine Tatsache statt jedes Adjektivs |
+| keine Dreierlisten | alles in Paaren | so viele Glieder, wie es Dinge gibt |
+| konkret sein | erfundene Zahlen und Anekdoten | der Brief, sonst ein schlichterer Satz |
+| kurze Sätze | Stakkato | ein Satz je Abschnitt darf lang sein |
+| stark enden | Moral oder Pointe unter jedem Absatz | auf einer Information enden |
+| Persönlichkeit zeigen | ein Witz in jedem Abschnitt | Humor sparsam, im Mikrotext |
+| Längen variieren | ein riesiger und ein winziger Abschnitt auf jeder Seite | die Länge folgt dem Material |
+| dasselbe Regelpaket für jede Seite | eine neue Einheitsstimme | Gleichklang über mehrere Kundenseiten prüfen |
+
+### Was kein Tell ist
+
+Grund: Ein Prüfer, der alles meldet, wird abgeschaltet. Diese Fälle bleiben stehen.
+
+* einwandfreie Grammatik, schlichtes „ist" und „hat", „um zu", ein Übergangswort für sich
+* die Schreibweise der Hausschrift des Kunden
+* „ohne Anmeldung", wenn es stimmt
+* ein enger Superlativ, den der Brief belegt
+* ein Kehrvers mit Absicht und eine Liste mit drei Gliedern, wenn es drei Dinge gibt
+* Text, den der Kunde selbst geschrieben hat (meldet das Skript ein Wort daraus, steht die Ausnahme mit dem Brief als Grund)
+* Überzeugen auf einer Verkaufsseite: Überzeugung ist das Genre, der Test ist, ob der Text auf Fakten steht
+
 ## 5. Was im Deutschen anders ist
 
 | Punkt der Quelle | Im Deutschen | Entscheidung |
@@ -278,6 +340,7 @@ wird als menschlich verkauft.
 * Die deutschen Wörter und Wendungen in Abschnitt 4 und im Skript sind eine eigene Zusammenstellung. Sie sind gegen Testsätze, nicht gegen
   echte Kundentexte geprüft. „Meilenstein" und „Gerne!" stehen im Alltag berechtigt in Texten; der Treffer ist ein Hinweis.
 * Der Wiederholte Satzanfang meldet auch bewusste Wiederholung (Wir-Sätze auf einer Über-uns-Seite).
+* Abschnitt 4a: Die Muster stammen aus englischen Modelltexten (taste-skill 2.5.1, Stand 07.11.2026), die deutschen Beispiele sind neu gebaut. Ob sie im Deutschen so häufig sind, ist nicht gezählt. `Selbstattest`, `Seitenerzählung`, `zwei-fragmente` und `zahlenpaar` sind nur gegen Testsätze geprüft, nicht gegen echte Kundenseiten. Die Schwelle „ab zwei Überschriften je Seite" ist eine Setzung in Anlehnung an die Quelle, nicht gemessen. Von der Quelle gelesen: `copy-tells.md` ganz, nicht gelesen: `copy-voice.md` (nur die Gliederung), `copy-moves.md`, `copy-registers.md`, `scripts/copy-lint.mjs`.
 * Die Muster stammen aus englischem Material über Wikipedia. Wie viele davon im Deutschen tatsächlich häufiger vorkommen, wurde nicht gezählt.
 * Die Unterscheidung „Gruppe A: ein Fund genügt" folgt der Quelle und wurde nicht an deutschen Texten bestätigt.
 * Der Zweitdurchgang nach Abschnitt 7a ist mit keinem zweiten Modell gelaufen. Die Vorlage ist eine Übertragung der Anweisung von SlopMonster (`prompts/cleanse.txt`) ins Deutsche, nicht geprüft; ob ein Modell die Trennzeile verlässlich ausgibt, ist offen. Die Quelle sagt selbst, ihr Prüfwert beweise keine Klarheit; ob ein zweites Modell Kundentexte besser macht als eine sorgfältige Endlesung, ist ungemessen.

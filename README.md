@@ -149,7 +149,7 @@ skills/
 │  │  ├─ 48-richtung-varianten-und-subtraktion.md  Richtungen mit Preiszeile, Subtraktionsrunde, Fehlermodi nach dem Bau, Prüfer ohne Vorwissen
 │  │  ├─ 49-geschichte-im-text.md  acht Erzählprinzipien mit Probe: erster Satz, Lage, Wortbilder, Job je Zeile, Gegner, Zuckerguss, Spiegel
 │  │  ├─ 50-scroll-erlebnis-grammatik-und-gefuehl.md  acht Seitengrammatiken, Gefühlskurve mit einem Gipfel, Signaturbewegung, Fingerabdruck-Register, Tiefe im Held
-│  │  ├─ 51-text-entmaschinisieren.md  KI-Muster in Gruppen, Ablauf in vier Schritten, Stimme, wann nicht eingreifen
+│  │  ├─ 51-text-entmaschinisieren.md  KI-Muster in Gruppen, zweite Generation und Überkorrektur, Ablauf in vier Schritten, Stimme, wann nicht eingreifen
 │  │  ├─ 52-sicherheit-der-kundenseite.md  Vertrauensgrenzen, Geheimnisse, Formulare, Inhaltsrichtlinie, Lieferkette, Tiefenscan
 │  │  ├─ 53-zahlungen-mit-stripe.md  Weg wählen, Webhook und Erfüllung, Button-Lösung, Widerruf, Steuer, Testplan
 │  │  └─ 54-video-aus-html-mit-hyperframes.md  Ablauf mit Toren, Vertrag einer Komposition, Marke, Optimierung, Prüfung
@@ -206,7 +206,7 @@ scripts/
 ├─ pruefe-kontrast.mjs              Kontrastwerte der Rollen-Tokens, mit --paare freie Paare
 ├─ pruefe-platzhalter.mjs           [[FEHLT]], data-copy-vorschlag, ausgelassener Code
 ├─ pruefe-breakpoints.mjs           acht Größen, Überlauf, Touchziele, Schriftgröße, CLS
-├─ pruefe-geschmack.mjs             Kicker-Quote, Laufbänder, CTA-Texte, messbare KI-Tells, Logoleiste aus Text
+├─ pruefe-geschmack.mjs             Kicker-Quote, Laufbänder, CTA-Texte, messbare KI-Tells, Logoleiste aus Text, Überschriften nach Schablone
 ├─ pruefe-motion.mjs                transition: all, scale(0), ease-in, Dauer über 300 ms, Reduzierung
 ├─ pruefe-geo.mjs                   KI-Crawler in der robots.txt, Text im HTML, Gliederung, JSON-LD, Bild ohne alt
 ├─ pruefe-aktualitaet.mjs           Copyright-Jahr, Stand-Angaben, Jahr im Titel
@@ -436,7 +436,7 @@ node --test 'scripts/tests/*.test.mjs'
 ```
 
 Eingebauter Testrunner von Node, keine Abhängigkeit, kein `package.json`. Die Anführungszeichen
-sind nötig, die Verzeichnisform greift nicht. 346 Tests (einer davon läuft nur mit `SLOP_ECHT`): alle erlaubten und alle verbotenen
+sind nötig, die Verzeichnisform greift nicht. 387 Tests (einer davon läuft nur mit `SLOP_ECHT`): alle erlaubten und alle verbotenen
 Zustandsübergänge, die Sperre gegen den Abruf ohne Freigabe, robots.txt, die Rückfallstufen,
 die Grenzenliste, das Konfidenzmodell, die Ähnlichkeitseinstufung, die Musterprüfung und die
 Trennung von Projekt- und globalem Wissen, die Geschmacksprüfung mit je einem Fall, der

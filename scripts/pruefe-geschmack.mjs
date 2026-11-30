@@ -53,7 +53,12 @@
   Je Quelldatei, gezaehlt:
    20. backdrop-filter an vier oder mehr Stellen einer Datei. Glas gehoert auf fixierte oder
        sticky Elemente (26-geschmack-und-ki-tells.md, Abschnitt 9), nicht auf jede Karte. WARNUNG.
-  8 bis 20 sind WARNUNGEN. 12, 13, 16 und 19 entfallen, wenn der Wert in marke.json steht:
+  Je gebauter Seite, zweite Generation der Textmuster (51-text-entmaschinisieren.md, Abschnitt 4a):
+   21. Zwei oder mehr Ueberschriften h1 bis h3 aus zwei kurzen Satzfragmenten ("Zwoelf Zimmer.
+       Drei Arten zu bleiben."). Eine ist erlaubt, ab zwei ist es die Schablone. WARNUNG.
+   22. Zwei oder mehr Zahlenpaar-Ueberschriften ("Vier Projekte, vier ganz verschiedene
+       Aufgaben", "Drei Wege, ein Ziel"). WARNUNG.
+  8 bis 22 sind WARNUNGEN. 12, 13, 16 und 19 entfallen, wenn der Wert in marke.json steht:
   dann ist er eine Markenentscheidung, keine Voreinstellung.
 
   WAS NICHT GEPRUEFT WIRD
@@ -110,6 +115,20 @@ function klassenVon(tag) {
   const m = tag.match(/\bclass(?:Name)?\s*=\s*["']([^"']*)["']/i);
   return m ? m[1].split(/\s+/).filter(Boolean) : [];
 }
+
+/* Ueberschriften nach Schablone (Regeln 21 und 22). Abkuerzungen vorher raus, damit "z. B." und
+   "Nr. 5" keinen Satz zerlegen. */
+const ABKUERZUNG = /\b(?:z|u|d|o|s|v|bzw|ca|inkl|zzgl|ggf|evtl|usw|etc|nr|str|tel|dr|prof)\.\s*(?:[a-zäöü]\.\s*)?/gi;
+function zweiFragmentUeberschrift(text) {
+  const teile = text.replace(ABKUERZUNG, 'X ').trim().split(/(?<=[.!?])\s+/);
+  if (teile.length !== 2 || !/[.!?]$/.test(teile[0])) return false;
+  return teile.every((teil) => {
+    const woerter = teil.replace(/[.!?]+$/, '').split(/\s+/).filter(Boolean).length;
+    return woerter >= 1 && woerter <= 6;
+  });
+}
+const ZAHLWORT = '(?:zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn|zwölf|\\d{1,2})';
+const ZAHLENPAAR = new RegExp(`^(${ZAHLWORT})\\s+[^,.!?]{2,40},\\s+(?:\\1|ein|eine|einen|einem|einer|nur\\s+ein\\w*)\\s`, 'i');
 
 function textVon(html) {
   return html.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
@@ -417,6 +436,25 @@ export function seiteAnalysieren(roh, kontext = {}) {
       regel: 'mehrere-primaer',
       meldung: `${anzahl} Primärbuttons in Sektion ${sektion}`,
       tipp: 'Genau ein Primär-CTA je Sektion. Zwei gleich starke Aufrufe schwächen beide, der zweite wird zur Sekundäraktion.',
+    });
+  }
+
+  // 21 und 22 Ueberschriften nach Schablone, erst ab zwei je Seite
+  const ueberschriften = [...html.matchAll(/<h([1-3])\b[^>]*>([\s\S]*?)<\/h\1>/gi)].map((m) => textVon(m[2]).trim()).filter(Boolean);
+  const zweiFragmente = ueberschriften.filter(zweiFragmentUeberschrift);
+  if (zweiFragmente.length >= 2) {
+    warnungen.push({
+      regel: 'zwei-fragmente',
+      meldung: `${zweiFragmente.length} Überschriften aus zwei Satzfragmenten: ${zweiFragmente.slice(0, 3).map((u) => `„${u}“`).join(', ')}`,
+      tipp: 'Eine ist ein Stilmittel, mehrere sind die Schablone (51-text-entmaschinisieren.md, 4a). Andere Form: ein Name mit Aussage, ein Verb mit der Sache, ein ganzer Satz.',
+    });
+  }
+  const zahlenpaare = ueberschriften.filter((u) => ZAHLENPAAR.test(u));
+  if (zahlenpaare.length >= 2) {
+    warnungen.push({
+      regel: 'zahlenpaar',
+      meldung: `${zahlenpaare.length} Zahlenpaar-Überschriften: ${zahlenpaare.slice(0, 3).map((u) => `„${u}“`).join(', ')}`,
+      tipp: 'Sagen, was der Abschnitt enthält, statt eine Zahl zu spiegeln (51-text-entmaschinisieren.md, 4a).',
     });
   }
 

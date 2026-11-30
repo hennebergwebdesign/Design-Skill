@@ -4,7 +4,7 @@ description: "Regelwerk für conversion orientiertes Webdesign im DACH Raum. Nut
 license: MIT
 metadata:
   author: Henneberg Webdesign
-  version: 2.30.0
+  version: 2.31.0
 ---
 
 # Webdesign Conversion System
@@ -219,7 +219,7 @@ node --test 'scripts/tests/*.test.mjs'                            # Tests der Sk
 `deslop-check.mjs` prüft fünf Kriterien: Floskeln (dazu die Satzmuster Kontrastfigur,
 Verneinungsreihe, selbstbeantwortete Frage, Stakkato und runde Kundenzahl), Nominalstil, leere Superlative, fehlende
 Belege und die Dreierfigur; seit `51-text-entmaschinisieren.md` auch Bedeutungsaufblähung, Tiefsinn-Floskel, inszenierter
-Anlauf, Chatbot-Rest, Deutungsanhang und wiederholter Satzanfang. Er gilt für **eigene** Textvorschläge. Gelieferte Kundentexte
+Anlauf, Chatbot-Rest, Deutungsanhang, wiederholter Satzanfang, Selbstattest und Seitenerzählung. Er gilt für **eigene** Textvorschläge. Gelieferte Kundentexte
 werden nicht geprüft und nicht umgeschrieben.
 
 ## Sieben Fehler, die Geld kosten

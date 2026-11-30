@@ -253,3 +253,32 @@ test('Glas an vier Stellen ist eine Warnung, auf der Kopfleiste allein nicht', (
   assert.ok(regeln(quelleAnalysieren(vier)).includes('glasflaechen'));
   assert.ok(!regeln(quelleAnalysieren('.kopf { position: sticky; backdrop-filter: blur(8px); }')).includes('glasflaechen'));
 });
+
+// ------------------------------------------------------------------ Überschriften nach Schablone
+
+const ueberschriften = (...liste) => seite(sektion(liste.map((u) => `<h2>${u}</h2>`).join('')));
+
+test('zwei Überschriften aus zwei Satzfragmenten melden zwei-fragmente', () => {
+  const { warnungen } = seiteAnalysieren(ueberschriften('Zwölf Zimmer. Drei Arten zu bleiben.', 'Wer wir sind. Was wir tun.'));
+  assert.ok(regeln(warnungen).includes('zwei-fragmente'));
+});
+
+test('eine einzelne Zwei-Fragment-Überschrift ist erlaubt', () => {
+  const { warnungen } = seiteAnalysieren(ueberschriften('Zwölf Zimmer. Drei Arten zu bleiben.', 'Wir sanieren Dächer in Hamm'));
+  assert.ok(!regeln(warnungen).includes('zwei-fragmente'));
+});
+
+test('ein Doppelpunkt oder eine Abkürzung macht keine Zwei-Fragment-Überschrift', () => {
+  const { warnungen } = seiteAnalysieren(ueberschriften('Preise: Was ein Dach kostet', 'Mo. bis Fr. von 8 bis 17 Uhr erreichbar'));
+  assert.ok(!regeln(warnungen).includes('zwei-fragmente'));
+});
+
+test('zwei Zahlenpaar-Überschriften melden zahlenpaar', () => {
+  const { warnungen } = seiteAnalysieren(ueberschriften('Vier Projekte, vier ganz verschiedene Aufgaben', 'Drei Wege, ein Ziel'));
+  assert.ok(regeln(warnungen).includes('zahlenpaar'));
+});
+
+test('eine Überschrift mit Zahl und Komma ohne Spiegelung ist erlaubt', () => {
+  const { warnungen } = seiteAnalysieren(ueberschriften('Drei Gründe, die für uns sprechen', 'Fünf Minuten, dann steht das Angebot'));
+  assert.ok(!regeln(warnungen).includes('zahlenpaar'));
+});

@@ -297,7 +297,7 @@ gelesen habe.
 | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | Präsentationen sind kein Websitebau |
 | Playwright / `webapp-testing` | Breakpoints und Screenshots sind über `pruefe-breakpoints.mjs` abgedeckt, ein Ablauf für Formular und Consent steht als Hinweis in `qa-und-abnahme.md`. Der Skill selbst wurde nicht gelesen |
 | Owl-Listener (63 Designerskills), Julian Oczkowski (Design-Prozess), Composio, Accesslint, Figma-Implement-Design | nur aus einer Aufstellung bekannt, nicht gelesen. Anforderungsabfrage vor dem Code steht schon in Phase 0 und 1 des Bauablaufs, Kontrast prüft `pruefe-kontrast.mjs`. Figma-Anbindung hat die Agentur über den Figma-Connector |
-| taste-skill: `minimalist-ui`, `industrial-brutalist-ui`, `high-end-visual-design`, `gpt-taste`, `stitch-design-taste`; `ui-ux-pro-max`: seit 4.1 nicht neu abgeglichen | Stilrichtungen stehen bereits als Taxonomie in `assets/musterbibliothek/taxonomie.json`. Ein erneuter Abgleich der beiden Repositories mit dem Stand von 4.1 wurde **nicht** gemacht, nur deren Repositoryübersicht gesehen |
+| taste-skill: `minimalist-ui`, `industrial-brutalist-ui`, `high-end-visual-design`, `gpt-taste`, `stitch-design-taste`; `ui-ux-pro-max`: seit Version 4.30 abgeglichen, siehe Abschnitt „Abgleich vom 30.11.2026“ | Stilrichtungen stehen bereits als Taxonomie in `assets/musterbibliothek/taxonomie.json`. Die genannten Einzelskills von taste-skill liegen laut dessen CHANGELOG (2.1.3) nicht mehr im Repository, sondern in `Leonxlnx/taste-skill-classics`; sie wurden nicht gelesen |
 
 ### In Version 4.5 zusätzlich eingeflossen
 
@@ -664,3 +664,37 @@ Auf Wunsch des Inhabers geprüft, **nur die Repositoryseiten gelesen, kein Quell
 | [drona23/claude-token-efficient](https://github.com/drona23/claude-token-efficient) | MIT | Grundsätze laut Beschreibung, eigene Fassung als `assets/token/CLAUDE-global.md` | die `CLAUDE.md` des Repositories (Abruf nicht freigegeben), Profile |
 
 **Nicht übernommen, mit Grund:** Agent Reach als Voreinstellung (Anleitung wird vom Agenten ausgeführt und nicht gelesen, Cookie Import aus Chrome, Namensfalle auf PyPI). Das 20-Aufrufe-Profil von claude-token-efficient (kann Prüfschleifen bremsen). Die Einsparungsangaben aus Fremdtests sind nicht nachgemessen.
+
+## Abgleich vom 30.11.2026 (Version 4.30)
+
+Auf Wunsch des Inhabers: die beiden Quellen, die seit Version 4.1 nicht neu abgeglichen waren. Gelesen aus flachen Klonen in getrennten Ordnern, **nichts ausgeführt**, kein Skript der Quellen gestartet.
+
+| Quelle | Lizenz und Stand | Gelesen | Nicht gelesen |
+|---|---|---|---|
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | MIT, © 2026 Leonxlnx (Kopf der `LICENSE`), Version 2.5.1 vom 07.11.2026, Commit `952435f` vom 27.11.2026. Eingearbeitet war Stand 23.09.2026 (`c184364`) | `CHANGELOG.md` bis 2.1.0, `SKILL.md` bis Zeile 140 (Kopfzeile, Hausregeln, Abschnitte 1 bis 3), `references/gate.md` bis Zeile 70, `references/copy-tells.md` ganz, `references/copy-voice.md` nur die Gliederung, `references/system.md` Zeilen 168 bis 212 (Formulare, Zugang) | `scripts/` (`gate.mjs`, `consistency.mjs`, `copy-lint.mjs`, `photos.mjs`, `start.mjs`), `assets/`, `library/`, `sections.md`, `motion.md`, `photos.md`, `layout-v4.md`, `perf.md`, `tests/` |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT, © 2024 Next Level Builder (Kopf der `LICENSE`), `skill.json` Version 2.15.0, Commit `8dcc92c` vom 30.11.2026 | `skill.json`, `LICENSE`, Verzeichnisliste, `ux-guidelines.csv` (141 Zeilen, davon die für Websites geltenden mit Anlass und Empfehlung, die Beschreibungen nur gekürzt) | `styles.csv`, `colors.csv`, `typography.csv`, `landing.csv`, `motion.csv`, `react-performance.csv`, `stacks/`, `scripts/`, `cli/`, `SECURITY.md` |
+
+Die Zeilen 1 bis 98 der `ux-guidelines.csv` sind nur **stichprobenhaft** gegen vorhandene Kapitel gelegt (Suchbegriffe), nicht Zeile für Zeile.
+
+**Eingeflossen, nichts wörtlich:**
+
+| Aus | Was | Wohin |
+|---|---|---|
+| taste-skill, `copy-tells.md` | zweite Generation der Textmuster, Tabelle der Überkorrektur, Liste „Was kein Tell ist" | `51-text-entmaschinisieren.md` Abschnitt 4a; Muster `Selbstattest` und `Seitenerzählung` in `deslop-check.mjs`; Regeln `zwei-fragmente` und `zahlenpaar` in `pruefe-geschmack.mjs` |
+| taste-skill, `system.md` Formulare | Fokus auf das erste fehlerhafte Feld, Statuszeile mit Anzahl, Eingaben bleiben nach einem Fehler | `formulare-und-resend.md`, Abschnitt Fehlerführung |
+| ui-ux-pro-max, Zeilen 99 bis 109 | WCAG 2.2: Fokus nicht verdeckt, Ziehbewegungen, Zielgröße, Konsistente Hilfe, Doppeleingabe, Anmeldung, automatisch Wechselndes | `04-barrierefreiheit-bfsg.md`, Unterabschnitt „Ergänzungen aus WCAG 2.2“ |
+| ui-ux-pro-max, Zeilen 109 und 131 bis 139 | Fehlerzusammenfassung, Zeitpunkt der Prüfung, Fehler verschwindet bei Korrektur, Absenden nicht vorab sperren, Einfügen nie blockieren, nachsichtiges Format | `formulare-und-resend.md`, Abschnitt Fehlerführung; Regel `einfuegen-gesperrt` in `pruefe-seitenbasis.mjs` |
+| taste-skill, Zuschnitt seit 2.1 | ein Skill statt dreizehn, Bildskills und klassische Skills in eigenen Repositories | Hinweise und Befehle in `scripts/install-quellskills.sh` (die alten Befehle für `redesign-existing-projects`, `imagegen-frontend-web` am alten Ort und `full-output-enforcement` liefen ins Leere) |
+
+**Nicht übernommen, mit Grund:**
+
+| Teil | Grund |
+|---|---|
+| Platzhalterfotos aus Netzquellen (`photos.mjs`, Unsplash, Wikimedia Commons) | harte Grenze: Bilder des Kunden oder `[[FEHLT: Bild …]]` (`26-geschmack-und-ki-tells.md` Abschnitt 11, `57-erstentwurf-kern.md` Regel 17) |
+| Hausregel 9 (Adressen ohne Hausnummer, Kontakte auf `.example`) | gilt für Demoseiten. Eine Kundenseite braucht die vollständige Anschrift im Impressum |
+| Hausregel 1 (keine Unterschrift unter irgendeinem Bild) | in Kapitel 26 ist die Zier-Unterschrift ein Tell, ein echter Fotonachweis bleibt erlaubt |
+| Effekte und Szenen nur für Technikseiten, Pflicht zu einem „Moment" je Seite | Bewegung steuern die Kapitel 09, 18, 30, 41 und 50. Ein zweites Regelwerk an derselben Stelle lässt das Modell pendeln |
+| Der Abschlusstest als Stop Hook mit Runden (`gate.mjs`) und seine Browserprüfungen (Leerfläche, Überlappung am Telefon, Tippziele, Tab Lauf) | nicht gelesen und nicht erprobt. Als offener Punkt eingetragen |
+| ui-ux-pro-max: Stile, Paletten, Schriftpaarungen | nicht gelesen. Die Entscheidung aus 4.25 bleibt (Stilnamen wie Glassmorphism sind Tells) |
+| ui-ux-pro-max: Zeilen zu Eingabemethoden (IME), ungesicherten Änderungen, Sammelaktionen, Chips | betreffen Oberflächen von Anwendungen, nicht Kundenseiten |
+

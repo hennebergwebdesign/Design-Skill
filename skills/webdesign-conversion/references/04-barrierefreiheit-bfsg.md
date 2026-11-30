@@ -170,6 +170,24 @@ Dazu gehören:
   neben Inhalt steht, braucht Pause, Stopp oder Ausblenden (WCAG 2.2.2).
 - **Zeitbegrenzungen** vermeiden, sonst verlängerbar machen.
 
+### Ergänzungen aus WCAG 2.2
+
+Stand der Quelle: ui-ux-pro-max 2.15.0 (30.11.2026), `ux-guidelines.csv`, die Zeilen zu den neuen Kriterien (99 bis 109). Als Agenturstandard gesetzt.
+Ob das BFSG über EN 301 549 diese Kriterien verbindlich macht, hängt von der Fassung der Norm ab und ist hier **nicht geprüft**.
+Grund für die Aufnahme: Die Kriterien kosten beim Bau fast nichts und fallen sonst regelmäßig durch, weil sie neu sind.
+
+| Kriterium | Stufe | Regel | So prüfen |
+|---|---|---|---|
+| Fokus nicht verdeckt (2.4.11) | AA | Ein fokussiertes Element liegt nie unter der fixierten Kopfzeile, der Cookie Leiste oder der Leiste am unteren Rand. `scroll-padding-top` mindestens so hoch wie alles Fixierte zusammen. Dauerhafte Overlays sind schließbar | mit Tab durch die Seite bei 1440 und bei 390 Pixel |
+| Ziehbewegungen (2.5.7) | AA | Vergleichsregler, Karten, Sortierung und Schieberegler haben Knöpfe oder Tippen zusätzlich zum Ziehen, und sie funktionieren per Tastatur | Regler ohne Maus bedienen |
+| Zielgröße (2.5.8) | AA | mindestens 24 mal 24 CSS Pixel oder genug Abstand. Der Agenturstandard bleibt 44 Pixel für Berührung, 24 ist die Untergrenze der Norm | Messung im Browser |
+| Konsistente Hilfe (3.2.6) | A | Telefon, WhatsApp und Kontakt stehen auf jeder Seite an derselben Stelle (Kopf oder Fuß), in derselben Reihenfolge | zwei Seiten nebeneinanderlegen |
+| Keine Doppeleingabe (3.3.7) | A | Eine Angabe, die im selben Vorgang schon gemacht wurde, wird übernommen oder zur Auswahl angeboten. Die E-Mail Adresse wird nicht zweimal abgefragt | Formular durchgehen |
+| Anmeldung (3.3.8) | AA | Passwortmanager und Einfügen sind erlaubt, Rätsel oder Abtippen von Zeichen sind nicht die einzige Hürde. Betrifft Kundenportale | Anmeldung mit einem Passwortmanager |
+| Automatisch Wechselndes (2.2.2) | A | Zurück, Weiter und Pause. Es hält an bei Fokus und Hover und bei `prefers-reduced-motion` | Karussell mit Tab und Maus prüfen |
+
+Formularregeln aus derselben Quelle (Fokus nach Fehlern, Eingaben erhalten, Einfügen) stehen in `../../agentur-website-builder/references/formulare-und-resend.md`, Abschnitt Fehlerführung.
+
 ## Prüfwerkzeuge
 
 | Werkzeug | Prüft |
