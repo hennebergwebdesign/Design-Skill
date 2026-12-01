@@ -4,7 +4,7 @@ description: "Regelwerk für conversion orientiertes Webdesign im DACH Raum. Nut
 license: MIT
 metadata:
   author: Henneberg Webdesign
-  version: 2.31.0
+  version: 2.32.0
 ---
 
 # Webdesign Conversion System
@@ -192,6 +192,7 @@ Alle Skripte laufen ohne Abhängigkeiten außer Node, das Breakpoint-, das Scrol
 node scripts/pruefe-striche.mjs       # Gedankenstriche, Bindestrich mit Leerzeichen, hyphens: auto, verbotene Wörter; --hook nach jedem Schreiben
 node scripts/pruefe-tokens.mjs        # hartcodierte Farb-, Abstands- und Schriftwerte
 node scripts/pruefe-kontrast.mjs      # Kontrastwerte der Rollen-Tokens, mit --paare auch freie Paare
+node scripts/pruefe-kontrast-seite.mjs http://localhost:4321   # Kontrast jedes Textes auf der gerenderten Seite, auch über Fotos; Overlays sind Schwarz
 node scripts/pruefe-platzhalter.mjs   # [[FEHLT]], data-copy-vorschlag, ausgelassener Code
 node scripts/pruefe-breakpoints.mjs http://localhost:4321 --bilder
 node scripts/pruefe-geschmack.mjs     # nach dem Build: Kicker-Quote, Laufbänder, CTA-Texte, KI-Tells, Standardschriften, getippte Logoleiste, Violettverlauf

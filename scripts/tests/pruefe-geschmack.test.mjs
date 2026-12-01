@@ -282,3 +282,12 @@ test('eine Überschrift mit Zahl und Komma ohne Spiegelung ist erlaubt', () => {
   const { warnungen } = seiteAnalysieren(ueberschriften('Drei Gründe, die für uns sprechen', 'Fünf Minuten, dann steht das Angebot'));
   assert.ok(!regeln(warnungen).includes('zahlenpaar'));
 });
+
+// ------------------------------------------------------------------ farbiger Verlauf und Overlay
+
+test('farbiger Verlauf über einem Bild wird gemeldet, schwarzer nicht', () => {
+  assert.ok(regeln(quelleAnalysieren('.held::after { background: linear-gradient(95deg, rgba(20, 36, 95, 0.9), rgba(20, 36, 95, 0.1)); }')).includes('farbverlauf'));
+  assert.ok(regeln(quelleAnalysieren('.held::after { background: linear-gradient(to top, #1e73be, transparent); }')).includes('farbverlauf'));
+  assert.ok(!regeln(quelleAnalysieren('.held::after { background: linear-gradient(95deg, rgba(0, 0, 0, 0.88), rgba(0, 0, 0, 0.1)); }')).includes('farbverlauf'));
+  assert.ok(!regeln(quelleAnalysieren('.held::after { background: linear-gradient(#000, #111); }')).includes('farbverlauf'));
+});

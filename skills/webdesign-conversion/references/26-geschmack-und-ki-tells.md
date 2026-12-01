@@ -157,6 +157,15 @@ Die Höhe ist harte Grenze (`100svh`, siehe `SKILL.md`). Hier geht es darum, was
 | Logowand | eigene Sektion direkt unter dem Held, nie in derselben Zeile wie die Heldencopy | der Held trägt Versprechen und Aufforderung, die Logowand trägt den Beweis |
 | Oberer Innenabstand | begrenzt, der Inhalt schwebt nicht auf halber Höhe | braucht der Held mehr Luft, wird die Schrift oder das Bild größer, nicht der Abstand |
 
+**Overlays und Verläufe sind Schwarz.** Ein Schleier über einem Foto (Held, Karte mit Bildhintergrund) und jeder
+Verlauf, der Text lesbar halten soll, ist `rgba(0, 0, 0, x)`, nie Marken- oder Buntfarbe. Grund: Ein getönter
+Schleier färbt das Foto um, lässt es wie eine Schablone wirken und macht den Kontrast des Textes davon abhängig,
+welche Stelle des Fotos gerade unter der Zeile liegt. Marke und Akzent gehören auf Flächen, Knöpfe und Linktext,
+nicht auf Bilder. Geprüft von `pruefe-geschmack.mjs` (Regel 23, farbverlauf). **Danach wird der Kontrast auf
+der gerenderten Seite gemessen**, nicht nur an den Tokens: `node scripts/pruefe-kontrast-seite.mjs <url>` misst
+jeden sichtbaren Text, über Fotos an der ungünstigsten Stelle. Ein bestandenes Token Paar sagt nichts über Text
+auf einem Bild.
+
 **Nicht in den Held:** Zeile unter den Knöpfen („Funktioniert mit allen gängigen …"),
 Preisteaser, Featureliste, Avatarreihe, Versionslabel wie „Beta" oder „Neu 2026" ohne echten
 Anlass.

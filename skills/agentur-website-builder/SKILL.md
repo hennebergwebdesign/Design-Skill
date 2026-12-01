@@ -4,7 +4,7 @@ description: Baut komplette Kundenwebsites mit Astro und Cloudflare Pages nach A
 license: Proprietär, That's it. Marketing / VFDESIGN LTD
 metadata:
   author: That's it. Marketing / Henneberg Webdesign
-  version: 2.28.0
+  version: 2.29.0
 ---
 
 # Agentur Website Builder
@@ -268,7 +268,7 @@ pnpm build                                              # oder npm run build
 pnpm astro check
 node scripts/pruefe-striche.mjs
 node scripts/pruefe-tokens.mjs
-node scripts/pruefe-kontrast.mjs
+node scripts/pruefe-kontrast.mjs; node scripts/pruefe-kontrast-seite.mjs http://localhost:4321   # Tokens, dann gerenderter Kontrast
 node scripts/pruefe-platzhalter.mjs --launch
 node scripts/pruefe-breakpoints.mjs http://localhost:4321 --bilder
 node scripts/pruefe-geschmack.mjs

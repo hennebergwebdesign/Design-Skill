@@ -51,6 +51,7 @@
    19. Indigo- oder Violettverlauf (gradient mit den Tailwind-Werten indigo und violet oder den
        Woertern indigo, violet, purple), ohne dass der Wert in marke.json steht. WARNUNG.
   Je Quelldatei, gezaehlt:
+   23. Farbiger Verlauf oder farbiges Bildoverlay (gradient, overlay, scrim mit einer Buntfarbe, Kanalabstand ueber 16). Erlaubt ist nur Schwarz. WARNUNG.
    20. backdrop-filter an vier oder mehr Stellen einer Datei. Glas gehoert auf fixierte oder
        sticky Elemente (26-geschmack-und-ki-tells.md, Abschnitt 9), nicht auf jede Karte. WARNUNG.
   Je gebauter Seite, zweite Generation der Textmuster (51-text-entmaschinisieren.md, Abschnitt 4a):
@@ -535,6 +536,23 @@ export function quelleAnalysieren(inhalt, kontext = {}) {
     if (wert && !marke.includes(wert)) {
       melde('violettverlauf', `Indigo- oder Violettverlauf (${wert}) ohne Markenvorgabe`,
         'Der Verlauf, den Modelle von selbst setzen. Farbe aus den Rollen-Tokens, ein Verlauf nur aus der Marke abgeleitet (harte Grenze eigene Handschrift). Steht der Wert in marke.json, entfällt die Warnung.');
+    }
+    // 23 Farbiger Verlauf oder farbiges Bildoverlay (harte Regel: Overlays und Verläufe sind Schwarz)
+    if (/gradient\s*\(|overlay|ueberlagerung|scrim/i.test(zeile)) {
+      const farben = [];
+      for (const m of zeile.matchAll(/rgba?\(\s*(\d+)[\s,]+(\d+)[\s,]+(\d+)/gi)) farben.push([+m[1], +m[2], +m[3]]);
+      for (const m of zeile.matchAll(/#([0-9a-f]{3}|[0-9a-f]{6})\b/gi)) {
+        const h = m[1].length === 3 ? m[1].split('').map((c) => c + c).join('') : m[1];
+        farben.push([0, 2, 4].map((i) => parseInt(h.slice(i, i + 2), 16)));
+      }
+      const farbig = farben.find((f) => Math.max(...f) - Math.min(...f) > 16);
+      if (farbig && /gradient\s*\(/i.test(zeile)) {
+        melde('farbverlauf', `Farbiger Verlauf oder Overlay (rgb ${farbig.join(', ')})`,
+          'Verläufe und Bildoverlays sind immer Schwarz (rgba(0, 0, 0, x)), nie Marken- oder Buntfarbe. Grund: Ein getönter Schleier färbt das Foto um und lässt den Kontrast des Textes darauf ungemessen. Kontrast danach mit pruefe-kontrast-seite.mjs messen.');
+      } else if (farbig && /(overlay|ueberlagerung|scrim)/i.test(zeile)) {
+        melde('farbverlauf', `Farbiges Overlay (rgb ${farbig.join(', ')})`,
+          'Overlays über Bildern sind immer Schwarz (rgba(0, 0, 0, x)). Siehe 26-geschmack-und-ki-tells.md, Abschnitt 4.');
+      }
     }
     // 13 Standardpalette
     const hexe = zeile.match(/#[0-9a-f]{6}\b/gi) || [];

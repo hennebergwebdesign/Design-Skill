@@ -101,7 +101,7 @@ und Beispiele in `26-geschmack-und-ki-tells.md` und `55-slop-detect-ki-muster-ve
 2. Leistungen stehen nicht als drei gleiche Karten. Eine große und zwei kleine, zwei Spalten mit Bild oder ein Stapel mit Reihenfolge.
 3. Höchstens zwei Text neben Bild hintereinander, danach bricht eine andere Familie das Muster.
 4. Höchstens ein Kicker je drei Sektionen. Kein Zierstrich, keine Nummer, keine Pille über der Überschrift. (`pruefe-striche`, `pruefe-geschmack`)
-5. Kein Glas, kein Glühen, kein Violett oder Indigo Verlauf, keine dunkle Insel ohne feste Rolle. (`pruefe-geschmack`)
+5. Kein Glas, kein Glühen, kein Violett oder Indigo Verlauf, keine dunkle Insel ohne feste Rolle. Overlays und Verläufe über Bildern sind immer Schwarz, nie Markenfarbe. (`pruefe-geschmack`, danach `pruefe-kontrast-seite`)
 6. Keine leere Zelle im Bento, keine Haarlinie unter jeder Zeile, keine Deko Linien ohne gliedernde Aufgabe.
 
 **Typografie und Farbe**

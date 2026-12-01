@@ -9,6 +9,7 @@ Ausgelagert aus CLAUDE.md, Inhalt unverändert. Lesen, wenn ein Prüfskript, Wer
 node scripts/pruefe-claudemd.mjs            # CLAUDE.md und AGENTS.md: Ziel unter 8 KB, Obergrenze 10 KB
 node scripts/pruefe-striche.mjs              # Zeichen, Bindestrich mit Leerzeichen, Zierstrich vor dem Kicker (CSS, Markup, Tailwind), mit --hook als PostToolUse-Hook, Einrichtung in qa-und-abnahme.md, 2a
 node scripts/pruefe-tokens.mjs
+node scripts/pruefe-kontrast-seite.mjs <url>        # Kontrast aller Texte auf der gerenderten Seite, über Fotos an der ungünstigsten Stelle
 node scripts/pruefe-kontrast.mjs             # --paare kontrast-paare.json für Paare außerhalb der Rollen
 node scripts/pruefe-platzhalter.mjs --launch  # auch data-tweaks-panel, das Reglerpanel darf nie live
 node scripts/pruefe-breakpoints.mjs http://localhost:4321 --bilder
