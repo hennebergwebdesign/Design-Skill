@@ -15,6 +15,7 @@
        der Text im Screenshot ausgeblendet und die Pixel unter dem Textkasten werden gemessen.
        Bewertet wird der ungünstige Rand (5. Perzentil), nicht der Durchschnitt, weil ein Overlay
        an der hellsten Stelle des Fotos reißt.
+    Fixierte und sticky Elemente (Kopf, untere Leiste) haben eine eigene deckende Fläche und werden gegen diese gemessen, nicht gegen die Pixel dahinter.
     3. Schwellen nach WCAG 2.2: 4,5 zu 1, bei großer Schrift (ab 24 px oder ab 18,66 px fett) 3 zu 1.
 
   Bildoverlays und Verläufe sind Schwarz (pruefe-geschmack.mjs, Regel 23). Dieses Skript misst, ob
@@ -93,7 +94,7 @@ function sammeln() {
     const px = parseFloat(cs.fontSize);
     const fett = parseInt(cs.fontWeight, 10) >= 700;
     aus.push({ sel: selektor(el), text: knoten.textContent.trim().slice(0, 40), fg: rot, bg: hg, ueberBild, gross: px >= 24 || (px >= 18.66 && fett),
-      x: r.left + scrollX, y: r.top + scrollY, w: r.width, h: r.height, fix: ['fixed', 'sticky'].includes(cs.position) });
+      x: r.left + scrollX, y: r.top + scrollY, w: r.width, h: r.height, fix: (() => { for (let q = el; q; q = q.parentElement) if (['fixed', 'sticky'].includes(getComputedStyle(q).position)) return true; return false; })() });
   }
   return aus;
 }
