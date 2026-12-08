@@ -55,7 +55,7 @@ scripts/              vierzehn Prüfskripte gegen Kundenprojekte, Agenturwerkzeu
   lib/abruf.mjs       die eine Abrufschicht, vier Rückfallstufen, robots.txt
   lib/browser.mjs     die eine Stelle, die Playwright sucht und Chromium startet
   tests/              node --test, lokaler Testserver statt Netzzugriff
-evals/                fünfundzwanzig Fälle mit Gradern, results/ ist ausgenommen
+evals/                sechsundzwanzig Fälle mit Gradern, results/ ist ausgenommen
 README.md             Außendarstellung
 CREDITS.md            Herkunft jeder eingeflossenen Quelle
 ```

@@ -4,7 +4,7 @@ description: "Regelwerk für conversion orientiertes Webdesign im DACH Raum. Nut
 license: MIT
 metadata:
   author: Henneberg Webdesign
-  version: 2.32.0
+  version: 2.33.0
 ---
 
 # Webdesign Conversion System
@@ -269,7 +269,11 @@ Diese Regeln gelten immer und werden nicht wegdiskutiert:
   Überschrift). **Auch das Linienstück zählt:** ein gelber Balken vor dem Kicker, gebaut als
   `::before`, leeres `<span>` oder Tailwind `before:`, ist derselbe Strich in anderer Form.
   Ersatz: Doppelpunkt, Komma, zwei Sätze oder das Label steht einfach ohne Strich davor.
-  Erlaubt bleiben ein runder Punkt am Kicker, der Bereichsstrich bei Zahlen („10–12 Uhr"),
+  **Auch kein Zierzeichen:** kein Quadrat, Rechteck, Kreis oder Punkt vor Subheadline,
+  Kicker oder Kartenüberschrift, in keiner Farbe, auch nicht als Markenelement. Ein Zeichen
+  vor jeder Überschrift ist Schablone, keine Handschrift. Aufzählungspunkte in echten Listen
+  und Zustandspunkte (geöffnet, verfügbar) sind keine Überschriftenzeichen und bleiben.
+  Erlaubt bleiben der Bereichsstrich bei Zahlen („10–12 Uhr"),
   der echte Bindestrich im Kompositum („E-Mail-Adresse") und die Unterstreichung eines
   Menüpunkts oder Links. Geprüft mit `scripts/pruefe-striche.mjs` (Zeichen, CSS, Markup,
   Tailwind), Begründung in `references/12-copywriting.md`.
@@ -288,6 +292,14 @@ Diese Regeln gelten immer und werden nicht wegdiskutiert:
   Prozesskacheln reagieren sichtbar auf `:hover`/`:focus-visible` (Anheben, Zoom, Farb- oder
   Randwechsel), abgeschaltet bei `prefers-reduced-motion: reduce`. Details in
   `02-design-ux.md`.
+- **Jedes Projekt bekommt eine eigene Gestaltungsrichtung, nie dieselbe wie das Projekt davor.**
+  Die Richtung folgt aus Kunde, Branche und Kundensprache (`37-stilrichtung-nach-kundensprache.md`),
+  nicht aus der Gewohnheit. Vor dem Bau stehen drei Kandidaten mit unterschiedlicher
+  Hauptrichtung im Markenbrief, die gewählte mit Begründung. Mitgebracht werden dürfen nur
+  Vorgaben des Kunden. Nicht übertragen werden Formensprache (eckig oder rund, Quadrate),
+  Farbaufbau (dunkel mit einem Akzent, hell mit Rot), Schriftpaar und Rastertyp aus einem
+  früheren Projekt oder aus dem Agenturdesign. Das Agenturdesign gilt nur für die Agentur selbst.
+  Siehe Abschnitt 3 Regel 6 in Kapitel 37.
 - **Jedes Projekt bekommt eine eigene Handschrift, keine Wiederverwendung von Sektion zu
   Sektion.** Dazu gehören: mindestens ein individueller Farbverlauf oder eine individuelle
   visuelle Eigenschaft, die aus der Marke abgeleitet ist (nicht aus einer Bibliothek

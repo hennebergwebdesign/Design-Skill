@@ -50,7 +50,9 @@ Ein Durchlauf, ohne Wartestopp außer bei einer Sperre (fehlendes Material, das 
 1. **Material lesen:** Repo, Logo, Texte, Bilder, `marke.json`, alte Seite (nur wenn vorhanden). Daraus arbeiten.
 2. **Branche bestimmen:** `node scripts/branchenprofil.mjs <suchwort>`. Das Profil liefert Richtung, Hauptaktion, Regler,
    Farbstimmung, Schriftcharakter, Bildwelt, Heldmuster, Folge und Fehlbilder. Passt keine Branche, die nächste wählen und
-   die Abweichung als Annahme nennen.
+   die Abweichung als Annahme nennen. Das Profil ist ein Ausgangspunkt: die Richtung wird gegen zwei weitere Kandidaten aus
+   anderen Zeilen von Kapitel 37 gehalten und weicht von der des letzten Projekts ab (Regel 6 dort). Formensprache, Farbaufbau
+   und Zeichensatz des Agenturdesigns oder eines früheren Projekts werden nicht mitgenommen.
 3. **Annahmen aussprechen:** in der ersten Nachricht, höchstens zehn Zeilen: Branche, Richtung, Hauptaktion, Farbe, Schrift,
    Folge, was fehlt (`[[FEHLT: …]]`). Dann **weiterbauen**, nicht warten. Der Kunde korrigiert eine Annahme billiger als einen
    Entwurf. Eine einzige gebündelte Rückfrage nur bei Dingen, die sich nicht annehmen lassen (Hauptaktion unklar,
