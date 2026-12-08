@@ -11,7 +11,7 @@ conversion_zweck: nimmt die Angst vor dem Aufwand, bevor die Handlung verlangt w
 responsiv: unbekannt, nur Desktop erfasst
 komplexitaet: niedrig
 barrierefreiheit: Text auf Bild nur über Abdunklung mit Tokenwert, die Reihenfolge der Schritte steht im Quelltext als nummerierte Liste, nicht nur in der Anordnung
-verwandt: [produktkarten-auf-fotobuehne]
+verwandt: [produktkarten-auf-fotobuehne, schrittfolge-mit-verbtiteln-und-linie]
 quelle_url: https://www.goodlifemeds.com/
 quelle_erfasst: 2026-11-27
 konfidenz: mittel

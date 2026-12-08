@@ -4,8 +4,8 @@
     "Die Wahrheit steht in muster/<id>.md, das hier ist die durchsuchbare Ableitung."
   ],
   "schema": 1,
-  "erzeugt": "2026-11-27",
-  "anzahl": 30,
+  "erzeugt": "2026-12-08",
+  "anzahl": 32,
   "muster": [
     {
       "id": "bewertungen-als-eigene-sektion",
@@ -837,10 +837,47 @@
       "konfidenz": "mittel",
       "freigabe": "global",
       "verwandt": [
-        "produktkarten-auf-fotobuehne"
+        "produktkarten-auf-fotobuehne",
+        "schrittfolge-mit-verbtiteln-und-linie"
       ],
       "quelle_url": "https://www.goodlifemeds.com/",
       "aufgenommen": "2026-11-27"
+    },
+    {
+      "id": "schrittfolge-mit-verbtiteln-und-linie",
+      "name": "Schrittfolge mit Verben als Titel und einer Linie dazwischen",
+      "kategorie": "process",
+      "sektionstyp": [
+        "process"
+      ],
+      "tags": [
+        "schritte",
+        "linie",
+        "zickzack",
+        "verbtitel"
+      ],
+      "stil": [
+        "clean",
+        "refined"
+      ],
+      "branchenbezug": [
+        "handwerk",
+        "beratung",
+        "bildung"
+      ],
+      "ux_zweck": "der Ablauf zeigt Fortschritt und Reihenfolge, ohne dass Nummern in Kreisen tragen müssen",
+      "conversion_zweck": "nimmt die Angst vor dem Aufwand, die Linie zeigt, wie nah das Ziel ist",
+      "komplexitaet": "mittel",
+      "responsiv": "unbekannt, bei den Vorlagen untereinander mit durchgehender Linie gebaut",
+      "barrierefreiheit": "Die Reihenfolge steht im Quelltext als geordnete Liste, die Linie ist Schmuck und aria-hidden, bei reduzierter Bewegung ist sie ganz gezeichnet",
+      "konfidenz": "mittel",
+      "freigabe": "global",
+      "verwandt": [
+        "schritte-auf-bildgrund",
+        "zeitachse-mit-stehendem-bild"
+      ],
+      "quelle_url": "https://maro-gt.de/",
+      "aufgenommen": "2026-12-08"
     },
     {
       "id": "schrumpfender-held",
@@ -952,6 +989,40 @@
       ],
       "quelle_url": "https://second-ride.de/en/fahrzeuge",
       "aufgenommen": "2026-11-27"
+    },
+    {
+      "id": "vergleich-in-zwei-karten-mit-haken",
+      "name": "Zwei Karten statt einer Stichpunktliste, Haken gegen Kreuz",
+      "kategorie": "comparison",
+      "sektionstyp": [
+        "comparison",
+        "benefits"
+      ],
+      "tags": [
+        "vergleich",
+        "zwei-karten",
+        "haken",
+        "entscheidungshilfe"
+      ],
+      "stil": [
+        "clean",
+        "corporate"
+      ],
+      "branchenbezug": [
+        "handwerk",
+        "beratung",
+        "dienstleistung"
+      ],
+      "ux_zweck": "der Besucher sieht den Unterschied zwischen zwei Möglichkeiten auf einen Blick, statt ihn aus einer Liste zu schließen",
+      "conversion_zweck": "räumt den Einwand \"warum nicht der günstigere Anbieter\" aus, bevor die Anfrage verlangt wird",
+      "komplexitaet": "niedrig",
+      "responsiv": "unbekannt, bei t128 und t130 untereinander gestapelt gebaut, an der Referenz nicht gemessen",
+      "barrierefreiheit": "Haken und Kreuz tragen die Aussage nie allein, der Satz daneben sagt es mit. Kontrast der Zeichen selbst gerechnet (t131: 6,0 und 6,7 zu 1)",
+      "konfidenz": "mittel",
+      "freigabe": "global",
+      "verwandt": [],
+      "quelle_url": "https://maro-gt.de/",
+      "aufgenommen": "2026-12-08"
     },
     {
       "id": "versuchsuebersicht-mit-transparenz",
@@ -1095,7 +1166,8 @@
       "konfidenz": "mittel",
       "freigabe": "global",
       "verwandt": [
-        "merkmalsliste-mit-stehender-tafel"
+        "merkmalsliste-mit-stehender-tafel",
+        "schrittfolge-mit-verbtiteln-und-linie"
       ],
       "quelle_url": "https://traced.life/",
       "aufgenommen": "2026-11-27"
