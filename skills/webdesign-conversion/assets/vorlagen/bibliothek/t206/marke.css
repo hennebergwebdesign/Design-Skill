@@ -1,0 +1,35 @@
+/* marke.css der Vorlage "Café und Gastro mit Standorten und Gutschein": Ausgangswerte. Marke wechseln = diese Werte ändern, sonst nichts.
+   Kontrast (selbst gerechnet, WCAG): Text auf Fläche, Mindestwert 4,5 zu 1. Alles eckig: jeder Radius ist 0. */
+:root{
+  --flaeche:#fbf6ee;            /* warmes Papier */
+  --flaeche-alt:#f1e7d6;        /* Haferflocke */
+  --flaeche-dunkel:#2a1c16;     /* Röstkaffee */
+  --text:#231813;               /* auf Fläche 16,1 zu 1, auf Fläche alt 14,1 zu 1 */
+  --text-leise:#5a4a40;         /* auf Fläche 7,8 zu 1, auf Fläche alt 6,9 zu 1 */
+  --linie:#d9c9b0;
+  --akzent:#a63a1f;             /* Hauptaktion Terrakotta, weißer Text darauf 6,5 zu 1, auf Fläche als Text 6,0 zu 1 */
+  --akzent-text:#ffffff;
+  --schrift-titel:'Bricolage Grotesque',system-ui,sans-serif;
+  --schrift-text:'Instrument Sans',system-ui,sans-serif;
+  --radius-knopf:0;
+  --radius-karte:0;
+  --radius-bild:0;
+
+  /* Zusatztokens dieser Vorlage */
+  --titel-gewicht:700;
+  --titel-spur:-0.025em;
+  --gold:#f2c14e;               /* Hauptaktion auf Röstkaffee, dunkler Text darauf 9,8 zu 1, nie Textfarbe auf Hell */
+  --text-auf-dunkel:#fbf6ee;    /* auf Röstkaffee 15,3 zu 1 */
+  --text-leise-dunkel:#d3c2b0;  /* auf Röstkaffee 9,5 zu 1, auf Nachtgrund 7,9 zu 1 */
+  --nacht-grund:#3a2a22;        /* Karten auf Röstkaffee */
+  --linie-dunkel:#5a463b;
+  --salbei:#dfe6d3;             /* Kartenflächen, Text darauf wie auf Fläche (13,5 zu 1) */
+  --honig:#f6dfa6;              /* Kartenflächen (13,2 zu 1) */
+  --rosa:#f3d2c4;               /* Kartenflächen (12,2 zu 1) */
+  --brett:#c99a6a;              /* Zeichnungen: Holzbrett, Brioche, Avocado, Dotter, Tasse */
+  --brioche:#e3b25e;
+  --avocado:#7a9a4a;
+  --dotter:#f2a81d;
+  --weiss:#ffffff;
+  --feld-rand:#7d6b5c;          /* Rand der Eingabefelder auf Weiß 5,1 zu 1, auf Fläche 4,7 zu 1 (Bedienelement, mindestens 3 zu 1) */
+}
