@@ -1,0 +1,122 @@
+[
+  {
+    "id": "kopf",
+    "name": "Kopfleiste mit zwei Aktionen und Telefon",
+    "kategorie": "navigation",
+    "selektor": "header[data-abschnitt=\"kopf\"]",
+    "prinzip": "Die Hauptaktion steht immer sichtbar in der Leiste, die zweite Zielgruppe hat ihren eigenen Knopf und das Telefon bleibt in Reichweite.",
+    "css": ".kopf, .kopf__*, .burger",
+    "js": "bewegung.js (data-menue, Abschnittsanzeige)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbol i-tel aus dem SVG Block am Seitenanfang. Auf dem Handy erscheint Fallanfrage und Telefon im Menüpanel."
+  },
+  {
+    "id": "held",
+    "name": "Held mit Aussage und Praxisbild",
+    "kategorie": "hero",
+    "selektor": "section[data-abschnitt=\"held\"]",
+    "prinzip": "Eine Aussage über das Problem und ein ruhiges Bild des Ortes genügen, wenn die Weiche direkt darunter folgt.",
+    "css": ".held, .held__*, .s-*",
+    "js": "",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Die SVG Fläche (Klassen s-*) ist ein Platzhalter für ein Foto."
+  },
+  {
+    "id": "weiche",
+    "name": "Zielgruppenweiche mit zwei Hauptaktionen",
+    "kategorie": "cta",
+    "selektor": "section[data-abschnitt=\"weiche\"]",
+    "prinzip": "Zwei Karten in zwei Farben sortieren Besucher sofort in ihren Weg, jede mit eigener Aktion und derselben Antwortzusage.",
+    "css": ".weiche, .weiche__*",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Karten tragen data-art, stil.js wählt damit die Anfrageart im Formular vor."
+  },
+  {
+    "id": "angebote",
+    "name": "Angebote je Zielgruppe",
+    "kategorie": "services",
+    "selektor": "section[data-abschnitt=\"angebote\"]",
+    "prinzip": "Beide Zielgruppen stehen nebeneinander mit gleicher Gewichtung, so findet jede ihre Leistung ohne Umweg.",
+    "css": ".angebote, .angebote__*",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen."
+  },
+  {
+    "id": "wiedererkennen",
+    "name": "Erkennen Sie sich wieder",
+    "kategorie": "problem",
+    "selektor": "section[data-abschnitt=\"wiedererkennen\"]",
+    "prinzip": "Sätze in der Sprache der Betroffenen, getrennt nach Privatpersonen und Fachkräften, senken die Schwelle zur Anfrage.",
+    "css": ".wieder, .wieder__*, .etikett",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Die Sätze sind Beispiele und durch echte Formulierungen zu ersetzen."
+  },
+  {
+    "id": "methode",
+    "name": "Methode mit offen benannter Grenze",
+    "kategorie": "about",
+    "selektor": "section[data-abschnitt=\"methode\"]",
+    "prinzip": "Ein Abschnitt erklärt die Arbeitsweise und sagt ausdrücklich, was nicht versprochen wird, das schafft Vertrauen ohne Heilversprechen.",
+    "css": ".methode, .methode__*, .licht",
+    "js": "bewegung.js (data-licht, data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. data-licht an der Überschrift setzt reinen Text voraus."
+  },
+  {
+    "id": "warum",
+    "name": "Warum wir mit Platz für Nachweise",
+    "kategorie": "trust",
+    "selektor": "section[data-abschnitt=\"warum\"]",
+    "prinzip": "Vier belegbare Haltungen, Porträtplätze und ein ehrlicher Nachweisblock ersetzen unbelegte Siegel.",
+    "css": ".warum, .warum__*",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Porträts sind Platzhalter (.bild[data-platzhalter]). Verbandssiegel nur mit Nachweis zeigen."
+  },
+  {
+    "id": "ablauf",
+    "name": "Ablauf in fünf Schritten je Zielgruppe",
+    "kategorie": "process",
+    "selektor": "section[data-abschnitt=\"ablauf\"]",
+    "prinzip": "Zwei Abläufe unter einer Wahl nehmen die Angst vor dem Unbekannten und enden jeweils in der passenden Aktion.",
+    "css": ".ablauf, .ablauf__*, .nummer",
+    "js": "stil.js (data-tabs), bewegung.js (data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Ohne JavaScript stehen beide Abläufe untereinander."
+  },
+  {
+    "id": "fragen",
+    "name": "Einwand Fragen mit Notfallantwort",
+    "kategorie": "faq",
+    "selektor": "section[data-abschnitt=\"fragen\"]",
+    "prinzip": "Acht Einwände vor der Aktion, darunter Kosten, Wartezeit, Vertraulichkeit und was bei akuter Gefahr gilt.",
+    "css": ".fragen, .fragen__*",
+    "js": "bewegung.js (data-exklusiv)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Antworten sind Beispiele, Notfallangaben vor Auslieferung prüfen."
+  },
+  {
+    "id": "abschluss",
+    "name": "Abschluss mit beiden Aktionen",
+    "kategorie": "cta",
+    "selektor": "section[data-abschnitt=\"abschluss\"]",
+    "prinzip": "Das erste Gespräch wird als folgenlos beschrieben, beide Wege und das Telefon stehen noch einmal nebeneinander.",
+    "css": ".abschluss, .abschluss__*",
+    "js": "bewegung.js (data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen."
+  },
+  {
+    "id": "kontakt",
+    "name": "Ein Formular für beide Wege",
+    "kategorie": "forms",
+    "selektor": "section[data-abschnitt=\"kontakt\"]",
+    "prinzip": "Eine Wahl am Anfang schaltet Knopftext und Pflichtfeld um, so bleiben es fünf Felder für beide Zielgruppen.",
+    "css": ".kontakt, .kontakt__*, .formular, .wahl, .wahl__*",
+    "js": "stil.js (data-anfrage, data-formular)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Quadratische Auswahl über echte Radiofelder, Fokus sichtbar. Turnstile und Versand im Projekt ergänzen."
+  },
+  {
+    "id": "fuss",
+    "name": "Fuß mit Notfallhinweis",
+    "kategorie": "footer",
+    "selektor": "footer[data-abschnitt=\"fuss\"]",
+    "prinzip": "Navigation, Telefon, Hauptaktion und der Hinweis auf Notruf und Telefonseelsorge stehen dort, wo Hilfesuchende zuletzt nachsehen.",
+    "css": ".fuss, .fuss__*",
+    "js": "",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen."
+  }
+]
