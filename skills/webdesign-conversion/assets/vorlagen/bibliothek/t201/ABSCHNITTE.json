@@ -1,0 +1,122 @@
+[
+  {
+    "id": "kopf",
+    "name": "Dunkle Kopfleiste mit Hauptaktion und Telefon",
+    "kategorie": "navigation",
+    "selektor": "header[data-abschnitt=\"kopf\"]",
+    "prinzip": "Die Hauptaktion steht mit festem Text in jeder Kopfzeile, das Telefon steht als Menüpunkt daneben, auf dem Handy öffnet ein Burger das Menü.",
+    "css": ".kopf, .kopf__*, .burger",
+    "js": "bewegung.js (data-menue, Abschnittsanzeige)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-tel und i-marke aus dem SVG Block am Seitenanfang, Burger Regeln (.burger) mitnehmen."
+  },
+  {
+    "id": "held",
+    "name": "Held mit Preisanker",
+    "kategorie": "hero",
+    "selektor": "section[data-abschnitt=\"held\"]",
+    "prinzip": "Der Held stellt den Einstiegspreis gegen den Normalpreis und setzt Knopf, Telefon und Beweis direkt darunter, damit die Entscheidung ohne Scrollen möglich ist.",
+    "css": ".held, .held__*, .anker, .anker__*, .sterne, .haken, .h-*",
+    "js": "CSS Keyframes (Hantelscheiben fahren ein)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbol i-tel und die Hantelzeichnung (SVG im Abschnitt) mitnehmen. Der Beweis ist ein Platzhalter mit data-beispiel."
+  },
+  {
+    "id": "preise",
+    "name": "Erstlaufzeit Rechner und zwei Tarife",
+    "kategorie": "pricing",
+    "selektor": "section[data-abschnitt=\"preise\"]",
+    "prinzip": "Der Preis wird vorgerechnet statt behauptet: Wahl der Erstlaufzeit zeigt Gesamtbetrag, Vergleich und Ersparnis, zwei Tarifkarten tragen je einen eigenen Knopf.",
+    "css": ".preise, .rechner, .rechner__*, .tarife, .tarif, .tarif__*",
+    "js": "stil.js (Rechner), bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. stil.js (Rechner) mitnehmen. Ohne JavaScript steht das Ergebnis für sechs Monate im HTML. Beispielpreise ersetzen und die Rechenwerte (12 und 24) in stil.js anpassen."
+  },
+  {
+    "id": "ablauf",
+    "name": "Probetraining in drei Schritten",
+    "kategorie": "process",
+    "selektor": "section[data-abschnitt=\"ablauf\"]",
+    "prinzip": "Drei nummerierte Schritte nehmen die Angst vor dem ersten Besuch und führen zum Knopf.",
+    "css": ".ablauf, .ablauf__*",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen."
+  },
+  {
+    "id": "kurse",
+    "name": "Kursmenge mit Wochenausschnitt",
+    "kategorie": "services",
+    "selektor": "section[data-abschnitt=\"kurse\"]",
+    "prinzip": "Die große Zahl (über 100 Kurse) wird durch Kursarten und eine Beispielwoche greifbar gemacht, statt nur genannt zu werden.",
+    "css": ".kurse, .kurse__*, .kursarten",
+    "js": "bewegung.js (data-zaehle, data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Zahl und Plan sind Beispiele, mit dem echten Kursplan ersetzen."
+  },
+  {
+    "id": "studios",
+    "name": "Standortkarten mit eigenem Knopf",
+    "kategorie": "features",
+    "selektor": "section[data-abschnitt=\"studios\"]",
+    "prinzip": "Jeder Standort zeigt Adresse, Fläche, Parken und Zeiten und trägt den Knopf selbst, damit die Buchung dort beginnt, wo die Entscheidung fällt.",
+    "css": ".studios, .studios__*, .studio",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen."
+  },
+  {
+    "id": "wellness",
+    "name": "Wellness Pässe unabhängig vom Tarif",
+    "kategorie": "pricing",
+    "selektor": "section[data-abschnitt=\"wellness\"]",
+    "prinzip": "Zusatzangebote stehen als drei gleiche Karten mit Preis und dem Hinweis auf monatliche Kündbarkeit, ohne den Haupttarif zu überdecken.",
+    "css": ".wellness, .paesse, .paesse__*",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen."
+  },
+  {
+    "id": "beweis",
+    "name": "Stimmen als markierte Platzhalter",
+    "kategorie": "testimonials",
+    "selektor": "section[data-abschnitt=\"beweis\"]",
+    "prinzip": "Drei Bewertungsplätze sind als Platzhalter markiert und verlangen Wortlaut und Quelle, damit kein Beleg erfunden wird. Ein Link führt zu Instagram.",
+    "css": ".beweis, .stimmen, .stimmen__*, .textlink",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Nur echte Bewertungen mit Quelle eintragen."
+  },
+  {
+    "id": "fragen",
+    "name": "Einwand FAQ mit sieben Fragen",
+    "kategorie": "faq",
+    "selektor": "section[data-abschnitt=\"fragen\"]",
+    "prinzip": "Die sieben Fragen, die vor einer Buchung offen sind (Kosten, Bindung, Startgebühr, Einstieg), stehen als Akkordeon neben der Überschrift.",
+    "css": ".fragen, .fragen__*",
+    "js": "bewegung.js (data-exklusiv)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Antworten sind Beispiele und je Studio und AGB zu prüfen."
+  },
+  {
+    "id": "kontakt",
+    "name": "Buchungsformular mit Telefon",
+    "kategorie": "forms",
+    "selektor": "section[data-abschnitt=\"kontakt\"]",
+    "prinzip": "Fünf Felder, ein Feldhinweis unter E-Mail und Telefon und die Nummer als Alternative senken die Hürde für die Buchung.",
+    "css": ".kontakt, .kontakt__*, .formular, .formular__*, .feld__hinweis",
+    "js": "stil.js (Formular ohne Versand), bewegung.js (data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Versand, Spamschutz und Bestätigungsmail baut der Bauablauf."
+  },
+  {
+    "id": "fuss",
+    "name": "Fuß mit Navigation und Rechtlichem",
+    "kategorie": "footer",
+    "selektor": "footer[data-abschnitt=\"fuss\"]",
+    "prinzip": "Ein ruhiger Fuß sammelt Marke, Navigation, Telefon und Rechtstexte ein.",
+    "css": ".fuss, .fuss__*",
+    "js": "keins",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Rechtstexte je Kunde ergänzen."
+  },
+  {
+    "id": "leiste",
+    "name": "Feste Handyleiste",
+    "kategorie": "cta",
+    "selektor": "div[data-abschnitt=\"leiste\"]",
+    "prinzip": "Auf dem Handy bleiben Hauptaktion und Telefon unten am Rand erreichbar, auf dem Desktop verschwindet die Leiste.",
+    "css": ".leiste, .leiste__tel",
+    "js": "keins",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Seite braucht unten Platz (body padding-bottom in der Media Query)."
+  }
+]
