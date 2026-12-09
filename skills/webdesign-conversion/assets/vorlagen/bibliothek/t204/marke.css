@@ -1,0 +1,34 @@
+/* marke.css der Vorlage "Planer und Handwerk mit Projektreferenzen": Ausgangswerte. Marke wechseln = diese Werte ändern, sonst nichts.
+   Kontrast (selbst gerechnet, WCAG 2.x, Skript siehe INFO.md): Text auf Fläche, Mindestwert 4,5 zu 1. */
+:root{
+  --flaeche:#f6f2ea;            /* warmes Papier */
+  --flaeche-alt:#ebe5d8;
+  --flaeche-dunkel:#17181c;     /* Nachtgrau */
+  --text:#1c1b19;               /* auf Fläche 15,4 zu 1, auf Fläche alt 13,7 zu 1 */
+  --text-leise:#5a554b;         /* auf Fläche 6,6 zu 1, auf Fläche alt 5,9 zu 1 */
+  --linie:#d3cbbb;
+  --akzent:#f2b24a;             /* Hauptaktion: Bernstein mit dunklem Text (9,5 zu 1) und dunklem Rand */
+  --akzent-text:#17181c;
+  --schrift-titel:'Schibsted Grotesk',system-ui,sans-serif;
+  --schrift-text:'Instrument Sans',system-ui,sans-serif;
+  --radius-knopf:0;             /* Hausregel: alles eckig */
+  --radius-karte:0;
+  --radius-bild:0;
+
+  /* Zusatztokens dieser Vorlage */
+  --titel-gewicht:600;
+  --titel-spur:-0.025em;
+  --fokus:#17181c;              /* Fokusring auf Hell, auf Dunkel --akzent */
+  --nacht-grund:#23252b;        /* Karten auf Nachtgrau */
+  --text-auf-dunkel:#f4efe6;    /* auf Nachtgrau 15,5 zu 1 */
+  --text-leise-dunkel:#bdb8ac;  /* auf Nachtgrau 9,0 zu 1, auf Nachtgrund 7,7 zu 1 */
+  --linie-dunkel:#3a3d46;
+  --feld-rand:#7a7468;          /* Rand der Eingabefelder auf Weiß 4,6 zu 1 (Bedienelement, mindestens 3 zu 1) */
+  --weiss:#ffffff;
+  --licht:#f2b24a;              /* Lichtfarbe der Zeichnungen, nie Textfarbe auf Hell */
+  --licht-blass:#f7d9a2;
+  --holz:#6b5841;
+  --stoff:#3a3d47;
+  --wand-dunkel:#2a2c33;
+  --boden-dunkel:#1b1c21;
+}
