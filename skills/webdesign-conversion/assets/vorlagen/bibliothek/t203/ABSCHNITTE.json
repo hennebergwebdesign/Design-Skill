@@ -1,0 +1,122 @@
+[
+  {
+    "id": "kopf",
+    "name": "Kopfleiste mit Planungsanfrage und Telefon",
+    "kategorie": "navigation",
+    "selektor": "header[data-abschnitt=\"kopf\"]",
+    "prinzip": "Eine helle Leiste hält die Hauptaktion, das Telefon und fünf Menüpunkte in Reichweite, ohne Bild zu überdecken.",
+    "css": ".kopf, .kopf__*, .burger",
+    "js": "bewegung.js (data-menue, Abschnittsanzeige)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbol i-tel aus dem SVG Block, Burger Regeln (.burger) mitnehmen."
+  },
+  {
+    "id": "held",
+    "name": "Held mit Zielgruppenaussage, zwei Aktionen und Raumzeichnung",
+    "kategorie": "hero",
+    "selektor": "section[data-abschnitt=\"held\"]",
+    "prinzip": "Der Held nennt Zielgruppe und Nutzen, bietet Planungsanfrage und Katalog als zwei Wege an und zeigt rechts das Produkt im Raum.",
+    "css": ".held, .held__*, .szene",
+    "js": "stil.css (Lichtkegel blendet ein)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-pfeil, i-tel und der Verlauf z-verlauf aus dem SVG Block, Klassen .z-* mitnehmen."
+  },
+  {
+    "id": "wege",
+    "name": "Drei Wege nach Zielgruppe",
+    "kategorie": "services",
+    "selektor": "section[data-abschnitt=\"wege\"]",
+    "prinzip": "Drei Karten schicken Planer, Händler und Nachschlagende je mit eigenem Satz zur passenden Aktion statt alle zu derselben.",
+    "css": ".wege, .wege__*, .textlink",
+    "js": "bewegung.js (data-zeig, data-staffel), stil.js (Anliegen vorwählen)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbol i-pfeil. data-anliegen in stil.js stellt die Auswahl im Formular ein."
+  },
+  {
+    "id": "neuheiten",
+    "name": "Neuheiten als drei Karten",
+    "kategorie": "product",
+    "selektor": "section[data-abschnitt=\"neuheiten\"]",
+    "prinzip": "Drei gleiche Karten mit Zeichnung zeigen, was neu ist, und führen jeweils zum Datenblatt im Katalog statt in einen Shop.",
+    "css": ".neu, .neu__*, .z-karte",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Zeichnungen z-spot, z-pendel, z-steh und Symbol i-pfeil aus dem SVG Block."
+  },
+  {
+    "id": "linien",
+    "name": "Produktlinien mit Linienwechsel und Datenzeilen",
+    "kategorie": "interactive",
+    "selektor": "section[data-abschnitt=\"linien\"]",
+    "prinzip": "Vier Linien in einem Raster: Auswahl wechselt Zeichnung, Kurztext und Datenzeilen, damit Planer die Linie finden, ohne zu blättern.",
+    "css": ".linien, .linien__*, .daten",
+    "js": "stil.js (Linienwechsel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Ohne JavaScript stehen alle vier Linien untereinander. Zeichnungen z-pendel, z-decke, z-wand, z-schiene, Symbol i-pfeil, stil.js (Linienwechsel) mitnehmen."
+  },
+  {
+    "id": "oberflaechen",
+    "name": "Oberflächenwahl ohne Skript",
+    "kategorie": "interactive",
+    "selektor": "section[data-abschnitt=\"oberflaechen\"]",
+    "prinzip": "Farbfelder als Auswahl färben die gezeigte Leuchte sofort um, die Varianten werden gesehen statt aufgezählt.",
+    "css": ".ober, .ober__*",
+    "js": "CSS (:has auf Radiofelder), kein JavaScript",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Zeichnung z-pendel und die Tokens --o-* aus marke.css. Die Radiofelder liegen außerhalb des Formulars."
+  },
+  {
+    "id": "katalog",
+    "name": "Katalogtitel mit Bestellaktion",
+    "kategorie": "cta",
+    "selektor": "section[data-abschnitt=\"katalog\"]",
+    "prinzip": "Ein gezeichneter Katalogtitel macht das Angebot greifbar, drei Inhaltspunkte begründen die Bestellung.",
+    "css": ".katalog, .katalog__*",
+    "js": "bewegung.js (data-zeig), stil.js (Anliegen vorwählen)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen."
+  },
+  {
+    "id": "planung",
+    "name": "Planung in vier Schritten",
+    "kategorie": "process",
+    "selektor": "section[data-abschnitt=\"planung\"]",
+    "prinzip": "Vier nummerierte Schritte nehmen die Scheu vor der Anfrage, weil sie zeigen, was danach passiert, und enden in der Aktion.",
+    "css": ".planung, .planung__*",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen."
+  },
+  {
+    "id": "nachweise",
+    "name": "Vier Beispielzahlen auf Dunkel",
+    "kategorie": "trust",
+    "selektor": "section[data-abschnitt=\"nachweise\"]",
+    "prinzip": "Vier kurze Zahlen belegen Umfang und Zusage auf einen Blick, klar als Beispiel markiert.",
+    "css": ".zahlen, .zahlen__*",
+    "js": "bewegung.js (data-zaehle, data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Endwerte stehen im HTML."
+  },
+  {
+    "id": "fragen",
+    "name": "Einwand FAQ für Planer",
+    "kategorie": "faq",
+    "selektor": "section[data-abschnitt=\"fragen\"]",
+    "prinzip": "Sieben Einwände zu Kosten, Unterlagen, Dauer, Lichtdaten und Mustern direkt vor dem Formular beantworten.",
+    "css": ".fragen, .fragen__*",
+    "js": "bewegung.js (data-exklusiv)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Antworten sind Beispiele."
+  },
+  {
+    "id": "anfrage",
+    "name": "Anfrage mit drei Anliegen und fünf Feldern",
+    "kategorie": "forms",
+    "selektor": "section[data-abschnitt=\"anfrage\"]",
+    "prinzip": "Ein Formular für Planung, Katalog und Händlerkontakt auf der Startseite: Auswahl des Anliegens statt drei Formulare, fünf Felder mit Feldhinweisen.",
+    "css": ".anfrage, .anfrage__*, .formular",
+    "js": "stil.js (Anliegen vorwählen, Formular ohne Versand)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Turnstile, Versand und Bestätigungsmail baut der Bauablauf."
+  },
+  {
+    "id": "fuss",
+    "name": "Fuß mit Aktion und Kontakt",
+    "kategorie": "footer",
+    "selektor": "footer[data-abschnitt=\"fuss\"]",
+    "prinzip": "Der Fuß wiederholt Hauptaktion, Telefon und Mail für alle, die bis ans Ende lesen.",
+    "css": ".fuss, .fuss__*",
+    "js": "keins",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen."
+  }
+]

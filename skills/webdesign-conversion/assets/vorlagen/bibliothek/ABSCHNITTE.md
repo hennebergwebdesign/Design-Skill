@@ -37,6 +37,9 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t17 t17 | `ueber` | Haltung und Herkunft geben dem Anbieter ein Gesicht, bevor Leistungen verglichen werden. |
 | t18 t18 | `erleben` | Haltung und Herkunft geben dem Anbieter ein Gesicht, bevor Leistungen verglichen werden. |
 | t19 t19 | `stapel` | Haltung und Herkunft geben dem Anbieter ein Gesicht, bevor Leistungen verglichen werden. |
+| t202 Beratung mit Erstgespräch und Anbietervergleich | `zielgruppe` | Fünf Betriebsarten in der Wortwahl der Zielgruppe plus ein ehrlicher Satz, für wen das Angebot nicht passt, sortieren schneller als jede Behauptung. |
+| t205 Praxis mit zwei Zielgruppen und Termin | `methode` | Ein Abschnitt erklärt die Arbeitsweise und sagt ausdrücklich, was nicht versprochen wird, das schafft Vertrauen ohne Heilversprechen. |
+| t207 Mittelständischer Leistungsbetrieb mit Fachbereichen und Direktkontakt | `betrieb` | Ein Satz zur Zusammenarbeit der Fachbereiche, drei Zahlen und ein Schema statt Stockfoto zeigen Größe und Aufbau des Betriebs. |
 | t21 t21 | `paar-unten-sektion` | Haltung und Herkunft geben dem Anbieter ein Gesicht, bevor Leistungen verglichen werden. |
 | t21 t21 | `ueberblick` | Haltung und Herkunft geben dem Anbieter ein Gesicht, bevor Leistungen verglichen werden. |
 | t22 t22 | `leitsatz` | Haltung und Herkunft geben dem Anbieter ein Gesicht, bevor Leistungen verglichen werden. |
@@ -183,6 +186,7 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t13 t13 | `referenzen` | Konkrete Arbeiten belegen die Aussage besser als eine Behauptung, jede mit eigenem Weg. |
 | t16 t16 | `dunkel-2` | Konkrete Arbeiten belegen die Aussage besser als eine Behauptung, jede mit eigenem Weg. |
 | t17 t17 | `faelle` | Konkrete Arbeiten belegen die Aussage besser als eine Behauptung, jede mit eigenem Weg. |
+| t204 Planer und Handwerk mit Projektreferenzen | `projekte` | Referenzen tragen Namen, Ort, Raumtyp, Leistung und Ergebnis, das macht Können prüfbar statt behauptet. |
 | t22 t22 | `faelle` | Konkrete Arbeiten belegen die Aussage besser als eine Behauptung, jede mit eigenem Weg. |
 | t24 t24 | `projekte` | Konkrete Arbeiten belegen die Aussage besser als eine Behauptung, jede mit eigenem Weg. |
 | t26 t26 | `projekte` | Konkrete Arbeiten belegen die Aussage besser als eine Behauptung, jede mit eigenem Weg. |
@@ -207,6 +211,7 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t03 t03 | `dunkel-2` | Ein Vergleich macht den Unterschied sichtbar, den eine Aufzählung nur behauptet. |
 | t09 t09 | `sektion-alt-4` | Ein Vergleich macht den Unterschied sichtbar, den eine Aufzählung nur behauptet. |
 | t113 Nachunternehmerprüfung im Bau | `vergleich` | Die Aussage bleibt stehen, während rechts vier Belegkarten vorbeiziehen, jede mit einem anderen Beweis (Prüfpunkte, Erinnerung, Zeitgewinn, Nachweis). |
+| t202 Beratung mit Erstgespräch und Anbietervergleich | `vergleich` | Eine echte Tabelle vergleicht sechs Kriterien. Jede Zelle trägt Text und Zeichen statt nur Farbe, und eine Zeile gibt zu, wo der Wettbewerber besser ist. |
 | t23 t23 | `vergleich` | Ein Vergleich macht den Unterschied sichtbar, den eine Aufzählung nur behauptet. |
 | t27 t27 | `sek-alt-4` | Ein Vergleich macht den Unterschied sichtbar, den eine Aufzählung nur behauptet. |
 | t56 Fitness Kobalt Kontrast | `vorher` | Ein Vergleich macht den Unterschied sichtbar, den eine Aufzählung nur behauptet. |
@@ -234,6 +239,12 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t15 t15 | `idee` | Die Handlung steht als eigener Abschnitt, mit einem Grund, jetzt zu handeln. |
 | t16 t16 | `abschluss` | Die Handlung steht als eigener Abschnitt, mit einem Grund, jetzt zu handeln. |
 | t17 t17 | `cta` | Die Handlung steht als eigener Abschnitt, mit einem Grund, jetzt zu handeln. |
+| t201 Fitnessstudio mit Preisanker und Probetraining | `leiste` | Auf dem Handy bleiben Hauptaktion und Telefon unten am Rand erreichbar, auf dem Desktop verschwindet die Leiste. |
+| t203 Hersteller mit Produktlinien, Katalog und Planungsanfrage | `katalog` | Ein gezeichneter Katalogtitel macht das Angebot greifbar, drei Inhaltspunkte begründen die Bestellung. |
+| t205 Praxis mit zwei Zielgruppen und Termin | `weiche` | Zwei Karten in zwei Farben sortieren Besucher sofort in ihren Weg, jede mit eigener Aktion und derselben Antwortzusage. |
+| t205 Praxis mit zwei Zielgruppen und Termin | `abschluss` | Das erste Gespräch wird als folgenlos beschrieben, beide Wege und das Telefon stehen noch einmal nebeneinander. |
+| t206 Café und Gastro mit Standorten und Gutschein | `schnell` | Je Standort eine Karte mit Adresse, Zeiten und genau zwei Wegen, Anrufen und Route, damit mobil alles Nötige in zwei Tipps erreichbar ist. |
+| t206 Café und Gastro mit Standorten und Gutschein | `gutschein` | Betrag wählen, Karte zeigt ihn sofort, ein Kaufknopf: der Geschenkweg ist ein eigener Abschnitt statt Fußnote. |
 | t22 t22 | `abschluss` | Die Handlung steht als eigener Abschnitt, mit einem Grund, jetzt zu handeln. |
 | t24 t24 | `jahr` | Die Handlung steht als eigener Abschnitt, mit einem Grund, jetzt zu handeln. |
 | t27 t27 | `sek-abschluss` | Die Handlung steht als eigener Abschnitt, mit einem Grund, jetzt zu handeln. |
@@ -388,6 +399,13 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t18 t18 | `faq` | Einwände werden vor der Handlung beantwortet, in der Reihenfolge ihres Gewichts. |
 | t19 t19 | `faq` | Einwände werden vor der Handlung beantwortet, in der Reihenfolge ihres Gewichts. |
 | t20 t20 | `faq` | Einwände werden vor der Handlung beantwortet, in der Reihenfolge ihres Gewichts. |
+| t201 Fitnessstudio mit Preisanker und Probetraining | `fragen` | Die sieben Fragen, die vor einer Buchung offen sind (Kosten, Bindung, Startgebühr, Einstieg), stehen als Akkordeon neben der Überschrift. |
+| t202 Beratung mit Erstgespräch und Anbietervergleich | `fragen` | Sechs echte Einwände vor dem ersten Gespräch (Kosten, Risiko, Wechselzwang, Tempo, Umfang, Grenzen) als Akkordeon aus details, jeweils nur eine Antwort offen. |
+| t203 Hersteller mit Produktlinien, Katalog und Planungsanfrage | `fragen` | Sieben Einwände zu Kosten, Unterlagen, Dauer, Lichtdaten und Mustern direkt vor dem Formular beantworten. |
+| t204 Planer und Handwerk mit Projektreferenzen | `fragen` | Kosten, Dauer, Vor-Ort, Bestand, Gefallen und Garantie werden vor dem Formular beantwortet. |
+| t205 Praxis mit zwei Zielgruppen und Termin | `fragen` | Acht Einwände vor der Aktion, darunter Kosten, Wartezeit, Vertraulichkeit und was bei akuter Gefahr gilt. |
+| t206 Café und Gastro mit Standorten und Gutschein | `fragen` | Acht Alltagsfragen (Reservierung, Hunde, vegan, Gutschein, Parken) räumen Hürden vor dem Besuch aus. |
+| t207 Mittelständischer Leistungsbetrieb mit Fachbereichen und Direktkontakt | `fragen` | Sechs Einwände als Akkordeon beantworten, was vor dem Anruf zögern lässt: Zuständigkeit, Kosten, Tempo, Objektgröße. |
 | t21 t21 | `faq` | Einwände werden vor der Handlung beantwortet, in der Reihenfolge ihres Gewichts. |
 | t22 t22 | `faq` | Einwände werden vor der Handlung beantwortet, in der Reihenfolge ihres Gewichts. |
 | t23 t23 | `faq` | Einwände werden vor der Handlung beantwortet, in der Reihenfolge ihres Gewichts. |
@@ -545,6 +563,8 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t18 t18 | `story` | Merkmale werden als überschaubare Einheiten gezeigt, jede mit einem Nutzen statt nur einer Eigenschaft. |
 | t18 t18 | `bausteine` | Merkmale werden als überschaubare Einheiten gezeigt, jede mit einem Nutzen statt nur einer Eigenschaft. |
 | t20 t20 | `funktionen` | Merkmale werden als überschaubare Einheiten gezeigt, jede mit einem Nutzen statt nur einer Eigenschaft. |
+| t201 Fitnessstudio mit Preisanker und Probetraining | `studios` | Jeder Standort zeigt Adresse, Fläche, Parken und Zeiten und trägt den Knopf selbst, damit die Buchung dort beginnt, wo die Entscheidung fällt. |
+| t206 Café und Gastro mit Standorten und Gutschein | `vibe` | Drei kurze, versetzte Karten beantworten, warum man bleibt, ohne Symbole und ohne Unterzeile unter der Überschrift. |
 | t21 t21 | `buehne` | Merkmale werden als überschaubare Einheiten gezeigt, jede mit einem Nutzen statt nur einer Eigenschaft. |
 | t21 t21 | `paar` | Merkmale werden als überschaubare Einheiten gezeigt, jede mit einem Nutzen statt nur einer Eigenschaft. |
 | t21 t21 | `einblicke` | Merkmale werden als überschaubare Einheiten gezeigt, jede mit einem Nutzen statt nur einer Eigenschaft. |
@@ -776,6 +796,13 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t18 t18 | `fuss` | Der Fuß liefert Kontakt, Pflichtseiten und die zweite Chance zur Handlung. |
 | t19 t19 | `fuss` | Der Fuß liefert Kontakt, Pflichtseiten und die zweite Chance zur Handlung. |
 | t20 t20 | `fuss` | Der Fuß liefert Kontakt, Pflichtseiten und die zweite Chance zur Handlung. |
+| t201 Fitnessstudio mit Preisanker und Probetraining | `fuss` | Ein ruhiger Fuß sammelt Marke, Navigation, Telefon und Rechtstexte ein. |
+| t202 Beratung mit Erstgespräch und Anbietervergleich | `fuss` | Der Fuß wiederholt Hauptaktion, Telefon und Anschrift, damit auch am Seitenende der nächste Schritt offen ist. |
+| t203 Hersteller mit Produktlinien, Katalog und Planungsanfrage | `fuss` | Der Fuß wiederholt Hauptaktion, Telefon und Mail für alle, die bis ans Ende lesen. |
+| t204 Planer und Handwerk mit Projektreferenzen | `fuss` | Adresse, Telefon, Sprungmarken und Pflichtlinks stehen ruhig an einer Stelle. |
+| t205 Praxis mit zwei Zielgruppen und Termin | `fuss` | Navigation, Telefon, Hauptaktion und der Hinweis auf Notruf und Telefonseelsorge stehen dort, wo Hilfesuchende zuletzt nachsehen. |
+| t206 Café und Gastro mit Standorten und Gutschein | `fuss` | Beide Adressen mit Telefon und die Hauptaktion stehen am Ende noch einmal, ohne Suche. |
+| t207 Mittelständischer Leistungsbetrieb mit Fachbereichen und Direktkontakt | `fuss` | Ein dunkler Fuß wiederholt Adresse, Zentrale und Rechtslinks, ohne eine zweite Aktion zu öffnen. |
 | t21 t21 | `fuss` | Der Fuß liefert Kontakt, Pflichtseiten und die zweite Chance zur Handlung. |
 | t22 t22 | `fuss` | Der Fuß liefert Kontakt, Pflichtseiten und die zweite Chance zur Handlung. |
 | t23 t23 | `fuss` | Der Fuß liefert Kontakt, Pflichtseiten und die zweite Chance zur Handlung. |
@@ -917,6 +944,14 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t18 t18 | `abschluss` | Der Weg zur Anfrage ist kurz, erklärt jedes Feld und nennt, was danach geschieht. |
 | t19 t19 | `abschluss` | Der Weg zur Anfrage ist kurz, erklärt jedes Feld und nennt, was danach geschieht. |
 | t20 t20 | `sektion-oben-klein` | Der Weg zur Anfrage ist kurz, erklärt jedes Feld und nennt, was danach geschieht. |
+| t201 Fitnessstudio mit Preisanker und Probetraining | `kontakt` | Fünf Felder, ein Feldhinweis unter E-Mail und Telefon und die Nummer als Alternative senken die Hürde für die Buchung. |
+| t202 Beratung mit Erstgespräch und Anbietervergleich | `kontakt` | Fünf Felder, Feldhinweise unter E-Mail und Telefon, Versprechen und Direktdraht links: Das Formular fragt nur, was für den Terminvorschlag nötig ist. |
+| t203 Hersteller mit Produktlinien, Katalog und Planungsanfrage | `anfrage` | Ein Formular für Planung, Katalog und Händlerkontakt auf der Startseite: Auswahl des Anliegens statt drei Formulare, fünf Felder mit Feldhinweisen. |
+| t204 Planer und Handwerk mit Projektreferenzen | `kontakt` | Kurzes Formular mit Feldhinweisen und sichtbarer Telefonnummer, Antwortzeit steht daneben. |
+| t205 Praxis mit zwei Zielgruppen und Termin | `kontakt` | Eine Wahl am Anfang schaltet Knopftext und Pflichtfeld um, so bleiben es fünf Felder für beide Zielgruppen. |
+| t206 Café und Gastro mit Standorten und Gutschein | `reservieren` | Name, Standort, E-Mail, Telefon und ein Freitext für Datum, Zeit und Personenzahl, mit Hinweisen unter E-Mail und Telefon; Telefon als Alternative im Text. |
+| t206 Café und Gastro mit Standorten und Gutschein | `newsletter` | Ein Feld, ein Knopf und ein Hinweis auf die Bestätigungsmail halten die Hürde niedrig. |
+| t207 Mittelständischer Leistungsbetrieb mit Fachbereichen und Direktkontakt | `kontakt` | Fünf Felder mit Bedarfswahl, Feldhinweisen unter E-Mail und Telefon und alle vier Durchwahlen daneben: Wer nicht tippen will, ruft an. |
 | t21 t21 | `abschluss` | Der Weg zur Anfrage ist kurz, erklärt jedes Feld und nennt, was danach geschieht. |
 | t22 t22 | `anfrage` | Der Weg zur Anfrage ist kurz, erklärt jedes Feld und nennt, was danach geschieht. |
 | t23 t23 | `abschluss` | Der Weg zur Anfrage ist kurz, erklärt jedes Feld und nennt, was danach geschieht. |
@@ -1029,6 +1064,13 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t18 t18 | `held` | Der erste Bildschirm trägt eine Aussage und eine Hauptaktion, bevor etwas anderes gelesen wird. |
 | t19 t19 | `held` | Der erste Bildschirm trägt eine Aussage und eine Hauptaktion, bevor etwas anderes gelesen wird. |
 | t20 t20 | `held` | Der erste Bildschirm trägt eine Aussage und eine Hauptaktion, bevor etwas anderes gelesen wird. |
+| t201 Fitnessstudio mit Preisanker und Probetraining | `held` | Der Held stellt den Einstiegspreis gegen den Normalpreis und setzt Knopf, Telefon und Beweis direkt darunter, damit die Entscheidung ohne Scrollen möglich ist. |
+| t202 Beratung mit Erstgespräch und Anbietervergleich | `held` | Die Aussage steht links mit Hauptaktion und Telefon nebeneinander, rechts zeigt ein Blatt, was man nach dem Erstgespräch in der Hand hat. Das senkt das Risiko vor dem Klick. |
+| t203 Hersteller mit Produktlinien, Katalog und Planungsanfrage | `held` | Der Held nennt Zielgruppe und Nutzen, bietet Planungsanfrage und Katalog als zwei Wege an und zeigt rechts das Produkt im Raum. |
+| t204 Planer und Handwerk mit Projektreferenzen | `held` | Aussage, Hauptaktion und Telefon links, Beweis rechts: Ergebnis zuerst, dann Beispielzahlen als Beleg. |
+| t205 Praxis mit zwei Zielgruppen und Termin | `held` | Eine Aussage über das Problem und ein ruhiges Bild des Ortes genügen, wenn die Weiche direkt darunter folgt. |
+| t206 Café und Gastro mit Standorten und Gutschein | `held` | Eine h1, die Ort und Anlass nennt, dazu Primäraktion Tisch reservieren und leise Zweitaktion Gutschein, daneben die Bildfläche. |
+| t207 Mittelständischer Leistungsbetrieb mit Fachbereichen und Direktkontakt | `held` | Die Aussage links und die Auswahl Ich brauche X rechts führen jeden Besucher in einem Klick zu seinem Fachbereich, statt ihn Unterseiten suchen zu lassen. |
 | t21 t21 | `held` | Der erste Bildschirm trägt eine Aussage und eine Hauptaktion, bevor etwas anderes gelesen wird. |
 | t22 t22 | `held` | Der erste Bildschirm trägt eine Aussage und eine Hauptaktion, bevor etwas anderes gelesen wird. |
 | t23 t23 | `held` | Der erste Bildschirm trägt eine Aussage und eine Hauptaktion, bevor etwas anderes gelesen wird. |
@@ -1132,6 +1174,10 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t124 Geländerad Vorbestellung | `strecke` | Eine Linie verbindet verstreute Bilder zu einer Strecke, ein wandernder Punkt gibt dem Scrollen ein Ziel und zeigt Weite statt Rastern. |
 | t125 Frischfutter Abo mit schrumpfendem Heldrahmen | `finder` | Wenige Auswahlfelder in einer Leiste führen vom allgemeinen Sortiment zu einem konkreten Vorschlag, bevor jemand 20 Produkte vergleichen muss. |
 | t127 Ökosystem aus Geräten und App | `profil` | Die Seite zeigt am Beispiel, dass das Einzelne zählt statt des Durchschnitts: Auswahl wechselt Erkennung, Werte und Bild. |
+| t203 Hersteller mit Produktlinien, Katalog und Planungsanfrage | `linien` | Vier Linien in einem Raster: Auswahl wechselt Zeichnung, Kurztext und Datenzeilen, damit Planer die Linie finden, ohne zu blättern. |
+| t203 Hersteller mit Produktlinien, Katalog und Planungsanfrage | `oberflaechen` | Farbfelder als Auswahl färben die gezeigte Leuchte sofort um, die Varianten werden gesehen statt aufgezählt. |
+| t204 Planer und Handwerk mit Projektreferenzen | `steuerung` | Der Besucher schaltet drei Szenen und sieht die Wirkung sofort, das erklärt Steuerung besser als ein Absatz. |
+| t206 Café und Gastro mit Standorten und Gutschein | `standorte` | Je Standort Adresse, Öffnungszeiten, Besonderheiten, Anruf und Route in einer Karte, der heutige Tag wird hervorgehoben. |
 
 ### navigation
 
@@ -1186,6 +1232,13 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t18 t18 | `kopf` | Die Kopfzeile hält Orientierung und die Hauptaktion in jedem Bildschirm erreichbar. |
 | t19 t19 | `kopf` | Die Kopfzeile hält Orientierung und die Hauptaktion in jedem Bildschirm erreichbar. |
 | t20 t20 | `kopf` | Die Kopfzeile hält Orientierung und die Hauptaktion in jedem Bildschirm erreichbar. |
+| t201 Fitnessstudio mit Preisanker und Probetraining | `kopf` | Die Hauptaktion steht mit festem Text in jeder Kopfzeile, das Telefon steht als Menüpunkt daneben, auf dem Handy öffnet ein Burger das Menü. |
+| t202 Beratung mit Erstgespräch und Anbietervergleich | `kopf` | Eine durchgehende dunkle Leiste hält fünf Menüpunkte, Telefon und die Hauptaktion immer in Reichweite, auch auf dem Handy. |
+| t203 Hersteller mit Produktlinien, Katalog und Planungsanfrage | `kopf` | Eine helle Leiste hält die Hauptaktion, das Telefon und fünf Menüpunkte in Reichweite, ohne Bild zu überdecken. |
+| t204 Planer und Handwerk mit Projektreferenzen | `kopf` | Telefon und Erstgespräch bleiben beim Scrollen in Reichweite, ohne dass die Navigation über fünf Punkte wächst. |
+| t205 Praxis mit zwei Zielgruppen und Termin | `kopf` | Die Hauptaktion steht immer sichtbar in der Leiste, die zweite Zielgruppe hat ihren eigenen Knopf und das Telefon bleibt in Reichweite. |
+| t206 Café und Gastro mit Standorten und Gutschein | `kopf` | Fünf Menüpunkte, Telefon ab Desktopbreite und die Hauptaktion bleiben in der festen Leiste immer in Reichweite. |
+| t207 Mittelständischer Leistungsbetrieb mit Fachbereichen und Direktkontakt | `kopf` | Eine feste dunkle Leiste hält Hauptaktion und Telefon in Reichweite, das Menü bleibt bei sechs Punkten. |
 | t21 t21 | `kopf` | Die Kopfzeile hält Orientierung und die Hauptaktion in jedem Bildschirm erreichbar. |
 | t22 t22 | `kopf` | Die Kopfzeile hält Orientierung und die Hauptaktion in jedem Bildschirm erreichbar. |
 | t23 t23 | `kopf` | Die Kopfzeile hält Orientierung und die Hauptaktion in jedem Bildschirm erreichbar. |
@@ -1317,6 +1370,8 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t13 t13 | `preise` | Preise oder Pakete werden offen und vergleichbar gezeigt, damit die Entscheidung ohne Anruf möglich ist. |
 | t14 t14 | `preise` | Preise oder Pakete werden offen und vergleichbar gezeigt, damit die Entscheidung ohne Anruf möglich ist. |
 | t20 t20 | `preise` | Preise oder Pakete werden offen und vergleichbar gezeigt, damit die Entscheidung ohne Anruf möglich ist. |
+| t201 Fitnessstudio mit Preisanker und Probetraining | `preise` | Der Preis wird vorgerechnet statt behauptet: Wahl der Erstlaufzeit zeigt Gesamtbetrag, Vergleich und Ersparnis, zwei Tarifkarten tragen je einen eigenen Knopf. |
+| t201 Fitnessstudio mit Preisanker und Probetraining | `wellness` | Zusatzangebote stehen als drei gleiche Karten mit Preis und dem Hinweis auf monatliche Kündbarkeit, ohne den Haupttarif zu überdecken. |
 | t22 t22 | `pakete` | Preise oder Pakete werden offen und vergleichbar gezeigt, damit die Entscheidung ohne Anruf möglich ist. |
 | t23 t23 | `pakete` | Preise oder Pakete werden offen und vergleichbar gezeigt, damit die Entscheidung ohne Anruf möglich ist. |
 | t26 t26 | `preise` | Preise oder Pakete werden offen und vergleichbar gezeigt, damit die Entscheidung ohne Anruf möglich ist. |
@@ -1360,6 +1415,8 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t107 SaaS Agentur Nachtgrün | `problem` | Die Ausgangslage wird benannt, damit die Lösung als Antwort und nicht als Behauptung gelesen wird. |
 | t116 Produktfamilie im Feldversuch | `problem` | Eine einzige große Zahl mit Quelle macht den Schmerz greifbar und glaubwürdig, das Foto bleibt Stimmung. |
 | t119 Fallstudie als Kennzahlen Erzählung | `problem` | Große Aussage links, Erklärung rechts, dann je Problem eine Zeile mit Beschriftung: erst der Mangel, dann die Lösung. |
+| t202 Beratung mit Erstgespräch und Anbietervergleich | `problem` | Vier kurze Alltagssituationen mit Nummer benennen das Problem in der Sprache des Besuchers, bevor eine Leistung genannt wird. |
+| t205 Praxis mit zwei Zielgruppen und Termin | `wiedererkennen` | Sätze in der Sprache der Betroffenen, getrennt nach Privatpersonen und Fachkräften, senken die Schwelle zur Anfrage. |
 
 ### process
 
@@ -1387,6 +1444,12 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t16 t16 | `ablauf` | Ein überschaubarer Ablauf nimmt die Angst vor dem Aufwand, bevor die Handlung verlangt wird. |
 | t19 t19 | `ablauf` | Ein überschaubarer Ablauf nimmt die Angst vor dem Aufwand, bevor die Handlung verlangt wird. |
 | t20 t20 | `ablauf` | Ein überschaubarer Ablauf nimmt die Angst vor dem Aufwand, bevor die Handlung verlangt wird. |
+| t201 Fitnessstudio mit Preisanker und Probetraining | `ablauf` | Drei nummerierte Schritte nehmen die Angst vor dem ersten Besuch und führen zum Knopf. |
+| t202 Beratung mit Erstgespräch und Anbietervergleich | `ablauf` | Drei Schritte, der erste farbig und breiter: Er ist die Handlung, die verkauft wird, und nennt, was der Besucher mitbringen muss (fast nichts). |
+| t203 Hersteller mit Produktlinien, Katalog und Planungsanfrage | `planung` | Vier nummerierte Schritte nehmen die Scheu vor der Anfrage, weil sie zeigen, was danach passiert, und enden in der Aktion. |
+| t204 Planer und Handwerk mit Projektreferenzen | `ablauf` | Vier nummerierte Schritte mit Dauer nehmen die Angst vor dem ersten Gespräch. |
+| t205 Praxis mit zwei Zielgruppen und Termin | `ablauf` | Zwei Abläufe unter einer Wahl nehmen die Angst vor dem Unbekannten und enden jeweils in der passenden Aktion. |
+| t207 Mittelständischer Leistungsbetrieb mit Fachbereichen und Direktkontakt | `ablauf` | Vier nummerierte Schritte nehmen die Sorge vor dem Anruf: Man sieht, was nach der Anfrage passiert. |
 | t21 t21 | `prozess` | Ein überschaubarer Ablauf nimmt die Angst vor dem Aufwand, bevor die Handlung verlangt wird. |
 | t22 t22 | `ablauf` | Ein überschaubarer Ablauf nimmt die Angst vor dem Aufwand, bevor die Handlung verlangt wird. |
 | t23 t23 | `ablauf` | Ein überschaubarer Ablauf nimmt die Angst vor dem Aufwand, bevor die Handlung verlangt wird. |
@@ -1463,6 +1526,9 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t127 Ökosystem aus Geräten und App | `system` | Drei hohe Karten gleicher Form machen ein Ökosystem lesbar: eine Aufgabe je Gerät, jedes mit eigenem Weg zur Detailseite. |
 | t127 Ökosystem aus Geräten und App | `app` | Eine Reihe versetzter Handys zeigt die ganze Plattform in einem Blick und beantwortet, wie es sich anfühlt, damit zu arbeiten. |
 | t19 t19 | `fachgebiete` | Das Angebot wird konkret gezeigt, mit Auswahl und einem klaren nächsten Schritt. |
+| t203 Hersteller mit Produktlinien, Katalog und Planungsanfrage | `neuheiten` | Drei gleiche Karten mit Zeichnung zeigen, was neu ist, und führen jeweils zum Datenblatt im Katalog statt in einen Shop. |
+| t204 Planer und Handwerk mit Projektreferenzen | `leuchten` | Das Handwerk wird gezeigt: drei Leuchtenarten in einfacher Zeichnung machen die Eigenfertigung greifbar. |
+| t206 Café und Gastro mit Standorten und Gutschein | `bestseller` | Drei meistbestellte Gerichte mit Preis machen die Karte greifbar, die Primäraktion folgt direkt darunter. |
 | t35 Restaurant ruhig und eckig | `menue` | Das Angebot wird konkret gezeigt, mit Auswahl und einem klaren nächsten Schritt. |
 | t38 Studio mit Terminbuchung | `angebote` | Das Angebot wird konkret gezeigt, mit Auswahl und einem klaren nächsten Schritt. |
 | t42 Finanz App, drei Varianten | `produkt` | Das Angebot wird konkret gezeigt, mit Auswahl und einem klaren nächsten Schritt. |
@@ -1483,6 +1549,7 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 |---|---|---|
 | t111 Produktleuchte im Tagesverlauf | `bestellen` | Stellen und Arbeitgeberversprechen stehen mit klarem Bewerbungsweg nebeneinander. |
 | t15 t15 | `kauf` | Stellen und Arbeitgeberversprechen stehen mit klarem Bewerbungsweg nebeneinander. |
+| t207 Mittelständischer Leistungsbetrieb mit Fachbereichen und Direktkontakt | `karriere` | Ein einziger dunkler Platz für Recruiting mit drei Stellen, Bewerbungsknopf und Telefon hält die zweite Zielgruppe bedient, ohne die Kundenführung zu stören. |
 | t35 Restaurant ruhig und eckig | `spezial` | Stellen und Arbeitgeberversprechen stehen mit klarem Bewerbungsweg nebeneinander. |
 | t95 Gadget Szenen mit Blasen | `bestellen` | Stellen und Arbeitgeberversprechen stehen mit klarem Bewerbungsweg nebeneinander. |
 
@@ -1517,6 +1584,12 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t16 t16 | `dunkel` | Leistungen stehen als vergleichbare Einheiten nebeneinander, jede mit eigenem Weg. |
 | t17 t17 | `leistungen` | Leistungen stehen als vergleichbare Einheiten nebeneinander, jede mit eigenem Weg. |
 | t19 t19 | `leist` | Leistungen stehen als vergleichbare Einheiten nebeneinander, jede mit eigenem Weg. |
+| t201 Fitnessstudio mit Preisanker und Probetraining | `kurse` | Die große Zahl (über 100 Kurse) wird durch Kursarten und eine Beispielwoche greifbar gemacht, statt nur genannt zu werden. |
+| t202 Beratung mit Erstgespräch und Anbietervergleich | `leistungen` | Jede Leistung steht als Zeile aus Nummer, Beschreibung und dem, was der Kunde behält. Das Ergebnis zählt, nicht die Tätigkeit. |
+| t203 Hersteller mit Produktlinien, Katalog und Planungsanfrage | `wege` | Drei Karten schicken Planer, Händler und Nachschlagende je mit eigenem Satz zur passenden Aktion statt alle zu derselben. |
+| t204 Planer und Handwerk mit Projektreferenzen | `bereiche` | Eine größere dunkle Karte neben zwei gleichen lenkt auf das Kerngeschäft, jede Karte verweist auf Projekte. |
+| t205 Praxis mit zwei Zielgruppen und Termin | `angebote` | Beide Zielgruppen stehen nebeneinander mit gleicher Gewichtung, so findet jede ihre Leistung ohne Umweg. |
+| t207 Mittelständischer Leistungsbetrieb mit Fachbereichen und Direktkontakt | `bereiche` | Vier Karten gleicher Form nennen je Bedarf die Leistungen, eine Ansprechperson, eine Durchwahl und einen Rückrufknopf, der den Bedarf im Formular vorwählt. |
 | t21 t21 | `faecher` | Leistungen stehen als vergleichbare Einheiten nebeneinander, jede mit eigenem Weg. |
 | t22 t22 | `band-akzent` | Leistungen stehen als vergleichbare Einheiten nebeneinander, jede mit eigenem Weg. |
 | t24 t24 | `leistungen` | Leistungen stehen als vergleichbare Einheiten nebeneinander, jede mit eigenem Weg. |
@@ -1583,6 +1656,7 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t118 Projektentwickler mit Bewegtbild Held | `team` | Ein farbiges Band mit hohem Bild und einem Satz, der beim Lesen aufhellt, setzt einen Atemzug zwischen Haltung und Projekte. |
 | t119 Fallstudie als Kennzahlen Erzählung | `team` | Personen als Liste mit Film daneben: die Auswahl macht Menschen vor dem ersten Gespräch greifbar. |
 | t19 t19 | `team` | Namen und Gesichter machen Ansprechpartner greifbar und senken die Hürde zum Kontakt. |
+| t202 Beratung mit Erstgespräch und Anbietervergleich | `ansprechpartner` | Ein Gesicht, ein Werdegang in zwei Sätzen, Telefon und E-Mail direkt neben der Hauptaktion machen aus einer Firma eine Person. |
 | t25 t25 | `team` | Namen und Gesichter machen Ansprechpartner greifbar und senken die Hürde zum Kontakt. |
 | t28 t28 | `team` | Namen und Gesichter machen Ansprechpartner greifbar und senken die Hürde zum Kontakt. |
 | t34 Bistro mit Bogenbildern | `team` | Namen und Gesichter machen Ansprechpartner greifbar und senken die Hürde zum Kontakt. |
@@ -1655,6 +1729,9 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t17 t17 | `zitat` | Fremde Stimmen belegen, was der Anbieter selbst nur behaupten könnte. |
 | t19 t19 | `stimmen` | Fremde Stimmen belegen, was der Anbieter selbst nur behaupten könnte. |
 | t20 t20 | `sektion-alt-2` | Fremde Stimmen belegen, was der Anbieter selbst nur behaupten könnte. |
+| t201 Fitnessstudio mit Preisanker und Probetraining | `beweis` | Drei Bewertungsplätze sind als Platzhalter markiert und verlangen Wortlaut und Quelle, damit kein Beleg erfunden wird. Ein Link führt zu Instagram. |
+| t204 Planer und Handwerk mit Projektreferenzen | `stimmen` | Jede Stimme nennt das Projekt, auf das sie sich bezieht, und lässt sich so gegen die Referenzen lesen. |
+| t206 Café und Gastro mit Standorten und Gutschein | `stimmen` | Drei kurze Zitate in farbigen Karten, klar als Beispiel gekennzeichnet; echte Stimmen nur mit Quelle. |
 | t21 t21 | `dunkel-2` | Fremde Stimmen belegen, was der Anbieter selbst nur behaupten könnte. |
 | t22 t22 | `band-akzent-2` | Fremde Stimmen belegen, was der Anbieter selbst nur behaupten könnte. |
 | t23 t23 | `stimmen` | Fremde Stimmen belegen, was der Anbieter selbst nur behaupten könnte. |
@@ -1751,6 +1828,9 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t14 t14 | `kennzahlen` | Ein unmittelbarer Beleg beantwortet die Frage nach Seriosität, bevor sie gestellt wird. |
 | t18 t18 | `logos` | Ein unmittelbarer Beleg beantwortet die Frage nach Seriosität, bevor sie gestellt wird. |
 | t20 t20 | `vertrauen` | Ein unmittelbarer Beleg beantwortet die Frage nach Seriosität, bevor sie gestellt wird. |
+| t202 Beratung mit Erstgespräch und Anbietervergleich | `zustaendigkeit` | Zwei Spalten sagen offen, was selbst gemacht und was an Partner abgegeben wird. Das schafft Vertrauen vor jedem Bewertungsbaustein. Darunter ein markierter Platz für ein belegtes Zitat. |
+| t203 Hersteller mit Produktlinien, Katalog und Planungsanfrage | `nachweise` | Vier kurze Zahlen belegen Umfang und Zusage auf einen Blick, klar als Beispiel markiert. |
+| t205 Praxis mit zwei Zielgruppen und Termin | `warum` | Vier belegbare Haltungen, Porträtplätze und ein ehrlicher Nachweisblock ersetzen unbelegte Siegel. |
 | t21 t21 | `dunkel` | Ein unmittelbarer Beleg beantwortet die Frage nach Seriosität, bevor sie gestellt wird. |
 | t21 t21 | `zusagen` | Ein unmittelbarer Beleg beantwortet die Frage nach Seriosität, bevor sie gestellt wird. |
 | t23 t23 | `vertrauen` | Ein unmittelbarer Beleg beantwortet die Frage nach Seriosität, bevor sie gestellt wird. |
@@ -2058,6 +2138,48 @@ Referenz: https://www.mypifi.com/ Startseite, eigene Aufnahme
 ### t20 t20
 
 `kopf` (navigation), `held` (hero), `vertrauen` (trust), `funktionen` (features), `ablauf` (process), `sektion-alt` (benefits), `preise` (pricing), `sektion-alt-2` (testimonials), `faq` (faq), `sektion-oben-klein` (forms), `fuss` (footer)
+
+### t201 Fitnessstudio mit Preisanker und Probetraining
+
+Referenz: https://limitless-lifestyle.de/ Startseite, eigene Aufnahme, nur das Prinzip übernommen
+
+`kopf` (navigation), `held` (hero), `preise` (pricing), `ablauf` (process), `kurse` (services), `studios` (features), `wellness` (pricing), `beweis` (testimonials), `fragen` (faq), `kontakt` (forms), `fuss` (footer), `leiste` (cta)
+
+### t202 Beratung mit Erstgespräch und Anbietervergleich
+
+Referenz: https://aureus-consulting.de/ Startseite, eigene Aufnahme
+
+`kopf` (navigation), `held` (hero), `problem` (problem), `leistungen` (services), `zielgruppe` (about), `ablauf` (process), `zustaendigkeit` (trust), `ansprechpartner` (team), `vergleich` (comparison), `fragen` (faq), `kontakt` (forms), `fuss` (footer)
+
+### t203 Hersteller mit Produktlinien, Katalog und Planungsanfrage
+
+Referenz: https://lumexx.de/ Startseite, eigene Aufnahme, nur das Prinzip übernommen
+
+`kopf` (navigation), `held` (hero), `wege` (services), `neuheiten` (product), `linien` (interactive), `oberflaechen` (interactive), `katalog` (cta), `planung` (process), `nachweise` (trust), `fragen` (faq), `anfrage` (forms), `fuss` (footer)
+
+### t204 Planer und Handwerk mit Projektreferenzen
+
+Referenz: https://morenolichtmiteffekt.de/ Startseite, eigene Aufnahme
+
+`kopf` (navigation), `held` (hero), `bereiche` (services), `projekte` (cases), `ablauf` (process), `leuchten` (product), `steuerung` (interactive), `stimmen` (testimonials), `fragen` (faq), `kontakt` (forms), `fuss` (footer)
+
+### t205 Praxis mit zwei Zielgruppen und Termin
+
+Referenz: https://juna-therapie.de/ Startseite, eigene Aufnahme
+
+`kopf` (navigation), `held` (hero), `weiche` (cta), `angebote` (services), `wiedererkennen` (problem), `methode` (about), `warum` (trust), `ablauf` (process), `fragen` (faq), `abschluss` (cta), `kontakt` (forms), `fuss` (footer)
+
+### t206 Café und Gastro mit Standorten und Gutschein
+
+Referenz: https://sorella-cafe.de/ Startseite, eigene Aufnahme, nur das Prinzip übernommen
+
+`kopf` (navigation), `held` (hero), `schnell` (cta), `vibe` (features), `bestseller` (product), `gutschein` (cta), `stimmen` (testimonials), `standorte` (interactive), `fragen` (faq), `reservieren` (forms), `newsletter` (forms), `fuss` (footer)
+
+### t207 Mittelständischer Leistungsbetrieb mit Fachbereichen und Direktkontakt
+
+Referenz: https://dig-sanitaetsdienst.de/ und https://www.heidemann-gebaeudetechnik.de/ Startseiten, eigene Aufnahme, nur das Prinzip übernommen
+
+`kopf` (navigation), `held` (hero), `bereiche` (services), `ablauf` (process), `betrieb` (about), `karriere` (recruiting), `fragen` (faq), `kontakt` (forms), `fuss` (footer)
 
 ### t21 t21
 

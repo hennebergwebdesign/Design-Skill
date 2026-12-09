@@ -1,7 +1,11 @@
 # Template-Bibliothek
 
-Hundertsiebenundzwanzig eigenständige Seitenvorlagen, branchenneutral, ohne Build, ohne Abhängigkeit, ohne Fremdserver. Jede Vorlage ist ein Ordner
-(`t01` bis `t127`, Überblick in `index.html`) mit `index.html`, `marke.css`, `stil.css` und `INFO.md`. Gemeinsam genutzt wird `_basis/`.
+Hundertvierunddreißig eigenständige Seitenvorlagen, branchenneutral, ohne Build, ohne Abhängigkeit, ohne Fremdserver. Jede Vorlage ist ein Ordner
+(`t01` bis `t127` und `t201` bis `t207`, Überblick in `index.html`) mit `index.html`, `marke.css`, `stil.css` und `INFO.md`. Gemeinsam genutzt wird `_basis/`.
+
+## Conversion Auswahl
+
+`t201` bis `t207` stehen in der Galerie oben in eigenem Bereich. Sie sind aus ausgelieferten Live Seiten der Agentur entstanden (Fitness, Beratung, Hersteller, Planer, Praxis, Gastro, Leistungsbetrieb), je mit einem einzigen Ziel, und erfüllen das Conversion Raster ohne Fehler. Eine Vorlage gehört dazu, wenn `KARTE.json` `"conversion_auswahl": true` trägt; die Karte in `index.html` steht dann im Bereich `auswahl`. Wirkung auf Anfragen ist nicht gemessen.
 
 ## Benutzen
 

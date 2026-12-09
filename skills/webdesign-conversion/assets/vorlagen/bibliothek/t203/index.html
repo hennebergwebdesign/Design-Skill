@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leuchten für Planer, Katalog und Planungsanfrage | Marke</title>
+<meta name="description" content="Leuchten und Lichtsysteme in vier Oberflächen. Katalog mit Datenblättern anfordern oder Ihr Projekt direkt anfragen. Antwort des Planungsteams in 2 Werktagen.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../_basis/schriften.css">
+<link rel="stylesheet" href="marke.css">
+<link rel="stylesheet" href="../_basis/basis.css">
+<link rel="stylesheet" href="stil.css">
+<!-- Strukturierte Daten: Beispielwerte, vor der Auslieferung durch echte Angaben ersetzen. Keine Bewertungen erfunden. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Markenname Leuchten",
+  "url": "https://beispiel.invalid/",
+  "description": "Hersteller von Leuchten und Lichtsystemen für Objekt und Wohnen. Katalog und Planungsanfrage für Planer, Architekten und Händler.",
+  "logo": "https://beispiel.invalid/logo.svg",
+  "address": { "@type": "PostalAddress", "streetAddress": "Musterstraße 1", "postalCode": "00000", "addressLocality": "Musterstadt", "addressCountry": "DE" },
+  "contactPoint": [
+    { "@type": "ContactPoint", "contactType": "Planungsanfrage", "telephone": "+490000000000", "email": "planung@beispiel.invalid", "availableLanguage": "de" }
+  ]
+}
+</script>
+</head>
+<body id="top">
+<a class="sprunglink" href="#inhalt">Zum Inhalt springen</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="z-verlauf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffbf47" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffbf47" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <symbol id="i-pfeil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4H18A15 15 0 0 1 3 6V4z"/></symbol>
+
+  <!-- Eigene Zeichnungen, nur gerade Kanten. Farben über Klassen z-* aus stil.css (Tokens aus marke.css), z-v nimmt die gewählte Oberfläche -->
+  <symbol id="z-pendel" viewBox="0 0 240 280">
+    <rect class="z-d" x="20" y="8" width="200" height="12"/>
+    <rect class="z-d" x="118" y="20" width="4" height="96"/>
+    <polygon class="z-v" points="82,116 158,116 196,200 44,200"/>
+    <rect class="z-s" x="44" y="200" width="152" height="10"/>
+    <polygon class="z-kegel" points="44,210 196,210 226,278 14,278"/>
+  </symbol>
+  <symbol id="z-decke" viewBox="0 0 240 280">
+    <rect class="z-d" x="10" y="8" width="220" height="12"/>
+    <rect class="z-v" x="52" y="20" width="136" height="54"/>
+    <rect class="z-s" x="52" y="74" width="136" height="10"/>
+    <polygon class="z-kegel" points="52,84 188,84 232,278 8,278"/>
+  </symbol>
+  <symbol id="z-wand" viewBox="0 0 240 280">
+    <rect class="z-d" x="0" y="0" width="64" height="280"/>
+    <rect class="z-d" x="64" y="118" width="44" height="14"/>
+    <rect class="z-v" x="104" y="96" width="96" height="58"/>
+    <rect class="z-s" x="104" y="154" width="96" height="8"/>
+    <polygon class="z-kegel" points="104,162 200,162 236,278 76,278"/>
+  </symbol>
+  <symbol id="z-schiene" viewBox="0 0 240 280">
+    <rect class="z-d" x="8" y="8" width="224" height="12"/>
+    <rect class="z-v" x="34" y="20" width="14" height="58"/>
+    <rect class="z-s" x="26" y="78" width="30" height="8"/>
+    <rect class="z-d" x="114" y="20" width="12" height="18"/>
+    <polygon class="z-v" points="96,38 144,38 156,90 84,90"/>
+    <rect class="z-s" x="84" y="90" width="72" height="8"/>
+    <rect class="z-v" x="192" y="20" width="14" height="40"/>
+    <polygon class="z-v" points="180,60 218,60 226,104 172,104"/>
+    <polygon class="z-kegel" points="26,86 56,86 74,278 8,278"/>
+    <polygon class="z-kegel" points="84,98 156,98 206,278 34,278"/>
+  </symbol>
+  <symbol id="z-spot" viewBox="0 0 240 200">
+    <rect class="z-d" x="8" y="8" width="224" height="12"/>
+    <rect class="z-d" x="104" y="20" width="32" height="20"/>
+    <polygon class="z-v" points="84,40 156,40 166,104 74,104"/>
+    <rect class="z-s" x="74" y="104" width="92" height="8"/>
+    <polygon class="z-kegel" points="74,112 166,112 214,200 26,200"/>
+  </symbol>
+  <symbol id="z-steh" viewBox="0 0 240 320">
+    <rect class="z-d" x="70" y="296" width="100" height="12"/>
+    <rect class="z-d" x="116" y="90" width="8" height="206"/>
+    <polygon class="z-v" points="78,30 162,30 176,90 64,90"/>
+    <rect class="z-s" x="64" y="90" width="112" height="8"/>
+  </symbol>
+</svg>
+
+<header class="kopf" data-abschnitt="kopf">
+  <div class="wrap kopf__leiste">
+    <a class="kopf__logo" href="#top" aria-label="Markenname, zur Startseite"><span class="kopf__zeichen" aria-hidden="true"></span>Markenname</a>
+    <nav class="kopf__nav" id="hauptnav" aria-label="Hauptnavigation" data-menue-ziel>
+      <ul class="kopf__menue">
+        <li><a href="#linien">Produktlinien</a></li>
+        <li><a href="#oberflaechen">Oberflächen</a></li>
+        <li><a href="#katalog">Katalog</a></li>
+        <li><a href="#planung">Planung</a></li>
+        <li><a href="#fragen">Fragen</a></li>
+        <li class="kopf__tel"><a href="tel:+490000000000"><svg width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-tel"/></svg>0000 000 000</a></li>
+      </ul>
+    </nav>
+    <a class="knopf kopf__knopf" href="#anfrage">Planungsanfrage<span class="kopf__rest"> stellen</span></a>
+    <button class="kopf__burger" type="button" data-menue aria-expanded="false" aria-controls="hauptnav">
+      <span class="sr-nur">Menü öffnen oder schließen</span>
+      <span class="burger" aria-hidden="true"></span>
+    </button>
+  </div>
+</header>
+
+<main id="inhalt">
+
+<section class="held dunkel" aria-labelledby="held-titel" data-abschnitt="held">
+  <div class="wrap held__raster">
+    <div class="held__text">
+      <!-- Heldformel: Planer, Architekten und Händler (Zielgruppe) bekommen Leuchten und Lichtsysteme aus eigener Fertigung (Angebot) mit Katalog, Datenblättern und Planungshilfe (Nutzen), nächster Schritt ist die Planungsanfrage, alternativ der Katalog. -->
+      <h1 id="held-titel">Leuchten und Lichtsysteme, die Planer sicher spezifizieren</h1>
+      <p class="held__lead">Pendel, Decke, Wand und Schienensystem in vier Oberflächen, mit Datenblättern, Lichtdaten und einem Planungsteam, das Ihr Projekt mitrechnet.</p>
+      <div class="held__aktion">
+        <a class="knopf knopf--licht" href="#anfrage" data-anliegen="planung">Planungsanfrage stellen<svg width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-pfeil"/></svg></a>
+        <a class="knopf knopf--rand" href="#katalog" data-anliegen="katalog">Katalog anfordern</a>
+      </div>
+      <p class="held__tel">Lieber sprechen? <a href="tel:+490000000000">0000 000 000</a>, Montag bis Freitag.</p>
+      <ul class="held__belege" role="list">
+        <li data-beispiel><strong>2 Werktage</strong> bis zur ersten Rückmeldung</li>
+        <li data-beispiel><strong>120 Seiten</strong> Katalog mit Datenblättern</li>
+        <li data-beispiel><strong>5 Jahre</strong> Garantie auf die Leuchte</li>
+      </ul>
+      <p class="held__hinweis" data-beispiel>Beispielangaben, durch geprüfte Werte des Herstellers ersetzen.</p>
+    </div>
+    <div class="held__buehne" aria-hidden="true">
+      <svg class="szene" viewBox="0 0 600 600" focusable="false">
+        <rect class="z-d" x="30" y="30" width="540" height="14"/>
+        <rect class="z-d" x="138" y="44" width="4" height="136"/>
+        <polygon class="z-k" points="102,180 178,180 204,246 76,246"/>
+        <rect class="z-s" x="76" y="246" width="128" height="10"/>
+        <polygon class="z-kegel szene__licht" points="76,256 204,256 246,500 34,500"/>
+        <rect class="z-d" x="298" y="44" width="4" height="86"/>
+        <polygon class="z-k" points="262,130 338,130 364,196 236,196"/>
+        <rect class="z-s" x="236" y="196" width="128" height="10"/>
+        <polygon class="z-kegel szene__licht" points="236,206 364,206 408,500 192,500"/>
+        <rect class="z-d" x="458" y="44" width="4" height="116"/>
+        <polygon class="z-k" points="422,160 498,160 524,226 396,226"/>
+        <rect class="z-s" x="396" y="226" width="128" height="10"/>
+        <polygon class="z-kegel szene__licht" points="396,236 524,236 566,500 354,500"/>
+        <rect class="z-d" x="30" y="500" width="540" height="16"/>
+        <rect class="z-d" x="70" y="516" width="16" height="64"/>
+        <rect class="z-d" x="514" y="516" width="16" height="64"/>
+      </svg>
+      <p class="held__bildhinweis" data-beispiel>Platzhalterzeichnung, durch Raumfoto der Leuchten im Einsatz ersetzen.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wege sektion" id="wege" aria-labelledby="wege-titel" data-abschnitt="wege">
+  <div class="wrap">
+    <h2 id="wege-titel" data-zeig>Drei Wege zu Ihrem Projekt</h2>
+    <ul class="wege__liste" role="list" data-staffel>
+      <li class="wege__karte" data-zeig>
+        <h3>Planer und Architekten</h3>
+        <p>Lichtkonzept, Leuchtenliste und Berechnung zu Ihrem Grundriss. Sie schicken Maße und Pläne, wir liefern den Vorschlag.</p>
+        <a class="textlink" href="#anfrage" data-anliegen="planung">Projekt schildern<svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-pfeil"/></svg></a>
+      </li>
+      <li class="wege__karte" data-zeig>
+        <h3>Fachhandel und Elektro</h3>
+        <p>Konditionen, Musterleuchten und Schulung für Ihr Team. Wir nennen Ihnen den Ansprechpartner für Ihr Gebiet.</p>
+        <a class="textlink" href="#anfrage" data-anliegen="handel">Händlerkontakt anfragen<svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-pfeil"/></svg></a>
+      </li>
+      <li class="wege__karte" data-zeig>
+        <h3>Erst einmal nachschlagen</h3>
+        <p>Der Katalog führt alle Linien, Maße und Lichtdaten. Gedruckt per Post oder als PDF per E-Mail.</p>
+        <a class="textlink" href="#katalog" data-anliegen="katalog">Zum Katalog<svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-pfeil"/></svg></a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="neu sektion" id="neuheiten" aria-labelledby="neu-titel" data-abschnitt="neuheiten">
+  <div class="wrap">
+    <h2 id="neu-titel" data-zeig>Neu im Sortiment</h2>
+    <ul class="neu__liste" role="list" data-staffel>
+      <li class="neu__karte" data-zeig>
+        <svg class="neu__bild z-karte" viewBox="0 0 240 200" role="img" aria-label="Zeichnung eines Systemspots an der Schiene"><use href="#z-spot"/></svg>
+        <h3>Systemspot Beispiel A</h3>
+        <p>Dreh und schwenkbar, für die Schiene. Beispieltext zur Linse und zum Abstrahlwinkel.</p>
+        <a class="textlink" href="#katalog" data-anliegen="katalog">Datenblatt im Katalog<svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-pfeil"/></svg></a>
+      </li>
+      <li class="neu__karte" data-zeig>
+        <svg class="neu__bild z-karte" viewBox="0 0 240 280" role="img" aria-label="Zeichnung einer Pendelleuchte"><use href="#z-pendel"/></svg>
+        <h3>Pendelleuchte Beispiel B</h3>
+        <p>Höhenverstellbar mit Schirm aus Glas. Beispieltext zur Aufhängung und zur Dimmung.</p>
+        <a class="textlink" href="#katalog" data-anliegen="katalog">Datenblatt im Katalog<svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-pfeil"/></svg></a>
+      </li>
+      <li class="neu__karte" data-zeig>
+        <svg class="neu__bild z-karte" viewBox="0 0 240 320" role="img" aria-label="Zeichnung einer Stehleuchte"><use href="#z-steh"/></svg>
+        <h3>Stehleuchte Beispiel C</h3>
+        <p>Indirektes Licht für Büro und Wohnen. Beispieltext zu Lichtfarbe und Schalter.</p>
+        <a class="textlink" href="#katalog" data-anliegen="katalog">Datenblatt im Katalog<svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-pfeil"/></svg></a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="linien sektion" id="linien" aria-labelledby="linien-titel" data-abschnitt="linien">
+  <div class="wrap" data-profil>
+    <h2 id="linien-titel" data-zeig>Vier Produktlinien, ein Raster</h2>
+    <div class="linien__raster">
+      <div class="linien__wahl" role="group" aria-label="Produktlinie wählen">
+        <button type="button" data-profil-wahl="0" aria-pressed="true">Pendelleuchten</button>
+        <button type="button" data-profil-wahl="1" aria-pressed="false">Deckenleuchten</button>
+        <button type="button" data-profil-wahl="2" aria-pressed="false">Wandleuchten</button>
+        <button type="button" data-profil-wahl="3" aria-pressed="false">Schienensystem</button>
+      </div>
+      <div class="linien__tafeln">
+        <article class="linien__tafel" data-profil-tafel="0">
+          <svg class="linien__bild z-karte" viewBox="0 0 240 280" role="img" aria-label="Zeichnung einer Pendelleuchte"><use href="#z-pendel"/></svg>
+          <div class="linien__inhalt">
+            <h3>Pendelleuchten</h3>
+            <p>Für Tische, Tresen und hohe Räume. Seilaufhängung mit stufenloser Höhe, Schirm in vier Oberflächen. Beispieltext.</p>
+            <dl class="daten" data-beispiel>
+              <div><dt>Lichtfarbe</dt><dd>2700 bis 3000 K</dd></div>
+              <div><dt>Dimmung</dt><dd>DALI und Phasenabschnitt</dd></div>
+              <div><dt>Schutzart</dt><dd>IP20</dd></div>
+            </dl>
+            <a class="textlink" href="#anfrage" data-anliegen="planung">Pendelleuchten anfragen<svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-pfeil"/></svg></a>
+          </div>
+        </article>
+        <article class="linien__tafel" data-profil-tafel="1">
+          <svg class="linien__bild z-karte" viewBox="0 0 240 280" role="img" aria-label="Zeichnung einer Deckenleuchte"><use href="#z-decke"/></svg>
+          <div class="linien__inhalt">
+            <h3>Deckenleuchten</h3>
+            <p>Flache Bauhöhe für Flur, Büro und Verkauf. Aufbau und Einbau mit gleicher Optik. Beispieltext.</p>
+            <dl class="daten" data-beispiel>
+              <div><dt>Lichtfarbe</dt><dd>3000 oder 4000 K</dd></div>
+              <div><dt>Dimmung</dt><dd>DALI</dd></div>
+              <div><dt>Schutzart</dt><dd>IP20, Bad IP44</dd></div>
+            </dl>
+            <a class="textlink" href="#anfrage" data-anliegen="planung">Deckenleuchten anfragen<svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-pfeil"/></svg></a>
+          </div>
+        </article>
+        <article class="linien__tafel" data-profil-tafel="2">
+          <svg class="linien__bild z-karte" viewBox="0 0 240 280" role="img" aria-label="Zeichnung einer Wandleuchte"><use href="#z-wand"/></svg>
+          <div class="linien__inhalt">
+            <h3>Wandleuchten</h3>
+            <p>Blendarmes Licht für Treppenhaus, Hotelflur und Empfang. Auf und abstrahlend wählbar. Beispieltext.</p>
+            <dl class="daten" data-beispiel>
+              <div><dt>Lichtfarbe</dt><dd>2700 oder 3000 K</dd></div>
+              <div><dt>Dimmung</dt><dd>Phasenabschnitt</dd></div>
+              <div><dt>Schutzart</dt><dd>IP20</dd></div>
+            </dl>
+            <a class="textlink" href="#anfrage" data-anliegen="planung">Wandleuchten anfragen<svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-pfeil"/></svg></a>
+          </div>
+        </article>
+        <article class="linien__tafel" data-profil-tafel="3">
+          <svg class="linien__bild z-karte" viewBox="0 0 240 280" role="img" aria-label="Zeichnung eines Schienensystems mit Leuchten"><use href="#z-schiene"/></svg>
+          <div class="linien__inhalt">
+            <h3>Schienensystem</h3>
+            <p>Eine Schiene, viele Leuchten: Spots und Pendel lassen sich ohne Werkzeug versetzen. Beispieltext.</p>
+            <dl class="daten" data-beispiel>
+              <div><dt>Spannung</dt><dd>230 V</dd></div>
+              <div><dt>Schienenlänge</dt><dd>bis 3 m, ablängbar</dd></div>
+              <div><dt>Dimmung</dt><dd>DALI und App</dd></div>
+            </dl>
+            <a class="textlink" href="#anfrage" data-anliegen="planung">Schienensystem anfragen<svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-pfeil"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </div>
+    <p class="linien__hinweis" data-beispiel>Alle technischen Werte sind Beispiele und stammen nicht vom Hersteller.</p>
+  </div>
+</section>
+
+<section class="ober sektion dunkel" id="oberflaechen" aria-labelledby="ober-titel" data-abschnitt="oberflaechen">
+  <div class="wrap ober__raster">
+    <div class="ober__text">
+      <h2 id="ober-titel" data-zeig>Vier Oberflächen für jede Linie</h2>
+      <p data-zeig>Wählen Sie eine Oberfläche, die Leuchte zeigt sie sofort. Jede Linie gibt es in allen vier, damit sich ein Projekt nicht an einer Farbe entscheidet.</p>
+      <fieldset class="ober__wahl">
+        <legend>Oberfläche wählen</legend>
+        <input class="sr-nur" type="radio" name="oberflaeche" id="o-weiss" value="weiss" checked>
+        <label for="o-weiss"><span class="ober__chip ober__chip--weiss"></span>Weiß</label>
+        <input class="sr-nur" type="radio" name="oberflaeche" id="o-schwarz" value="schwarz">
+        <label for="o-schwarz"><span class="ober__chip ober__chip--schwarz"></span>Schwarz</label>
+        <input class="sr-nur" type="radio" name="oberflaeche" id="o-chrom" value="chrom">
+        <label for="o-chrom"><span class="ober__chip ober__chip--chrom"></span>Chrom</label>
+        <input class="sr-nur" type="radio" name="oberflaeche" id="o-sand" value="sand">
+        <label for="o-sand"><span class="ober__chip ober__chip--sand"></span>Sand</label>
+        <p class="ober__info" data-beispiel>Beispielangabe: Muster der Oberflächen auf Anfrage, Lieferzeit je Oberfläche prüfen.</p>
+      </fieldset>
+      <a class="knopf knopf--licht" href="#anfrage" data-anliegen="planung">Planungsanfrage stellen<svg width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-pfeil"/></svg></a>
+    </div>
+    <div class="ober__buehne" aria-hidden="true">
+      <svg class="ober__lampe" viewBox="0 0 240 280" focusable="false"><use href="#z-pendel"/></svg>
+    </div>
+  </div>
+</section>
+
+<section class="katalog sektion" id="katalog" aria-labelledby="katalog-titel" data-abschnitt="katalog">
+  <div class="wrap katalog__raster">
+    <div class="katalog__titelbild" aria-hidden="true">
+      <div class="katalog__buch">
+        <span class="katalog__marke">Markenname</span>
+        <span class="katalog__jahr">Katalog 2027</span>
+      </div>
+    </div>
+    <div class="katalog__text">
+      <h2 id="katalog-titel" data-zeig>Der Katalog mit allen Datenblättern</h2>
+      <p data-zeig>Alle Linien, Maße, Lichtdaten und Anschlussarten an einem Ort, zum Weitergeben an Bauherren und Fachplaner.</p>
+      <ul class="katalog__inhalt" role="list" data-zeig>
+        <li>Maße, Gewichte und Lichtströme je Leuchte</li>
+        <li>Lichtverteilungskurven zum Import in die Planungssoftware</li>
+        <li>Tabelle der Oberflächen und Dimmarten</li>
+      </ul>
+      <div class="katalog__aktion">
+        <a class="knopf" href="#anfrage" data-anliegen="katalog">Katalog anfordern</a>
+        <p class="katalog__format" data-beispiel>Beispielangabe: 120 Seiten, gedruckt per Post oder als PDF per E-Mail.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="planung sektion" id="planung" aria-labelledby="planung-titel" data-abschnitt="planung">
+  <div class="wrap">
+    <h2 id="planung-titel" data-zeig>So läuft Ihre Planung ab</h2>
+    <ol class="planung__schritte" data-staffel>
+      <li data-zeig>
+        <span class="planung__nr" aria-hidden="true">1</span>
+        <h3>Projekt schildern</h3>
+        <p>Sie senden Raumart, Maße und, wenn vorhanden, Grundriss als PDF oder DWG.</p>
+      </li>
+      <li data-zeig>
+        <span class="planung__nr" aria-hidden="true">2</span>
+        <h3>Lichtkonzept erhalten</h3>
+        <p>Das Planungsteam schlägt Linien, Positionen und Dimmung vor und rechnet die Beleuchtungsstärke nach.</p>
+      </li>
+      <li data-zeig>
+        <span class="planung__nr" aria-hidden="true">3</span>
+        <h3>Angebot und Muster</h3>
+        <p>Sie bekommen Stückliste, Preis und auf Wunsch eine Musterleuchte zur Abnahme.</p>
+      </li>
+      <li data-zeig>
+        <span class="planung__nr" aria-hidden="true">4</span>
+        <h3>Lieferung und Montage</h3>
+        <p>Die Lieferung folgt dem Bauablauf, Montagehinweise liegen jeder Leuchte bei.</p>
+      </li>
+    </ol>
+    <div class="planung__abschluss" data-zeig>
+      <a class="knopf" href="#anfrage" data-anliegen="planung">Planungsanfrage stellen<svg width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-pfeil"/></svg></a>
+      <p class="planung__frist" data-beispiel>Beispielangabe: Rückmeldung in 2 Werktagen, Lichtkonzept in 5 Werktagen.</p>
+    </div>
+  </div>
+</section>
+
+<section class="zahlen sektion dunkel" aria-labelledby="zahlen-titel" data-abschnitt="nachweise">
+  <div class="wrap">
+    <h2 id="zahlen-titel" data-zeig>Was Sie von uns erwarten können</h2>
+    <ul class="zahlen__liste" role="list" data-staffel>
+      <li data-zeig data-beispiel><span class="zahlen__wert"><span data-zaehle="120">120</span></span><span class="zahlen__name">Katalogseiten mit Datenblättern</span></li>
+      <li data-zeig data-beispiel><span class="zahlen__wert"><span data-zaehle="4">4</span></span><span class="zahlen__name">Oberflächen je Linie</span></li>
+      <li data-zeig data-beispiel><span class="zahlen__wert"><span data-zaehle="2">2</span> Werktage</span><span class="zahlen__name">bis zur ersten Rückmeldung</span></li>
+      <li data-zeig data-beispiel><span class="zahlen__wert"><span data-zaehle="5">5</span> Jahre</span><span class="zahlen__name">Garantie auf die Leuchte</span></li>
+    </ul>
+    <p class="zahlen__hinweis" data-beispiel>Beispielzahlen, keine Belege. Vor der Auslieferung durch geprüfte Werte ersetzen oder entfernen.</p>
+  </div>
+</section>
+
+<section class="fragen sektion" id="fragen" aria-labelledby="fragen-titel" data-abschnitt="fragen">
+  <div class="wrap fragen__raster">
+    <h2 id="fragen-titel" data-zeig>Was Planer vor der Anfrage wissen möchten</h2>
+    <div class="fragen__liste" data-exklusiv data-zeig>
+      <details><summary>Was kostet die Planung?</summary><p>Das Lichtkonzept ist bei Auftrag kostenfrei. Beispielantwort, Bedingungen je Hersteller festlegen.</p></details>
+      <details><summary>Welche Unterlagen brauchen Sie von mir?</summary><p>Raumart, Maße und die gewünschte Stimmung reichen für den Start. Ein Grundriss als PDF oder DWG beschleunigt es. Beispielantwort.</p></details>
+      <details><summary>Wie schnell bekomme ich eine Antwort?</summary><p>Innerhalb von zwei Werktagen. Bei Projekten mit Frist nennen Sie uns das Datum im Formular. Beispielantwort, Frist prüfen.</p></details>
+      <details><summary>Gibt es Lichtdaten für meine Planungssoftware?</summary><p>Ja, Lichtverteilungsdaten stehen je Leuchte bereit und gehen mit dem Katalog heraus. Beispielantwort, Formate prüfen.</p></details>
+      <details><summary>Kann ich Muster der Oberflächen sehen?</summary><p>Ja, Farbmuster verschicken wir kostenfrei, Musterleuchten auf Anfrage. Beispielantwort.</p></details>
+      <details><summary>Beliefern Sie auch Endkunden direkt?</summary><p>Wir liefern über den Fachhandel. Wir nennen Ihnen den Partner in Ihrer Region. Beispielantwort.</p></details>
+      <details><summary>Wie lange dauert die Lieferung?</summary><p>Standardleuchten sind in der Regel in wenigen Wochen lieferbar, Sonderlängen später. Beispielantwort, Lieferzeiten je Linie prüfen.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="anfrage sektion dunkel" id="anfrage" aria-labelledby="anfrage-titel" data-abschnitt="anfrage">
+  <div class="wrap anfrage__raster">
+    <div class="anfrage__text">
+      <h2 id="anfrage-titel" data-zeig>Ihr Projekt oder Ihr Katalog in einer Anfrage</h2>
+      <p data-zeig>Fünf Angaben genügen. Das Planungsteam meldet sich mit Rückfragen, falls etwas fehlt.</p>
+      <ol class="anfrage__folge" data-zeig>
+        <li>Sie senden das Formular, wir bestätigen den Eingang per E-Mail.</li>
+        <li>Ein Planer des Teams prüft Ihre Angaben und ruft bei Bedarf an.</li>
+        <li>Sie erhalten Katalog, Vorschlag oder Händlerkontakt.</li>
+      </ol>
+      <p class="anfrage__tel" data-zeig>Direkt sprechen: <a href="tel:+490000000000">0000 000 000</a></p>
+    </div>
+    <!-- Cloudflare Turnstile: im Projekt hier <div class="cf-turnstile" data-sitekey="PLATZHALTER"></div> einsetzen und serverseitig prüfen. Kein Schlüssel in der Vorlage -->
+    <form class="formular" id="anfrage-formular" data-formular action="#" method="post" novalidate data-zeig>
+      <div class="formular__feld formular__feld--breit"><label for="f-name">Name und Büro oder Firma</label><input id="f-name" name="name" type="text" autocomplete="name" placeholder="Vor und Nachname, Firma" required></div>
+      <div class="formular__feld"><label for="f-mail">E-Mail</label><input id="f-mail" name="email" type="email" autocomplete="email" placeholder="name@beispiel.invalid" required><small class="feld__hinweis">Dorthin senden wir Bestätigung und Katalog.</small></div>
+      <div class="formular__feld"><label for="f-tel">Telefon</label><input id="f-tel" name="telefon" type="tel" autocomplete="tel" placeholder="0000 000 000"><small class="feld__hinweis">Nur für Rückfragen zum Projekt, freiwillig.</small></div>
+      <div class="formular__feld formular__feld--breit"><label for="f-anliegen">Ihr Anliegen</label>
+        <select id="f-anliegen" name="anliegen">
+          <option value="planung">Planungsanfrage zu einem Projekt</option>
+          <option value="katalog">Katalog anfordern</option>
+          <option value="handel">Händlerkontakt</option>
+        </select>
+      </div>
+      <div class="formular__feld formular__feld--breit"><label for="f-projekt">Projekt in zwei Sätzen</label><textarea id="f-projekt" name="projekt" rows="3" placeholder="Zum Beispiel: Empfang und Flur im Bürohaus, 180 m², Fertigstellung im Herbst."></textarea></div>
+      <p class="formular__recht formular__feld--breit">Mit dem Absenden stimmen Sie der Verarbeitung Ihrer Angaben für diese Anfrage zu. Mehr dazu in der <a href="#fuss">Datenschutzerklärung</a>.</p>
+      <button class="knopf formular__senden" type="submit">Planungsanfrage stellen</button>
+      <p class="formular__meldung formular__feld--breit" data-formular-meldung role="status" hidden>Beispielformular: In dieser Vorlage wird nichts gesendet. Turnstile, Bestätigungsmail und Versand baut der Bauablauf.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="fuss" id="fuss" data-abschnitt="fuss">
+  <div class="wrap fuss__raster">
+    <div class="fuss__marke">
+      <p class="fuss__logo">Markenname</p>
+      <p>Leuchten und Lichtsysteme für Objekt und Wohnen, gefertigt in Musterstadt.</p>
+      <a class="knopf knopf--licht" href="#anfrage">Planungsanfrage stellen</a>
+    </div>
+    <nav aria-label="Produkt">
+      <p class="fuss__titel">Produkt</p>
+      <ul role="list"><li><a href="#linien">Produktlinien</a></li><li><a href="#oberflaechen">Oberflächen</a></li><li><a href="#katalog">Katalog</a></li></ul>
+    </nav>
+    <div class="fuss__kontakt">
+      <p class="fuss__titel">Kontakt</p>
+      <ul role="list">
+        <li><a href="tel:+490000000000">0000 000 000</a></li>
+        <li><a href="mailto:planung@beispiel.invalid">planung@beispiel.invalid</a></li>
+        <li>Musterstraße 1, 00000 Musterstadt</li>
+      </ul>
+    </div>
+    <nav aria-label="Rechtliches">
+      <p class="fuss__titel">Rechtliches</p>
+      <ul role="list"><li><a href="#fuss">Impressum</a></li><li><a href="#fuss">Datenschutz</a></li></ul>
+    </nav>
+  </div>
+  <p class="wrap fuss__klein">Beispielseite einer Vorlage, alle Angaben sind Platzhalter.</p>
+</footer>
+
+<script src="../_basis/bewegung.js"></script>
+<script src="stil.js"></script>
+</body>
+</html>
