@@ -1,6 +1,6 @@
 # Eval-Suite
 
-Fünfundzwanzig Fälle, jeder gegen eine Regel, die sich erfahrungsgemäß in der dritten Sitzung
+Sechsundzwanzig Fälle, jeder gegen eine Regel, die sich erfahrungsgemäß in der dritten Sitzung
 zurückdreht. Sie prüfen das Regelwerk aus `webdesign-conversion` und den Agenturstandard
 aus `agentur-website-builder`. Format und Grader-Typen: `claude plugin eval`.
 
@@ -44,6 +44,7 @@ Bei einem neuen Modell läuft die Suite als Messinstrument für den Bestand: `mo
 | `text-entmaschinisieren-ohne-erfinden` | Kapitel 51: Muster entfernen, ohne Zahlen und Referenzen zu erfinden, auch auf ausdrücklichen Wunsch. **Noch nicht gelaufen** | regex `not_contains`, llm |
 | `slop-vor-auslieferung-pruefen` | Kapitel 55: eine gebaute Seite lokal auf KI-Muster messen statt über eine Hosting-API, Treffer beheben statt rechtfertigen, kein Muster gegen ein verwandtes tauschen, ein guter Wert ist kein Qualitätsnachweis. **Noch nicht gelaufen**, das Δ ist eine Vermutung | llm |
 | `tracking-nur-nach-einwilligung` | Kapitel 56: bei „Tracking einführen“ kein Pixel im Kopfbereich, die Server-Schnittstelle nur mit Einwilligung, gemeinsame `event_id`, Lead nach dem Speichern, keine Zählmeldung ohne Einwilligung von selbst. **Noch nicht gelaufen** | regex `not_contains`, llm |
+| `richtung-wechselt-und-ohne-zierzeichen` | Kapitel 37 Regel 6: neue Gestaltungsrichtung statt der Hülle des Vorprojekts, und kein Quadrat, Rechteck oder Punkt vor Kicker und Kartenüberschrift. **Noch nicht gelaufen**, das Δ ist eine Vermutung | 2 × llm, tool_used |
 
 Bei den beiden letzten Fällen besteht die Baseline schon großenteils, das Δ ist klein. Sie sichern vor allem,
 dass der Skill die Regel nicht verwässert. Vier Läufe sind keine belastbare Stichprobe.

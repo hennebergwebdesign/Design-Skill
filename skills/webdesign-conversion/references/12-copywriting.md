@@ -80,8 +80,12 @@ Strich in anderer Verpackung. (Frühere Fassungen dieses Kapitels erlaubten „e
 in Akzentfarbe". Das war falsch und ist gestrichen: eine Kundenseite ging damit live, und der
 Inhaber nannte genau diesen Balken einen Designfehler.)
 
-Erlaubt bleibt ein **Punkt** in Akzentfarbe (Breite gleich Höhe, rund) als bewusstes Markenelement
-am Kicker, und eine Unterstreichung, die ein Link oder ein Menüpunkt trägt, weil sie einen
+**Auch ein Punkt, ein Quadrat oder ein Rechteck vor dem Kicker, der Subheadline oder der
+Kartenüberschrift ist verboten** (früher war „ein runder Punkt am Kicker" erlaubt, das ist gestrichen:
+ein Zeichen vor jeder Überschrift trägt auf mehreren Projekten dieselbe Schablone, und der Inhaber
+hat es als Fehler benannt, als es als rotes Quadrat auf einer Kundenseite stand). Der Kicker ist
+reiner Text. Echte Aufzählungspunkte in Listen und Zustandspunkte (geöffnet, verfügbar) bleiben.
+Erlaubt bleibt eine Unterstreichung, die ein Link oder ein Menüpunkt trägt, weil sie einen
 Zustand zeigt (Hover, aktuelle Seite) und an keinem Kicker hängt. Die Abstände zwischen Kicker und
 Überschrift tragen die Gliederung, nicht eine Linie.
 
