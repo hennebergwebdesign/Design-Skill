@@ -1,0 +1,30 @@
+/* marke.css der Vorlagen t301 bis t304: Ausgangswerte nach dem That's it. Design System. Marke wechseln = diese Werte ändern, sonst nichts.
+   Kontrast (selbst gerechnet, WCAG): jeweils Text auf Fläche, Mindestwert 4,5 zu 1 (Text) und 3 zu 1 (Bedienelement). */
+:root{
+  --flaeche:#0e0e0e;            /* Schwarz */
+  --flaeche-alt:#1a1a1a;        /* Karten */
+  --flaeche-dunkel:#0e0e0e;
+  --text:#f4f1ea;               /* auf Fläche 17,1 zu 1 */
+  --text-leise:#b9b6ae;         /* auf Fläche 9,5 zu 1, auf Fläche alt 8,6 zu 1 */
+  --linie:#2a2a2a;
+  --akzent:#dc9832;             /* genau eine Akzentfarbe: Gold. Als Text auf Fläche 7,9 zu 1, auf Fläche alt 7,1 zu 1 */
+  --akzent-text:#0e0e0e;        /* auf Gold 7,9 zu 1 */
+  --schrift-titel:'League Spartan',system-ui,sans-serif;
+  --schrift-text:'Montserrat',system-ui,sans-serif;
+  --radius-knopf:0;
+  --radius-karte:0;
+  --radius-bild:0;
+
+  /* Zusatztokens dieser Vorlagen */
+  --titel-gewicht:900;
+  --titel-spur:-0.02em;
+  --schrift-kopf:'Barlow Condensed',system-ui,sans-serif;   /* Überzeilen und Navigation, immer in Versalien */
+  --akzent-hover:#e8ab4e;       /* Hover der Goldflächen, Text darauf 9,5 zu 1 */
+  --akzent-auf-hell:#92600f;    /* Gold als Schrift auf hellem Grund: auf Hell 4,8 zu 1, auf Weiß 5,4 zu 1 */
+  --hell:#f4f1ea;               /* helle Abschnitte als Kontrast */
+  --text-auf-hell:#0e0e0e;      /* auf Hell 17,1 zu 1 */
+  --text-leise-auf-hell:#4a4740;/* auf Hell 8,2 zu 1 */
+  --feld-rand:#8a867d;          /* Rand der Eingabefelder auf Fläche 5,3 zu 1, auf Fläche alt 4,8 zu 1 (Bedienelement, mindestens 3 zu 1) */
+  --weiss:#ffffff;
+  --kopf-grund:rgba(26,26,26,.94);
+}

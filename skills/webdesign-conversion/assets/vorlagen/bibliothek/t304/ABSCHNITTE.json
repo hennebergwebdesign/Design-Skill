@@ -1,0 +1,162 @@
+[
+  {
+    "id": "kopf",
+    "name": "Schwebende Kopfleiste",
+    "kategorie": "navigation",
+    "selektor": "header[data-abschnitt=\"kopf\"]",
+    "prinzip": "Eine abgesetzte Leiste bleibt über jedem Abschnitt lesbar und hält Hauptaktion und höchstens vier Ziele in Reichweite.",
+    "css": ".kopf, .kopf__nav, .marke",
+    "js": "bewegung.js (Abschnittsanzeige)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Symbol und Marke sind reines CSS (.marke::before). Telefon (.kopf__tel) erscheint ab 72em, Symbol i-telefon aus dem Symbolblock. "
+  },
+  {
+    "id": "held",
+    "name": "Zentrierter Held mit Förderaussage",
+    "kategorie": "hero",
+    "selektor": "section[data-abschnitt=\"held\"]",
+    "prinzip": "Die Aussage nennt die Förderhöhe im Titel, eine Unterzeile die Dauer, und eine Leiste mit vier Eckdaten steht direkt darunter.",
+    "css": ".held4, .leiste",
+    "js": "bewegung.js (data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Förderhöhe nur mit Rechtsgrundlage und Stand. Plakette 'Förderfähig' nur, wenn zutreffend."
+  },
+  {
+    "id": "kennzahlenleiste",
+    "name": "Kennzahlenleiste mit vier Eckdaten",
+    "kategorie": "trust",
+    "selektor": "div[data-abschnitt=\"kennzahlenleiste\"]",
+    "prinzip": "Vier kurze Werte in einer Karte (Dauer, Förderquote, Zuschuss, Träger) beantworten die ersten Fragen ohne Absatz.",
+    "css": ".leiste, .zahl, .zahl-label",
+    "js": "keins",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Werte mit Quelle."
+  },
+  {
+    "id": "rechner",
+    "name": "Förderrechner in drei Fragen",
+    "kategorie": "interactive",
+    "selektor": "section[data-abschnitt=\"rechner\"]",
+    "prinzip": "Drei Auswahlfragen (Größe, Personen, Tarifbindung) liefern eine Schätzung mit Beispielrechnung und führen mit dem Ergebnis direkt ins Gespräch.",
+    "css": ".rechner, .rechner__*",
+    "js": "stil.js (Rechner)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Quoten und Kosten im Skript sind Beispielwerte (KOSTEN_JE_PERSON, Quoten aus den Antworten). Vor Livegang gegen die Rechtslage prüfen. Ohne JavaScript stehen die Fragen untereinander."
+  },
+  {
+    "id": "warum-jetzt",
+    "name": "Dunkle Begründung mit drei Zahlen",
+    "kategorie": "problem",
+    "selektor": "section[data-abschnitt=\"warum-jetzt\"]",
+    "prinzip": "Links die Aussage, rechts drei goldene Zahlen mit je einem Satz Quelle begründen, warum jetzt der Zeitpunkt ist.",
+    "css": ".warum, .warum__zahlen",
+    "js": "bewegung.js (data-zaehle)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Jede Zahl mit Quelle und Jahr."
+  },
+  {
+    "id": "bausteine",
+    "name": "Drei Bausteine mit Werkzeugleiste",
+    "kategorie": "features",
+    "selektor": "section[data-abschnitt=\"bausteine\"]",
+    "prinzip": "Drei Karten sagen, was das Programm besonders macht, darunter eine Leiste mit den eingesetzten Werkzeugen als Marken.",
+    "css": ".bausteine3, .werkzeuge",
+    "js": "bewegung.js (data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Werkzeuge nur nennen, die wirklich im Programm vorkommen."
+  },
+  {
+    "id": "lehrplan",
+    "name": "Lehrplan als vier Modulkarten",
+    "kategorie": "process",
+    "selektor": "section[data-abschnitt=\"lehrplan\"]",
+    "prinzip": "Vier gleiche Karten mit Modulnummer, Dauer, Titel und vier Inhalten machen 16 Monate überschaubar.",
+    "css": ".module, .modul",
+    "js": "bewegung.js (data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Inhalte stimmen mit der Beschreibung des Trägers überein."
+  },
+  {
+    "id": "woche",
+    "name": "Wochenraster mit Live Terminen",
+    "kategorie": "process",
+    "selektor": "section[data-abschnitt=\"woche\"]",
+    "prinzip": "Fünf Spalten Montag bis Freitag zeigen, wann Pflicht (Gold) und wann freiwillig ist, und beantworten 'neben dem Job?' sichtbar.",
+    "css": ".woche, .tag, .wochenfeld",
+    "js": "bewegung.js (data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Zeiten sind Beispiele."
+  },
+  {
+    "id": "profile",
+    "name": "Drei Profile mit Haken",
+    "kategorie": "benefits",
+    "selektor": "section[data-abschnitt=\"profile\"]",
+    "prinzip": "Drei Karten mit goldenem Haken sagen, für wen das Programm gedacht ist, in einem Satz je Profil.",
+    "css": ".profile, .profil2, .ikone",
+    "js": "bewegung.js (data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Symbol i-haken aus dem Symbolblock."
+  },
+  {
+    "id": "foerdertabelle",
+    "name": "Quotentabelle nach Größe",
+    "kategorie": "pricing",
+    "selektor": "section[data-abschnitt=\"foerdertabelle\"]",
+    "prinzip": "Eine Tabelle mit Kopfzeile in Hell und der ersten Zeile hervorgehoben nennt die Quote je Unternehmensgröße, scrollbar auf kleinen Schirmen.",
+    "css": ".tabelle, .tabelle-feld",
+    "js": "keins",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Echte semantische Tabelle mit caption und scope. Werte sind Beispiele, vor Livegang prüfen."
+  },
+  {
+    "id": "beispielrechnung",
+    "name": "Beispielrechnung mit Ergebnis",
+    "kategorie": "pricing",
+    "selektor": "div[data-abschnitt=\"beispielrechnung\"]",
+    "prinzip": "Zwei Karten, links die Rechnung mit Zahlen, rechts das Ergebnis als Liste, machen aus der Quote einen Betrag.",
+    "css": ".beispielrechnung",
+    "js": "keins",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Rechnung muss nachvollziehbar sein."
+  },
+  {
+    "id": "ablauf",
+    "name": "Vier Schritte mit Zuständigkeit",
+    "kategorie": "process",
+    "selektor": "section[data-abschnitt=\"ablauf\"]",
+    "prinzip": "Vier Karten mit Nummernquadrat, Satz und Markierung 'durch uns' oder 'durch den Träger' klären, wer was tut.",
+    "css": ".ablauf4, .schritt__nr, .wer",
+    "js": "bewegung.js (data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Zuständigkeit exakt wie im Vertrag."
+  },
+  {
+    "id": "partner",
+    "name": "Partnerkarte mit Ansprechperson",
+    "kategorie": "about",
+    "selektor": "section[data-abschnitt=\"partner\"]",
+    "prinzip": "Eine Karte erklärt die Kooperation, daneben steht die Ansprechperson des Partners mit Kontakt: Vertrauen durch eine Person statt Logo.",
+    "css": ".partner, .partner__karte",
+    "js": "keins",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Kontaktdaten des Partners nur mit Freigabe."
+  },
+  {
+    "id": "faq",
+    "name": "Fragen als Karten mit Plus",
+    "kategorie": "faq",
+    "selektor": "section[data-abschnitt=\"faq\"]",
+    "prinzip": "Fünf Einwände als einzeln aufklappbare Karten ohne Trennlinien, die erste steht offen, jede Antwort hat höchstens drei Sätze.",
+    "css": ".faq, .faq details",
+    "js": "keins (details und summary)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Ohne JavaScript voll bedienbar. Antworten müssen im Projekt stimmen, nie Platzhalter lassen."
+  },
+  {
+    "id": "abschluss",
+    "name": "Abschlussfläche in Gold",
+    "kategorie": "cta",
+    "selektor": "section[data-abschnitt=\"abschluss\"]",
+    "prinzip": "Eine Goldfläche mit einer Aussage und einem Knopf: 'in 30 Minuten klären'.",
+    "css": ".abschluss",
+    "js": "keins",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Genau ein Gold pro Seite."
+  },
+  {
+    "id": "fuss",
+    "name": "Fuß mit Newsletter und Linkspalten",
+    "kategorie": "footer",
+    "selektor": "footer[data-abschnitt=\"fuss\"]",
+    "prinzip": "Eine Aussage mit Eintragsfeld links und vier kurze Linkspalten rechts halten den Fuß nützlich statt voll.",
+    "css": ".fuss, .fuss__*",
+    "js": "stil.js (Formular ohne Versand)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Eintragsfeld sendet in der Vorlage nichts, Versand mit Double Opt In baut der Bauablauf."
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "id": "kopf",
+    "name": "Schwebende Kopfleiste",
+    "kategorie": "navigation",
+    "selektor": "header[data-abschnitt=\"kopf\"]",
+    "prinzip": "Eine abgesetzte Leiste bleibt über jedem Abschnitt lesbar und hält Hauptaktion und höchstens vier Ziele in Reichweite.",
+    "css": ".kopf, .kopf__nav, .marke",
+    "js": "bewegung.js (Abschnittsanzeige)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Symbol und Marke sind reines CSS (.marke::before). Telefon (.kopf__tel) erscheint ab 72em, Symbol i-telefon aus dem Symbolblock. Hier nur zwei Sprungmarken (Inhalt, Fragen) statt Menü, damit nichts vom Formular ablenkt."
+  },
+  {
+    "id": "held",
+    "name": "Held mit Dokumentstapel und Video",
+    "kategorie": "hero",
+    "selektor": "section[data-abschnitt=\"held\"]",
+    "prinzip": "Eine Zahl in der Aussage, drei Punkte, ein Knopf und rechts ein Stapel aus zwei Blättern mit einer Videofläche zeigen, was man bekommt, noch bevor man scrollt.",
+    "css": ".held3, .stapel, .stapel__*",
+    "js": "bewegung.js (data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Stapel durch echtes Vorschaubild des Dokuments ersetzen."
+  },
+  {
+    "id": "logoband",
+    "name": "Logoband unter dem Held",
+    "kategorie": "trust",
+    "selektor": "div[data-abschnitt=\"logoband\"]",
+    "prinzip": "Ein langsam laufendes Band aus Kundennamen direkt unter dem Knopf beantwortet 'für wen'.",
+    "css": ".logoband, .band, .band__spur (basis.css)",
+    "js": "keins (CSS Animation)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Echte Logos mit Alt Text."
+  },
+  {
+    "id": "hebel",
+    "name": "Drei Hebel mit gezeichneter Grafik",
+    "kategorie": "benefits",
+    "selektor": "section[data-abschnitt=\"hebel\"]",
+    "prinzip": "Drei Karten mit je einer kleinen Zeichnung (Kurve, Balken, Fluss) und zwei Sätzen sagen, was man lernt, ohne Fotos zu brauchen.",
+    "css": ".hebel, .hebel__bild",
+    "js": "bewegung.js (data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Zeichnungen sind SVG im HTML, Farben über Tokens."
+  },
+  {
+    "id": "zahlenstimmen",
+    "name": "Zahlenstimmen mit Davor und Danach",
+    "kategorie": "testimonials",
+    "selektor": "section[data-abschnitt=\"zahlenstimmen\"]",
+    "prinzip": "Vier Karten mit Porträt, Zitat und zwei Kästen 'davor / aktuell' verbinden Stimme und Ergebnis, auf kleinen Schirmen als Spur.",
+    "css": ".zahlenstimmen, .zs, .zs__werte",
+    "js": "keins (CSS Scroll Snap)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Nur belegte Fälle, Hinweis auf Einzelfälle darunter."
+  },
+  {
+    "id": "bausteine",
+    "name": "Vier Bausteine der Vorlage",
+    "kategorie": "features",
+    "selektor": "section[data-abschnitt=\"bausteine\"]",
+    "prinzip": "Vier nummerierte Karten mit Mini Oberfläche, Titel und Satz zeigen, was im Dokument steckt, bevor man es hat.",
+    "css": ".bausteine, .baustein, .baustein__bild",
+    "js": "bewegung.js (data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Mini Oberflächen durch echte Ausschnitte ersetzen, wenn sie freigegeben sind."
+  },
+  {
+    "id": "belege",
+    "name": "Drei Messwerte als Säulengrafik",
+    "kategorie": "trust",
+    "selektor": "section[data-abschnitt=\"belege\"]",
+    "prinzip": "Drei Karten mit Säulen und einer Zeile Messwert ('8.700 Mails, 5 %, 45 Chancen') zeigen ungeschönt, wie ein System aussieht.",
+    "css": ".belege, .beleg, .beleg__bild",
+    "js": "bewegung.js (data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Echte Auswertung einsetzen, Zeitraum und Quelle nennen."
+  },
+  {
+    "id": "passt",
+    "name": "Passt und passt nicht in zwei Tafeln",
+    "kategorie": "comparison",
+    "selektor": "section[data-abschnitt=\"passt\"]",
+    "prinzip": "Zwei Tafeln filtern vor dem Formular, wer die Vorlage nutzen soll und wer nicht.",
+    "css": ".passt, .passt__tafel--ja, .passt__tafel--nein",
+    "js": "keins",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Ausschlüsse ehrlich."
+  },
+  {
+    "id": "erfahrung",
+    "name": "Erfahrung in einer Zeile",
+    "kategorie": "trust",
+    "selektor": "section[data-abschnitt=\"erfahrung\"]",
+    "prinzip": "Ein Satz und zwei Zahlen in einer Zeile ersetzen eine Über uns Seite an dieser Stelle.",
+    "css": ".erfahrung, .zahl",
+    "js": "bewegung.js (data-zaehle)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Zahlen belegen."
+  },
+  {
+    "id": "faq",
+    "name": "Fragen als Karten mit Plus",
+    "kategorie": "faq",
+    "selektor": "section[data-abschnitt=\"faq\"]",
+    "prinzip": "Fünf Einwände als einzeln aufklappbare Karten ohne Trennlinien, die erste steht offen, jede Antwort hat höchstens drei Sätze.",
+    "css": ".faq, .faq details",
+    "js": "keins (details und summary)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Ohne JavaScript voll bedienbar. Antworten müssen im Projekt stimmen, nie Platzhalter lassen."
+  },
+  {
+    "id": "formular",
+    "name": "Formular als Quiz in der Karte",
+    "kategorie": "forms",
+    "selektor": "section[data-abschnitt=\"formular\"]",
+    "prinzip": "Links die Zusage, rechts eine Karte mit zwei Auswahlfragen und erst dann Name und Mail: die Hürde steigt in Schritten.",
+    "css": ".formular-karte, .quiz--karte, .wahl, .quiz__*",
+    "js": "stil.js (Quiz)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Ohne JavaScript stehen alle Schritte untereinander. Versand, Turnstile und Bestätigung baut der Bauablauf."
+  },
+  {
+    "id": "ueber",
+    "name": "Über uns mit Team und Knopf",
+    "kategorie": "about",
+    "selektor": "section[data-abschnitt=\"ueber\"]",
+    "prinzip": "Ein Teamfoto links, Geschichte und zwei Wege (selbst umsetzen oder gemeinsam) rechts, mit einem Knopf zurück zum Formular.",
+    "css": ".ueber, .ueber__bild",
+    "js": "keins",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Teamfoto einsetzen."
+  },
+  {
+    "id": "fuss",
+    "name": "Schmaler Fuß mit Plattformhinweis",
+    "kategorie": "footer",
+    "selektor": "footer[data-abschnitt=\"fuss\"]",
+    "prinzip": "Nur Rechtslinks und der Hinweis, dass die Seite nicht mit einer Werbeplattform verbunden ist, halten den Fuß der Anzeigenseite kurz.",
+    "css": ".fuss, .fuss__unten",
+    "js": "keins",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Plattformhinweis nur, wenn Anzeigen auf dieser Seite landen."
+  }
+]
