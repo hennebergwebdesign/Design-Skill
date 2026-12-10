@@ -33,6 +33,11 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t12 t12 | `ueber` | Haltung und Herkunft geben dem Anbieter ein Gesicht, bevor Leistungen verglichen werden. |
 | t120 Bodentest per Probe mit Zeitachse | `fachperson` | Eine benannte Person mit Fachgebiet und Unterschrift macht aus dem Versprechen eine Zuständigkeit, die Methodenkarte führt zur Quelle. |
 | t124 Geländerad Vorbestellung | `geschichte` | Drei Aufnahmen und ein kurzer Ursprungstext machen aus Technik eine Haltung und geben dem Käufer einen Grund, dem Hersteller zu vertrauen. |
+| t128 Rahmenseite mit Kerben und Pfad | `einstieg` | Eine Szene mit Plakette (Beispielzahl) steht neben dem Versprechen, alles aus einer Hand zu liefern. |
+| t128 Rahmenseite mit Kerben und Pfad | `standort` | Eine dunkle Karte mit Adresse und Aktion liegt über einer Kartenfläche und nennt Ort und Besuchsregel. |
+| t129 Förderberatung fürs Handwerk | `einsatz` | Dunkle Fläche mit Adresse und Aktion links und gezeichneter Kartenkarte rechts ersetzt eine Fremdkarte. |
+| t130 Preis gegen Nutzen für Arbeitgeber | `vorstellen` | Ein kurzer persönlicher Text mit Porträt gibt dem Angebot ein Gesicht, bevor die Einwände beantwortet werden. |
+| t131 Stufenmodell einer Weiterbildung | `standort` | Eine gezeichnete Kartenskizze ersetzt die Karteneinbettung, daneben stehen Adresse, Anfahrt und Zeiten; die Markierung pulst leise. |
 | t16 t16 | `ueber` | Haltung und Herkunft geben dem Anbieter ein Gesicht, bevor Leistungen verglichen werden. |
 | t17 t17 | `ueber` | Haltung und Herkunft geben dem Anbieter ein Gesicht, bevor Leistungen verglichen werden. |
 | t18 t18 | `erleben` | Haltung und Herkunft geben dem Anbieter ein Gesicht, bevor Leistungen verglichen werden. |
@@ -123,6 +128,8 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t121 Quellwasser Dosen Bühne | `anlaesse` | Eine große Aussage über einer ruhigen Landschaft, darunter drei Situationen: Nutzen als Alltagsbild. |
 | t122 Fahrzeugwahl mit Technikbühne | `besch` | Zwei Kennzahlen mit Symbol unter einem Freisteller machen den Nutzen in Sekunden greifbar, ohne Tabelle. |
 | t126 Notizclip, Produktseite mit Bühnen | `einsatz` | Drei Orte mit je einem Satz machen den Alltagsnutzen greifbar und führen mit einer Aktion zur Bestellung. |
+| t129 Förderberatung fürs Handwerk | `nutzen` | Ein dunkles Band mit drei Karten verschiedener Breite und der Hauptaktion darunter. |
+| t130 Preis gegen Nutzen für Arbeitgeber | `vorteile` | Zwei gleich hohe Karten, eine für Arbeitgeber, eine für Mitarbeitende, zeigen den Nutzen beider Seiten und vermeiden das Gefühl, nur einer gewinne. |
 | t16 t16 | `werte` | Der Nutzen wird aus Sicht der Zielgruppe benannt, nicht aus Sicht des Anbieters. |
 | t16 t16 | `dunkel-3` | Der Nutzen wird aus Sicht der Zielgruppe benannt, nicht aus Sicht des Anbieters. |
 | t17 t17 | `vorteile` | Der Nutzen wird aus Sicht der Zielgruppe benannt, nicht aus Sicht des Anbieters. |
@@ -180,6 +187,7 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t118 Projektentwickler mit Bewegtbild Held | `projekt-gross` | Ein Projekt in voller Breite nach dem Raster gibt dem Besten mehr Gewicht und beendet die Liste mit einem Bild, an das man sich erinnert. |
 | t119 Fallstudie als Kennzahlen Erzählung | `verlauf` | Eine klebende Anzeigetafel folgt der gelesenen Phase und macht aus Text eine Entwicklung mit Zahlen. |
 | t119 Fallstudie als Kennzahlen Erzählung | `ergebnis` | Neben jeder Kennzahl steht ihr Diagramm, so wird die Aussage nachprüfbar statt behauptet. |
+| t128 Rahmenseite mit Kerben und Pfad | `projekte` | Eine waagerechte Spur mit Einrasten und runden Pfeilen zeigt Beispiele, jede Karte trägt ein Namensschild und den Hinweis Beispiel. |
 | t13 t13 | `referenzen` | Konkrete Arbeiten belegen die Aussage besser als eine Behauptung, jede mit eigenem Weg. |
 | t16 t16 | `dunkel-2` | Konkrete Arbeiten belegen die Aussage besser als eine Behauptung, jede mit eigenem Weg. |
 | t17 t17 | `faelle` | Konkrete Arbeiten belegen die Aussage besser als eine Behauptung, jede mit eigenem Weg. |
@@ -207,6 +215,8 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t03 t03 | `dunkel-2` | Ein Vergleich macht den Unterschied sichtbar, den eine Aufzählung nur behauptet. |
 | t09 t09 | `sektion-alt-4` | Ein Vergleich macht den Unterschied sichtbar, den eine Aufzählung nur behauptet. |
 | t113 Nachunternehmerprüfung im Bau | `vergleich` | Die Aussage bleibt stehen, während rechts vier Belegkarten vorbeiziehen, jede mit einem anderen Beweis (Prüfpunkte, Erinnerung, Zeitgewinn, Nachweis). |
+| t128 Rahmenseite mit Kerben und Pfad | `vergleich` | Zwei Weißkarten auf Dunkel stellen Einzelbeteiligte (Kreuze) und eine Hand (Haken) gegenüber, die Linie der guten Seite trägt die Akzentfarbe. |
+| t131 Stufenmodell einer Weiterbildung | `wege` | Zwei gleich gebaute Karten stellen zwei Lernformen mit demselben Inhalt nebeneinander und vergleichen vier Merkmale Zeile für Zeile. |
 | t23 t23 | `vergleich` | Ein Vergleich macht den Unterschied sichtbar, den eine Aufzählung nur behauptet. |
 | t27 t27 | `sek-alt-4` | Ein Vergleich macht den Unterschied sichtbar, den eine Aufzählung nur behauptet. |
 | t56 Fitness Kobalt Kontrast | `vorher` | Ein Vergleich macht den Unterschied sichtbar, den eine Aufzählung nur behauptet. |
@@ -230,6 +240,8 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t124 Geländerad Vorbestellung | `finale` | Der Abschluss nennt Preis und Anzahlung offen neben dem Hauptknopf, und die zählende Skala macht den Weg zur Entscheidung körperlich spürbar. |
 | t125 Frischfutter Abo mit schrumpfendem Heldrahmen | `starter` | Eine dunkle, gewölbte Fläche mit einer klaren Hauptaktion und drei Zusagen setzt am Ende einen starken Kontrast und senkt die Hürde mit einem kleinen Einstieg. |
 | t127 Ökosystem aus Geräten und App | `starterset` | Vor dem Formular wiederholt ein ruhiger Bildraum das Angebot in drei Zeilen und die eine Aktion mit Telefon als zweiter Weg. |
+| t129 Förderberatung fürs Handwerk | `erstgespraech` | Eine gerundete Bildtafel trägt eine Aussagekarte und wiederholt die Hauptaktion. |
+| t130 Preis gegen Nutzen für Arbeitgeber | `start` | Drei gleich große Einstiege mit je einer eigenen Aktion lassen Besucher den Aufwand selbst wählen, vom Anruf bis zur Unterlage. |
 | t14 t14 | `start` | Die Handlung steht als eigener Abschnitt, mit einem Grund, jetzt zu handeln. |
 | t15 t15 | `idee` | Die Handlung steht als eigener Abschnitt, mit einem Grund, jetzt zu handeln. |
 | t16 t16 | `abschluss` | Die Handlung steht als eigener Abschnitt, mit einem Grund, jetzt zu handeln. |
@@ -380,7 +392,11 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t125 Frischfutter Abo mit schrumpfendem Heldrahmen | `faq` | Sechs Einwände mit kurzer Antwort, links erklärende Überschrift und Hilfe, rechts das Akkordeon, nehmen Zweifel vor der Bestellung, ohne die Seite zu verlängern. |
 | t126 Notizclip, Produktseite mit Bühnen | `faq` | Einwände stehen nach Themen gruppiert hinter Reitern, jede Antwort aufklappbar, und ein Kasten daneben holt Unentschiedene ans Telefon. |
 | t127 Ökosystem aus Geräten und App | `fragen` | Sechs Einwände beantworten die Kaufhürden direkt vor der Aktion, ein Eintrag offen hält die Liste ruhig. |
+| t128 Rahmenseite mit Kerben und Pfad | `fragen` | Sechs details mit Plus, das sich zum Kreuz dreht, beantworten Einwände unmittelbar vor dem letzten Aufruf. |
+| t129 Förderberatung fürs Handwerk | `fragen` | Sechs Einwände als gerahmte Zeilen mit Plus, das zum Kreuz dreht, beantworten Zweifel vor der Aktion. |
 | t13 t13 | `faq` | Einwände werden vor der Handlung beantwortet, in der Reihenfolge ihres Gewichts. |
+| t130 Preis gegen Nutzen für Arbeitgeber | `fragen` | Sechs Einwände mit Steuer, Aufwand und Austritt werden direkt vor der Aktion beantwortet. |
+| t131 Stufenmodell einer Weiterbildung | `fragen` | Sechs Einwände beantworten die Hürden direkt vor der Anmeldung, nur ein Eintrag ist offen. |
 | t14 t14 | `faq` | Einwände werden vor der Handlung beantwortet, in der Reihenfolge ihres Gewichts. |
 | t15 t15 | `faq` | Einwände werden vor der Handlung beantwortet, in der Reihenfolge ihres Gewichts. |
 | t16 t16 | `faq` | Einwände werden vor der Handlung beantwortet, in der Reihenfolge ihres Gewichts. |
@@ -535,6 +551,9 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t125 Frischfutter Abo mit schrumpfendem Heldrahmen | `warum` | Ein großes Bild des Produkts im Gebrauch, um das vier kurze Zusagen schweben, verbindet Nutzen und Beleg an einer Stelle statt in einer Liste. |
 | t126 Notizclip, Produktseite mit Bühnen | `verben` | Eine stehende Bühne führt durch vier einzeln benannte Schritte, Ziffernchips zeigen den Stand, und ohne Pinnen liest sich jeder Schritt als eigene Karte. |
 | t127 Ökosystem aus Geräten und App | `ki` | Vier gleich große Karten mit je einem Nutzen in einer Spur laden zum Weiterwischen ein und halten die Seite kurz. |
+| t128 Rahmenseite mit Kerben und Pfad | `punkte` | Drei Karten gleicher Form nennen je einen Prüfpunkt mit Verb und führen mit rundem Pfeil zum Ablauf. |
+| t129 Förderberatung fürs Handwerk | `pruefung` | Drei Prüfpunkte, eine hohe Ergebniskarte in der Akzentfarbe und zwei Hinweise in einem gemeinsamen Raster. |
+| t130 Preis gegen Nutzen für Arbeitgeber | `kriterien` | Drei gleich große Karten mit großer Zahl, deren Gewicht von 01 bis 03 abnimmt, führen durch die Entscheidung. |
 | t14 t14 | `video` | Merkmale werden als überschaubare Einheiten gezeigt, jede mit einem Nutzen statt nur einer Eigenschaft. |
 | t15 t15 | `farbflaeche` | Merkmale werden als überschaubare Einheiten gezeigt, jede mit einem Nutzen statt nur einer Eigenschaft. |
 | t15 t15 | `technik` | Merkmale werden als überschaubare Einheiten gezeigt, jede mit einem Nutzen statt nur einer Eigenschaft. |
@@ -768,7 +787,11 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t125 Frischfutter Abo mit schrumpfendem Heldrahmen | `fuss` | Ein vollständiger Fuß mit Kontakt, Wegweisern, Zeiten und Rechtslinks fängt alle ab, die unten nach Vertrauen und Hilfe suchen. |
 | t126 Notizclip, Produktseite mit Bühnen | `fuss` | Eine volle Akzentfläche zum Schluss setzt einen deutlichen Schlusspunkt und bietet Verweise, Kontakt und die letzte Aktion. |
 | t127 Ökosystem aus Geräten und App | `fuss` | Ein dunkler Fuß sammelt Navigation, Telefon und eine leise zweite Aktion (Newsletter) ein, ohne die Hauptaktion zu verdrängen. |
+| t128 Rahmenseite mit Kerben und Pfad | `fuss` | Eine weiße Karte mit Navigation, Telefon und Rechtstexten liegt über einer gezeichneten Szene am Seitenende. |
+| t129 Förderberatung fürs Handwerk | `fuss` | Kontakt, Hauptaktion und Rechtliches in einer ruhigen dunklen Fläche. |
 | t13 t13 | `fuss` | Der Fuß liefert Kontakt, Pflichtseiten und die zweite Chance zur Handlung. |
+| t130 Preis gegen Nutzen für Arbeitgeber | `fuss` | Ein dunkler Fuß sammelt Navigation, Standort und Rechtslinks ein; Prüfsiegel gibt es nur mit echtem Beleg. |
+| t131 Stufenmodell einer Weiterbildung | `fuss` | Ein dunkler Fuß sammelt Navigation, Telefon und eine leise zweite Aktion (Starttermine per E-Mail) ein, ohne die Hauptaktion zu verdrängen. |
 | t14 t14 | `fuss` | Der Fuß liefert Kontakt, Pflichtseiten und die zweite Chance zur Handlung. |
 | t15 t15 | `fuss` | Der Fuß liefert Kontakt, Pflichtseiten und die zweite Chance zur Handlung. |
 | t16 t16 | `fuss` | Der Fuß liefert Kontakt, Pflichtseiten und die zweite Chance zur Handlung. |
@@ -910,7 +933,11 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t125 Frischfutter Abo mit schrumpfendem Heldrahmen | `kontakt` | Ein kurzes Formular mit fünf Feldern, Feldhinweisen und sichtbarer Telefonnummer bietet einen zweiten Weg für Menschen, die vor dem Kauf sprechen wollen. |
 | t126 Notizclip, Produktseite mit Bühnen | `kontakt` | Wenige Felder mit Hinweis, wofür jede Angabe gebraucht wird, senken die Hürde zur Kontaktaufnahme. |
 | t127 Ökosystem aus Geräten und App | `kontakt` | Fünf Felder mit Hinweisen unter E-Mail und Telefon senken die Hürde, beraten zu lassen, ohne gleich zu kaufen. |
+| t128 Rahmenseite mit Kerben und Pfad | `beratung` | Kerbe mit Frage, Erklärung links und ein Formular mit vier Feldern rechts senken die Hürde zum Rückruf. |
+| t129 Förderberatung fürs Handwerk | `kontakt` | Fünf Felder mit Hinweisen senken die Hürde zum Erstgespräch. |
 | t13 t13 | `kontakt` | Der Weg zur Anfrage ist kurz, erklärt jedes Feld und nennt, was danach geschieht. |
+| t130 Preis gegen Nutzen für Arbeitgeber | `kontakt` | Wenige Felder mit Hinweisen unter E-Mail und Telefon senken die Hürde zum Erstgespräch. |
+| t131 Stufenmodell einer Weiterbildung | `kontakt` | Fünf Felder mit Hinweisen unter E-Mail und Telefon senken die Hürde, ein Gespräch zu buchen, ohne gleich zu kaufen. |
 | t14 t14 | `kontakt` | Der Weg zur Anfrage ist kurz, erklärt jedes Feld und nennt, was danach geschieht. |
 | t15 t15 | `abschluss` | Der Weg zur Anfrage ist kurz, erklärt jedes Feld und nennt, was danach geschieht. |
 | t17 t17 | `kontakt` | Der Weg zur Anfrage ist kurz, erklärt jedes Feld und nennt, was danach geschieht. |
@@ -1021,7 +1048,11 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t125 Frischfutter Abo mit schrumpfendem Heldrahmen | `held` | Eine abgerundete Fläche mit riesiger Wortmarke, überlappender Figur und einer Hauptaktion macht Marke und Angebot in einem Bildschirm greifbar, und das Schrumpfen des Rahmens leitet ins Scrollen über. |
 | t126 Notizclip, Produktseite mit Bühnen | `held` | Das Produkt selbst ist der erste Eindruck: groß, mittig, mit einer Aussage davor, und es wächst beim Scrollen weiter ins Bild. |
 | t127 Ökosystem aus Geräten und App | `held` | Ein bildfüllender Raum mit der Aussage links und dem Beweis (Handy mit Profil) rechts zeigt Produkt und Nutzen, bevor gescrollt wird. |
+| t128 Rahmenseite mit Kerben und Pfad | `held` | Eine eingerückte Tafel mit großem Radius trägt Szene, Aussage, Aktion und Telefon und setzt den Rahmen der ganzen Seite. |
+| t129 Förderberatung fürs Handwerk | `held` | Ein bildfüllender Raum mit der Aussage links, Hauptaktion und Telefon, ohne Pille über der Überschrift. |
 | t13 t13 | `held` | Der erste Bildschirm trägt eine Aussage und eine Hauptaktion, bevor etwas anderes gelesen wird. |
+| t130 Preis gegen Nutzen für Arbeitgeber | `held` | Zentrierte Aussage mit Preis gegen Nutzen in einem Satz und einer Aktion, darunter ein ganzes Team als Beweis, dass es für alle gilt. |
+| t131 Stufenmodell einer Weiterbildung | `held` | Die Aussage links und eine Zeichnung aus vier ansteigenden Blöcken rechts zeigen das Stufenmodell, bevor gescrollt wird; der nächste Starttermin hängt als Karte an der Zeichnung. |
 | t14 t14 | `held` | Der erste Bildschirm trägt eine Aussage und eine Hauptaktion, bevor etwas anderes gelesen wird. |
 | t15 t15 | `held` | Der erste Bildschirm trägt eine Aussage und eine Hauptaktion, bevor etwas anderes gelesen wird. |
 | t16 t16 | `held` | Der erste Bildschirm trägt eine Aussage und eine Hauptaktion, bevor etwas anderes gelesen wird. |
@@ -1178,7 +1209,11 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t125 Frischfutter Abo mit schrumpfendem Heldrahmen | `kopf` | Die Kopfzeile ist am Seitenanfang durchsichtig über der Heldfläche und wird nach dem Scrollen hell, so bleibt die Hauptaktion immer erreichbar, ohne den ersten Eindruck zu stören. |
 | t126 Notizclip, Produktseite mit Bühnen | `kopf` | Die Kopfzeile hält Orientierung, Telefon und die Hauptaktion in jedem Bildschirm erreichbar. |
 | t127 Ökosystem aus Geräten und App | `kopf` | Eine abgesetzte dunkle Leiste bleibt über jedem Bild lesbar und hält Hauptaktion und Telefon in Reichweite. |
+| t128 Rahmenseite mit Kerben und Pfad | `kopf` | Das Logo sitzt in einer Kerbe der Leiste, Menü liegt seitlich und die Hauptaktion bleibt in Reichweite. |
+| t129 Förderberatung fürs Handwerk | `kopf` | Eine durchsichtige Leiste mit Haarlinie liegt auf dem Held und wird nach dem Scrollen tintenblau, Hauptaktion und Telefon bleiben in Reichweite. |
 | t13 t13 | `kopf` | Die Kopfzeile hält Orientierung und die Hauptaktion in jedem Bildschirm erreichbar. |
+| t130 Preis gegen Nutzen für Arbeitgeber | `kopf` | Eine abgesetzte dunkle Leiste bleibt über jedem Bild lesbar und hält Hauptaktion und Telefon in Reichweite. |
+| t131 Stufenmodell einer Weiterbildung | `kopf` | Eine ruhige Leiste bleibt oben stehen und hält Hauptaktion und Telefon in Reichweite, ohne die Seite zu überdecken. |
 | t14 t14 | `kopf` | Die Kopfzeile hält Orientierung und die Hauptaktion in jedem Bildschirm erreichbar. |
 | t15 t15 | `kopf` | Die Kopfzeile hält Orientierung und die Hauptaktion in jedem Bildschirm erreichbar. |
 | t16 t16 | `kopf` | Die Kopfzeile hält Orientierung und die Hauptaktion in jedem Bildschirm erreichbar. |
@@ -1315,6 +1350,7 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t13 t13 | `idee` | Preise oder Pakete werden offen und vergleichbar gezeigt, damit die Entscheidung ohne Anruf möglich ist. |
 | t13 t13 | `warum` | Preise oder Pakete werden offen und vergleichbar gezeigt, damit die Entscheidung ohne Anruf möglich ist. |
 | t13 t13 | `preise` | Preise oder Pakete werden offen und vergleichbar gezeigt, damit die Entscheidung ohne Anruf möglich ist. |
+| t130 Preis gegen Nutzen für Arbeitgeber | `leistung` | Zwei Balken stellen den Betrag dem Nutzen gegenüber, ein Regler rechnet das Beispiel für die eigene Teamgröße; darunter Leistungsliste und eine Treppe von Zusatzleistungen. |
 | t14 t14 | `preise` | Preise oder Pakete werden offen und vergleichbar gezeigt, damit die Entscheidung ohne Anruf möglich ist. |
 | t20 t20 | `preise` | Preise oder Pakete werden offen und vergleichbar gezeigt, damit die Entscheidung ohne Anruf möglich ist. |
 | t22 t22 | `pakete` | Preise oder Pakete werden offen und vergleichbar gezeigt, damit die Entscheidung ohne Anruf möglich ist. |
@@ -1360,6 +1396,9 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t107 SaaS Agentur Nachtgrün | `problem` | Die Ausgangslage wird benannt, damit die Lösung als Antwort und nicht als Behauptung gelesen wird. |
 | t116 Produktfamilie im Feldversuch | `problem` | Eine einzige große Zahl mit Quelle macht den Schmerz greifbar und glaubwürdig, das Foto bleibt Stimmung. |
 | t119 Fallstudie als Kennzahlen Erzählung | `problem` | Große Aussage links, Erklärung rechts, dann je Problem eine Zeile mit Beschriftung: erst der Mangel, dann die Lösung. |
+| t129 Förderberatung fürs Handwerk | `problem` | Fünf Gewerke schweben um das Zeichen des Betriebs und machen die Zielgruppe sichtbar, daneben steht die Aussage zum Problem. |
+| t130 Preis gegen Nutzen für Arbeitgeber | `problem` | Eine dunkle Fläche stellt die Frage Ausgabe oder Motivator, Zeichnung links, Aussage rechts, Kernsatz im Kasten darunter. |
+| t131 Stufenmodell einer Weiterbildung | `grund` | Das häufigste Gegenargument steht als Frage links und bleibt beim Scrollen stehen, rechts entkräften drei Karten es, ein Satz mit Wortlicht und ein Vergleich von Kurs ohne und mit Übung schließen ab. |
 
 ### process
 
@@ -1380,7 +1419,12 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t120 Bodentest per Probe mit Zeitachse | `ablauf` | Ein Bild bleibt stehen und wechselt mit dem Schritt in der Mitte, so folgt das Auge dem Ablauf ohne Orientierungsverlust. |
 | t124 Geländerad Vorbestellung | `weg` | Wer weiß, was nach der Anzahlung passiert, zahlt eher: vier kurze Schritte nehmen die Angst vor der Bindung, das Formular daneben hat nur fünf Felder. |
 | t125 Frischfutter Abo mit schrumpfendem Heldrahmen | `ablauf` | Drei nummerierte Schritte nehmen die Angst vor einem Abo, indem sie zeigen, wie klein der erste Schritt ist und wie leicht der Ausstieg. |
+| t128 Rahmenseite mit Kerben und Pfad | `ablauf` | Vier Karten wechseln links und rechts, eine dicke Linie verbindet sie, die Ziffer sitzt als Eckscheibe an der Karte, die Überschrift in einer Kerbe der Tafelkante. |
+| t129 Förderberatung fürs Handwerk | `schritte` | Drei Karten werden durch eine Linie mit Punkten verbunden, die sich beim Sichtbarwerden zeichnet. |
 | t13 t13 | `ablauf` | Ein überschaubarer Ablauf nimmt die Angst vor dem Aufwand, bevor die Handlung verlangt wird. |
+| t130 Preis gegen Nutzen für Arbeitgeber | `weg` | Fünf nummerierte Schritte wechseln die Seite einer Mittellinie, die sich beim Scrollen füllt und den Fortschritt zeigt; ein Hinweis nimmt Angst vor Kosten im ersten Schritt. |
+| t131 Stufenmodell einer Weiterbildung | `stufen` | Vier Karten steigen von links nach rechts an, eine gestrichelte Linie verbindet ihre Oberkanten und wird beim Sichtbarwerden gezogen; jede Stufe nennt Dauer, Inhalt und was am Ende gekonnt wird. Auf dem Handy wird daraus eine senkrechte Folge mit Punkten. |
+| t131 Stufenmodell einer Weiterbildung | `gespraech` | Vier nummerierte Schritte nehmen die Angst vor dem Gespräch, daneben zeigt ein Planblatt, was am Ende in der Hand liegt, und genau eine Hauptaktion folgt. |
 | t14 t14 | `ablauf` | Ein überschaubarer Ablauf nimmt die Angst vor dem Aufwand, bevor die Handlung verlangt wird. |
 | t15 t15 | `schritte` | Ein überschaubarer Ablauf nimmt die Angst vor dem Aufwand, bevor die Handlung verlangt wird. |
 | t15 t15 | `schritte-2` | Ein überschaubarer Ablauf nimmt die Angst vor dem Aufwand, bevor die Handlung verlangt wird. |
@@ -1512,6 +1556,7 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t117 Studiobühne mit Fallstudienliste | `leistungen` | Zwei große, nummerierte Karten mit gezeigter Oberfläche oben erklären das Angebot, bevor man liest. |
 | t12 t12 | `leistungen` | Leistungen stehen als vergleichbare Einheiten nebeneinander, jede mit eigenem Weg. |
 | t123 Eisdiele in Vollfarbflächen | `anlaesse` | Eine Liste als Typografie auf schräg gesetzten Farbbändern zeigt die Breite des Angebots in Sekunden, ohne Karten, und die Pause macht sie zugänglich. |
+| t128 Rahmenseite mit Kerben und Pfad | `leistung` | Vier Leistungen als Akkordeon mit Haken, ein Punkt offen, daneben eine mitlaufende Zeichnung des Ergebnisses. |
 | t13 t13 | `leistungen` | Leistungen stehen als vergleichbare Einheiten nebeneinander, jede mit eigenem Weg. |
 | t14 t14 | `leistungen` | Leistungen stehen als vergleichbare Einheiten nebeneinander, jede mit eigenem Weg. |
 | t16 t16 | `dunkel` | Leistungen stehen als vergleichbare Einheiten nebeneinander, jede mit eigenem Weg. |
@@ -1582,6 +1627,9 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t111 Produktleuchte im Tagesverlauf | `buero` | Namen und Gesichter machen Ansprechpartner greifbar und senken die Hürde zum Kontakt. |
 | t118 Projektentwickler mit Bewegtbild Held | `team` | Ein farbiges Band mit hohem Bild und einem Satz, der beim Lesen aufhellt, setzt einen Atemzug zwischen Haltung und Projekte. |
 | t119 Fallstudie als Kennzahlen Erzählung | `team` | Personen als Liste mit Film daneben: die Auswahl macht Menschen vor dem ersten Gespräch greifbar. |
+| t128 Rahmenseite mit Kerben und Pfad | `team` | Zwei hohe Karten mit Namensschild geben der Firma Gesichter, hier als Platzhalter ohne Gesicht. |
+| t129 Förderberatung fürs Handwerk | `team` | Eine Person groß mit Text, darunter zwei kleine Karten mit Aufgabe machen das Team greifbar. |
+| t131 Stufenmodell einer Weiterbildung | `gruenderin` | Eine große Aussage über Erfahrung und Ziel der Gründerin steht auf dunkler Fläche neben ihrem Porträt, darunter zeigen Karten mit Rollenschild und aufklappbarem Text weitere Fachleute. |
 | t19 t19 | `team` | Namen und Gesichter machen Ansprechpartner greifbar und senken die Hürde zum Kontakt. |
 | t25 t25 | `team` | Namen und Gesichter machen Ansprechpartner greifbar und senken die Hürde zum Kontakt. |
 | t28 t28 | `team` | Namen und Gesichter machen Ansprechpartner greifbar und senken die Hürde zum Kontakt. |
@@ -1647,7 +1695,10 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t125 Frischfutter Abo mit schrumpfendem Heldrahmen | `stimmen` | Kurze Zitate mit konkreten, unspektakulären Details wirken glaubwürdiger als Superlative und beantworten Einwände aus Kundensicht. |
 | t126 Notizclip, Produktseite mit Bühnen | `stimmen` | Kurze Zitate in einer einrastenden Leiste zeigen Nutzung in eigenen Worten, ohne Platz zu fressen, und sind ehrlich als Beispiel gekennzeichnet. |
 | t127 Ökosystem aus Geräten und App | `stimmen` | Situationen statt Sterne: jede Karte zeigt eine Alltagslage mit Gerät, in einer waagerechten Spur, klar als Beispiel markiert. |
+| t129 Förderberatung fürs Handwerk | `stimmen` | Drei gleich hohe Karten mit gekürztem Text und Aufklapper, klar als Beispiel, ohne Sterne. |
 | t13 t13 | `stimmen` | Fremde Stimmen belegen, was der Anbieter selbst nur behaupten könnte. |
+| t130 Preis gegen Nutzen für Arbeitgeber | `stimmen` | Drei hohe Stimmenkarten gleich nach dem Held belegen den Nutzen, bevor erklärt wird; die mittlere ist angehoben und zieht den Blick. |
+| t131 Stufenmodell einer Weiterbildung | `stimmen` | Das Zitat ist die Überschrift der Karte, jede Karte füllt fast die Breite, die nächste schaut heraus; Name und Lage stehen darunter, Sterne fehlen. |
 | t14 t14 | `stimme` | Fremde Stimmen belegen, was der Anbieter selbst nur behaupten könnte. |
 | t15 t15 | `stimmen` | Fremde Stimmen belegen, was der Anbieter selbst nur behaupten könnte. |
 | t16 t16 | `stimmen` | Fremde Stimmen belegen, was der Anbieter selbst nur behaupten könnte. |
@@ -1747,7 +1798,9 @@ Ein Abschnitt wird als Prinzip übernommen und in die Marke des Kunden gesetzt (
 | t124 Geländerad Vorbestellung | `zahlen` | Wenige große Zahlen mit Einheit und klarer Bezeichnung lassen sich vergleichen, ohne dass der Besucher ein Datenblatt lesen muss. |
 | t127 Ökosystem aus Geräten und App | `vertrauen` | Vier Kacheln zeigen die Wirklichkeit der Zielgruppe (Wohnung, Regal), ein Partnerband trägt Fachbeleg, hier nur als Platzhalter. |
 | t127 Ökosystem aus Geräten und App | `nachweise` | Vier kurze Zahlen mit Beschriftung belegen Umfang und Einfachheit auf einen Blick, hier als gekennzeichnete Beispielwerte. |
+| t129 Förderberatung fürs Handwerk | `beleg` | Eine Bildkarte, zwei Aussagen und eine große Beispielzahl direkt unter dem Held belegen Leistung vor dem ersten Scroll. |
 | t13 t13 | `logos` | Ein unmittelbarer Beleg beantwortet die Frage nach Seriosität, bevor sie gestellt wird. |
+| t131 Stufenmodell einer Weiterbildung | `zahlen` | Vier kurze Zahlen mit Trennlinien belegen Umfang auf einen Blick, daneben zeigt eine Zeichnung des Kursraums den Ort. |
 | t14 t14 | `kennzahlen` | Ein unmittelbarer Beleg beantwortet die Frage nach Seriosität, bevor sie gestellt wird. |
 | t18 t18 | `logos` | Ein unmittelbarer Beleg beantwortet die Frage nach Seriosität, bevor sie gestellt wird. |
 | t20 t20 | `vertrauen` | Ein unmittelbarer Beleg beantwortet die Frage nach Seriosität, bevor sie gestellt wird. |
@@ -2027,9 +2080,33 @@ Referenz: https://www.mypifi.com/ Startseite, eigene Aufnahme
 
 `kopf` (navigation), `held` (hero), `system` (product), `profil` (interactive), `ki` (features), `app` (product), `vertrauen` (trust), `nachweise` (trust), `stimmen` (testimonials), `fragen` (faq), `starterset` (cta), `kontakt` (forms), `fuss` (footer)
 
+### t128 Rahmenseite mit Kerben und Pfad
+
+Referenz: https://maro-gt.de/ Startseite, eigene Aufnahme
+
+`kopf` (navigation), `held` (hero), `einstieg` (about), `punkte` (features), `vergleich` (comparison), `leistung` (services), `projekte` (cases), `ablauf` (process), `beratung` (forms), `team` (team), `standort` (about), `fragen` (faq), `fuss` (footer)
+
+### t129 Förderberatung fürs Handwerk
+
+Referenz: https://lu-optimal.de/ Startseite, eigene Aufnahme
+
+`kopf` (navigation), `held` (hero), `beleg` (trust), `stimmen` (testimonials), `problem` (problem), `pruefung` (features), `nutzen` (benefits), `schritte` (process), `erstgespraech` (cta), `team` (team), `einsatz` (about), `fragen` (faq), `kontakt` (forms), `fuss` (footer)
+
 ### t13 t13
 
 `kopf` (navigation), `held` (hero), `logos` (trust), `idee` (pricing), `leistungen` (services), `referenzen` (cases), `warum` (pricing), `preise` (pricing), `ablauf` (process), `stimmen` (testimonials), `kontakt` (forms), `faq` (faq), `fuss` (footer)
+
+### t130 Preis gegen Nutzen für Arbeitgeber
+
+Referenz: https://meinhold-consulting.de/ Startseite, eigene Aufnahme
+
+`kopf` (navigation), `held` (hero), `stimmen` (testimonials), `problem` (problem), `kriterien` (features), `leistung` (pricing), `vorteile` (benefits), `weg` (process), `start` (cta), `vorstellen` (about), `fragen` (faq), `kontakt` (forms), `fuss` (footer)
+
+### t131 Stufenmodell einer Weiterbildung
+
+Referenz: https://tradac.de/ Startseite, eigene Aufnahme
+
+`kopf` (navigation), `held` (hero), `zahlen` (trust), `grund` (problem), `stufen` (process), `gespraech` (process), `stimmen` (testimonials), `gruenderin` (team), `standort` (about), `wege` (comparison), `fragen` (faq), `kontakt` (forms), `fuss` (footer)
 
 ### t14 t14
 

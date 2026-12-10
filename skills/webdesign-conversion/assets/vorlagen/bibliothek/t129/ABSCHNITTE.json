@@ -1,0 +1,142 @@
+[
+  {
+    "id": "kopf",
+    "name": "Durchsichtige Kopfzeile",
+    "kategorie": "navigation",
+    "selektor": "header[data-abschnitt=\"kopf\"]",
+    "prinzip": "Eine durchsichtige Leiste mit Haarlinie liegt auf dem Held und wird nach dem Scrollen tintenblau, Hauptaktion und Telefon bleiben in Reichweite.",
+    "css": ".kopf, .kopf__*, .burger, .knopf--pfeil",
+    "js": "bewegung.js (data-menue, Abschnittsanzeige, Klasse gescrollt)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-tel, i-pfeil und z-zeichen aus dem SVG Block am Seitenanfang, Regeln .knopf--pfeil und .knopf__kreis mitnehmen."
+  },
+  {
+    "id": "held",
+    "name": "Held mit Dämmerungsszene",
+    "kategorie": "hero",
+    "selektor": "section[data-abschnitt=\"held\"]",
+    "prinzip": "Ein bildfüllender Raum mit der Aussage links, Hauptaktion und Telefon, ohne Pille über der Überschrift.",
+    "css": ".held, .held__*",
+    "js": "bewegung.js (data-abdunkeln, data-parallax)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Die Szene ist eine Inline Zeichnung (svg.held__szene) und wird durch ein Foto ersetzt, der Schleier bleibt für die Lesbarkeit."
+  },
+  {
+    "id": "beleg",
+    "name": "Bildkarte mit Aussagen und Zahl",
+    "kategorie": "trust",
+    "selektor": "section[data-abschnitt=\"beleg\"]",
+    "prinzip": "Eine Bildkarte, zwei Aussagen und eine große Beispielzahl direkt unter dem Held belegen Leistung vor dem ersten Scroll.",
+    "css": ".beleg, .beleg__*",
+    "js": "bewegung.js (data-zeig, data-staffel, data-zaehle)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-gespraech, i-dokument und z-kopf mitnehmen. Zahl durch einen belegten Wert ersetzen."
+  },
+  {
+    "id": "stimmen",
+    "name": "Drei Stimmen mit Aufklapper",
+    "kategorie": "testimonials",
+    "selektor": "section[data-abschnitt=\"stimmen\"]",
+    "prinzip": "Drei gleich hohe Karten mit gekürztem Text und Aufklapper, klar als Beispiel, ohne Sterne.",
+    "css": ".stimmen, .stimmen__*, .stimme, .stimme__wer",
+    "js": "stil.js (Beschriftung des Aufklappers), bewegung.js (data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Ohne stil.js bleibt der Aufklapper nativ bedienbar. Nur freigegebene Aussagen mit Namen einsetzen."
+  },
+  {
+    "id": "problem",
+    "name": "Gewerke im Orbit",
+    "kategorie": "problem",
+    "selektor": "section[data-abschnitt=\"problem\"]",
+    "prinzip": "Fünf Gewerke schweben um das Zeichen des Betriebs und machen die Zielgruppe sichtbar, daneben steht die Aussage zum Problem.",
+    "css": ".problem, .problem__*, .orbit, .orbit__*, .wz",
+    "js": "bewegung.js (data-zeig, data-parallax)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-dach, i-blitz, i-tropfen, i-winkel, i-traeger, z-zeichen und z-mutter mitnehmen. Chips über --x, --y, --v positionieren."
+  },
+  {
+    "id": "pruefung",
+    "name": "Bento aus Prüfpunkten",
+    "kategorie": "features",
+    "selektor": "section[data-abschnitt=\"pruefung\"]",
+    "prinzip": "Drei Prüfpunkte, eine hohe Ergebniskarte in der Akzentfarbe und zwei Hinweise in einem gemeinsamen Raster.",
+    "css": ".pruefung, .pruefung__*, .pk, .pk--*",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-warnung, i-idee und z-mutter mitnehmen. Ab 62rem acht Spalten, darunter ein bis zwei."
+  },
+  {
+    "id": "nutzen",
+    "name": "Nutzenband mit drei Karten",
+    "kategorie": "benefits",
+    "selektor": "section[data-abschnitt=\"nutzen\"]",
+    "prinzip": "Ein dunkles Band mit drei Karten verschiedener Breite und der Hauptaktion darunter.",
+    "css": ".nutzen, .nutzen__*, .nk, .knopf--pfeil",
+    "js": "bewegung.js (data-zeig, data-staffel, data-parallax)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbol i-haken, z-mutter und die Regeln für .knopf--pfeil mitnehmen."
+  },
+  {
+    "id": "schritte",
+    "name": "Drei Schritte mit Linie",
+    "kategorie": "process",
+    "selektor": "section[data-abschnitt=\"schritte\"]",
+    "prinzip": "Drei Karten werden durch eine Linie mit Punkten verbunden, die sich beim Sichtbarwerden zeichnet.",
+    "css": ".schritte, .schritte__*, .schritt",
+    "js": "bewegung.js (data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Die Linie ist ein eigenes Element mit data-zeig=\"linie\", ihre Skalierung steht in stil.css, auch die Regel für reduzierte Bewegung."
+  },
+  {
+    "id": "erstgespraech",
+    "name": "Bildtafel mit Aussagekarte",
+    "kategorie": "cta",
+    "selektor": "section[data-abschnitt=\"erstgespraech\"]",
+    "prinzip": "Eine gerundete Bildtafel trägt eine Aussagekarte und wiederholt die Hauptaktion.",
+    "css": ".erst, .erst__*",
+    "js": "bewegung.js (data-parallax, data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Die Szene ist eine Inline Zeichnung, durch ein Foto ersetzen und den Schleier behalten."
+  },
+  {
+    "id": "team",
+    "name": "Eine Person groß, zwei klein",
+    "kategorie": "team",
+    "selektor": "section[data-abschnitt=\"team\"]",
+    "prinzip": "Eine Person groß mit Text, darunter zwei kleine Karten mit Aufgabe machen das Team greifbar.",
+    "css": ".team, .team__*, .tk",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbol z-kopf mitnehmen, Farben über --jacke, --haut, --haar am svg setzen oder durch Fotos ersetzen."
+  },
+  {
+    "id": "einsatz",
+    "name": "Einsatzgebiet mit Karte",
+    "kategorie": "about",
+    "selektor": "section[data-abschnitt=\"einsatz\"]",
+    "prinzip": "Dunkle Fläche mit Adresse und Aktion links und gezeichneter Kartenkarte rechts ersetzt eine Fremdkarte.",
+    "css": ".einsatz, .einsatz__*, .karte, .karte__*",
+    "js": "bewegung.js (data-zeig, data-parallax)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbol i-pin und z-mutter mitnehmen. Die Karte ist eine Zeichnung, eine echte Karte nur datenschutzkonform einbinden."
+  },
+  {
+    "id": "fragen",
+    "name": "Einwände als gerahmte Zeilen",
+    "kategorie": "faq",
+    "selektor": "section[data-abschnitt=\"fragen\"]",
+    "prinzip": "Sechs Einwände als gerahmte Zeilen mit Plus, das zum Kreuz dreht, beantworten Zweifel vor der Aktion.",
+    "css": ".fragen, .fragen__*",
+    "js": "bewegung.js (data-exklusiv)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Reines details Element, funktioniert ohne JavaScript."
+  },
+  {
+    "id": "kontakt",
+    "name": "Rückruf Formular mit fünf Feldern",
+    "kategorie": "forms",
+    "selektor": "section[data-abschnitt=\"kontakt\"]",
+    "prinzip": "Fünf Felder mit Hinweisen senken die Hürde zum Erstgespräch.",
+    "css": ".kontakt, .kontakt__*, .formular, .formular__*",
+    "js": "stil.js (Formular ohne Versand)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-tel, i-mail, i-pin mitnehmen. Versand, Turnstile und Einwilligung im Projekt ergänzen."
+  },
+  {
+    "id": "fuss",
+    "name": "Fuß mit Kontakt und Aktion",
+    "kategorie": "footer",
+    "selektor": "footer[data-abschnitt=\"fuss\"]",
+    "prinzip": "Kontakt, Hauptaktion und Rechtliches in einer ruhigen dunklen Fläche.",
+    "css": ".fuss, .fuss__*",
+    "js": "keines",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-pin, i-tel, i-mail, z-zeichen mitnehmen."
+  }
+]

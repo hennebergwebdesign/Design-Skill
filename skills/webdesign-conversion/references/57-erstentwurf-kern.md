@@ -131,6 +131,10 @@ und Beispiele in `26-geschmack-und-ki-tells.md` und `55-slop-detect-ki-muster-ve
 20. Keine hochzählenden Kennzahlen mit falschem Startwert: Endwert im HTML.
 21. Schrift selbst gehostet, keine Fremdserver vor Einwilligung. (`pruefe-seitenbasis`)
 
+**Aufbau**
+
+22. Keine Unterzeile unter jeder Überschrift (höchstens jede dritte Sektion), Aufzählendes in der Form seines Inhalts (Vergleich, Schrittlinie, Bento) statt als Stichpunktliste, Icons nur mit Funktion, keine zwei gleichen Sektionsformen hintereinander. Maße und Zählprobe: `58-abschnittsaufbau-ohne-unterzeile-und-stichpunkte.md`.
+
 **Wenn ein Entwurf trotzdem „nach KI" aussieht:** nicht weitere Effekte ergänzen, sondern subtrahieren
 (`48-richtung-varianten-und-subtraktion.md`, Abschnitt Subtraktionsrunde). Eine ruhige, konsequente Seite schlägt eine
 Seite mit zehn Ideen.

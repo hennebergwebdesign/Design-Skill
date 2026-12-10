@@ -420,6 +420,7 @@ beiden Regelwerken im Kontext an genau den Stellen dieser Tabelle zwischen ihnen
 - `18-motion-handschrift.md` und `09-motion-gsap.md`: Bewegung mit Begründung, Pinning
 - `21-sektionshintergruende-hierarchie.md`: Flächenwechsel, geplante dunkle Sektion
 - `24-designsystem-vorrang.md`: was jede Regel hier schlägt
+- `58-abschnittsaufbau-ohne-unterzeile-und-stichpunkte.md`: Unterzeile, Stichpunktliste und Icon nach Funktion, Wechsel der Sektionsform
 - `27-redesign-bestand.md`: dieselben Regeln auf eine bestehende Seite angewendet
 - `28-ki-bildentwuerfe.md`: generierte Entwürfe als Vorlage, und wo sie nichts belegen dürfen
 - `45-huerde-laenge-und-leserfuehrung.md`: informative Überschriften statt Slogans, entschiedene Widersprüche zu Schriften, Palette und Breite

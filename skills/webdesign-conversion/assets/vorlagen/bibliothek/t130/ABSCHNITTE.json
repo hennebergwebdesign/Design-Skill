@@ -1,0 +1,132 @@
+[
+  {
+    "id": "kopf",
+    "name": "Schwebende Kopfleiste",
+    "kategorie": "navigation",
+    "selektor": "header[data-abschnitt=\"kopf\"]",
+    "prinzip": "Eine abgesetzte dunkle Leiste bleibt über jedem Bild lesbar und hält Hauptaktion und Telefon in Reichweite.",
+    "css": ".kopf, .burger",
+    "js": "bewegung.js (data-menue, Abschnittsanzeige)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-rad und i-tel aus dem SVG Block am Seitenanfang, Burger Regeln (.burger) mitnehmen."
+  },
+  {
+    "id": "held",
+    "name": "Held mit Team und Symbolchips",
+    "kategorie": "hero",
+    "selektor": "section[data-abschnitt=\"held\"]",
+    "prinzip": "Zentrierte Aussage mit Preis gegen Nutzen in einem Satz und einer Aktion, darunter ein ganzes Team als Beweis, dass es für alle gilt.",
+    "css": ".held, .held__*, .chip, .knopf--marke, .knopf__kreis, .z-*",
+    "js": "bewegung.js (data-abdunkeln, data-parallax, data-zaehle)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbol z-person und i-pfeil, i-rad, i-bahn, i-strom aus dem SVG Block; Klassen .chip und .z-* mitnehmen."
+  },
+  {
+    "id": "stimmen",
+    "name": "Kundenstimmen mit angehobener Mitte",
+    "kategorie": "testimonials",
+    "selektor": "section[data-abschnitt=\"stimmen\"]",
+    "prinzip": "Drei hohe Stimmenkarten gleich nach dem Held belegen den Nutzen, bevor erklärt wird; die mittlere ist angehoben und zieht den Blick.",
+    "css": ".stimmen, .stimmen__*",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbol z-person und i-pfeil mitnehmen. Stimmen sind Beispiele, im Projekt echte Zitate mit Freigabe einsetzen."
+  },
+  {
+    "id": "problem",
+    "name": "Problemfläche mit Wortlicht",
+    "kategorie": "problem",
+    "selektor": "section[data-abschnitt=\"problem\"]",
+    "prinzip": "Eine dunkle Fläche stellt die Frage Ausgabe oder Motivator, Zeichnung links, Aussage rechts, Kernsatz im Kasten darunter.",
+    "css": ".problem, .problem__*",
+    "js": "bewegung.js (data-licht, data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Die Zeichnung ist inline im Abschnitt, Symbol z-person aus dem SVG Block mitnehmen."
+  },
+  {
+    "id": "kriterien",
+    "name": "Drei nummerierte Prüffragen",
+    "kategorie": "features",
+    "selektor": "section[data-abschnitt=\"kriterien\"]",
+    "prinzip": "Drei gleich große Karten mit großer Zahl, deren Gewicht von 01 bis 03 abnimmt, führen durch die Entscheidung.",
+    "css": ".kriterien, .kriterien__*",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-gruppe, i-haken, i-hand mitnehmen."
+  },
+  {
+    "id": "leistung",
+    "name": "Preis gegen Nutzen, Leistungsliste und Treppe",
+    "kategorie": "pricing",
+    "selektor": "section[data-abschnitt=\"leistung\"]",
+    "prinzip": "Zwei Balken stellen den Betrag dem Nutzen gegenüber, ein Regler rechnet das Beispiel für die eigene Teamgröße; darunter Leistungsliste und eine Treppe von Zusatzleistungen.",
+    "css": ".leistung, .leistung__*, .rechner, .balken, .balken__*, .haken, .treppe, .treppe__*",
+    "js": "stil.js (Beispielrechner), bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-haken, i-rad, i-bahn, i-strom, i-karte, i-pin, i-lupe mitnehmen. Zahlen sind Beispielwerte, stil.js (Rechner) mitnehmen, ohne JavaScript steht die Rechnung für 25 fest im HTML."
+  },
+  {
+    "id": "vorteile",
+    "name": "Vorteile für zwei Seiten",
+    "kategorie": "benefits",
+    "selektor": "section[data-abschnitt=\"vorteile\"]",
+    "prinzip": "Zwei gleich hohe Karten, eine für Arbeitgeber, eine für Mitarbeitende, zeigen den Nutzen beider Seiten und vermeiden das Gefühl, nur einer gewinne.",
+    "css": ".vorteile, .vorteile__*",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-flagge, i-gruppe, i-haken, i-pfeil und .knopf--marke Regeln mitnehmen."
+  },
+  {
+    "id": "weg",
+    "name": "Nummerierter Weg mit wachsender Mittellinie",
+    "kategorie": "process",
+    "selektor": "section[data-abschnitt=\"weg\"]",
+    "prinzip": "Fünf nummerierte Schritte wechseln die Seite einer Mittellinie, die sich beim Scrollen füllt und den Fortschritt zeigt; ein Hinweis nimmt Angst vor Kosten im ersten Schritt.",
+    "css": ".weg, .weg__*",
+    "js": "bewegung.js (data-fortschritt, data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-lupe, i-karte, i-blatt, i-hand, i-flagge, i-haken mitnehmen. Das Attribut data-fortschritt an der Liste setzt die Variable, ohne JavaScript steht die Linie voll."
+  },
+  {
+    "id": "start",
+    "name": "Drei Wege zum Start",
+    "kategorie": "cta",
+    "selektor": "section[data-abschnitt=\"start\"]",
+    "prinzip": "Drei gleich große Einstiege mit je einer eigenen Aktion lassen Besucher den Aufwand selbst wählen, vom Anruf bis zur Unterlage.",
+    "css": ".start, .start__*",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-gruppe, i-tel, i-mail mitnehmen."
+  },
+  {
+    "id": "vorstellen",
+    "name": "Gründerseite mit Zeichnung",
+    "kategorie": "about",
+    "selektor": "section[data-abschnitt=\"vorstellen\"]",
+    "prinzip": "Ein kurzer persönlicher Text mit Porträt gibt dem Angebot ein Gesicht, bevor die Einwände beantwortet werden.",
+    "css": ".vorstellen, .vorstellen__*",
+    "js": "bewegung.js (data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbol z-person mitnehmen, im Projekt durch ein echtes Porträt ersetzen."
+  },
+  {
+    "id": "fragen",
+    "name": "Einwand FAQ",
+    "kategorie": "faq",
+    "selektor": "section[data-abschnitt=\"fragen\"]",
+    "prinzip": "Sechs Einwände mit Steuer, Aufwand und Austritt werden direkt vor der Aktion beantwortet.",
+    "css": ".fragen, .fragen__*",
+    "js": "bewegung.js (data-exklusiv)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Antworten sind Beispieltexte und rechtlich zu prüfen."
+  },
+  {
+    "id": "kontakt",
+    "name": "Rückrufformular mit vier Feldern",
+    "kategorie": "forms",
+    "selektor": "section[data-abschnitt=\"kontakt\"]",
+    "prinzip": "Wenige Felder mit Hinweisen unter E-Mail und Telefon senken die Hürde zum Erstgespräch.",
+    "css": ".kontakt, .kontakt__*, .formular, .formular__*",
+    "js": "stil.js (Formular ohne Versand)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Turnstile, Versand und Bestätigungsmail im Projekt ergänzen, stil.js (Formular) mitnehmen."
+  },
+  {
+    "id": "fuss",
+    "name": "Fuß ohne Siegel",
+    "kategorie": "footer",
+    "selektor": "footer[data-abschnitt=\"fuss\"]",
+    "prinzip": "Ein dunkler Fuß sammelt Navigation, Standort und Rechtslinks ein; Prüfsiegel gibt es nur mit echtem Beleg.",
+    "css": ".fuss, .fuss__*",
+    "js": "",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Rechtstexte je Kunde ergänzen."
+  }
+]

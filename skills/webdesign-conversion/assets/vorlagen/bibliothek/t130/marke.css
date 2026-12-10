@@ -1,0 +1,34 @@
+/* marke.css der Vorlage "Prinzip Preis gegen Nutzen für Arbeitgeber": Ausgangswerte. Marke wechseln = diese Werte ändern, sonst nichts.
+   Kontrast (selbst gerechnet, WCAG): siehe Zeilen unten, jeweils Text auf Fläche, Mindestwert 4,5 zu 1. */
+:root{
+  --flaeche:#f6f4ee;            /* warmes Papierweiß */
+  --flaeche-alt:#ebe8dd;
+  --flaeche-dunkel:#123238;     /* dunkles Petrol */
+  --text:#15262b;               /* auf Fläche 14,2 zu 1, auf Fläche alt 12,7 zu 1 */
+  --text-leise:#44585d;         /* auf Fläche 6,8 zu 1, auf Fläche alt 6,1 zu 1 */
+  --linie:#d4d2c6;
+  --akzent:#123238;             /* Hauptaktion: Petrol mit hellem Text (12,4 zu 1) */
+  --akzent-text:#f6f4ee;
+  --schrift-titel:'Bricolage Grotesque',system-ui,sans-serif;
+  --schrift-text:'Hanken Grotesk',system-ui,sans-serif;
+  --radius-knopf:999px;
+  --radius-karte:20px;
+  --radius-bild:20px;
+
+  /* Zusatztokens dieser Vorlage */
+  --titel-gewicht:600;
+  --titel-spur:-0.03em;
+  --marke-ton:#d3ee6a;          /* Aufmerksamkeitsfarbe auf Dunkel (Knöpfe, Zeiger, Zahlen), auf Petrol 10,5 zu 1, nie Textfarbe auf Hell */
+  --nacht-grund:#1b434a;        /* Karten auf Petrol */
+  --text-auf-dunkel:#f6f4ee;    /* auf Petrol 12,4 zu 1 */
+  --text-leise-dunkel:#b8cdd0;  /* auf Petrol 8,2 zu 1, auf Nachtgrund 6,5 zu 1 */
+  --linie-dunkel:#2f5a62;
+  --feld-rand:#66797d;          /* Rand der Eingabefelder auf Fläche 4,2 zu 1 (Bedienelement, mindestens 3 zu 1) */
+  --weiss:#ffffff;
+  --glas:rgba(255,255,255,.06); /* Karten auf Petrol */
+  --chip:#ffffff;               /* schwebende Symbolchips im Held, Text darauf wie auf Fläche */
+  /* Zeichnungen: Figuren, Boden, Papier */
+  --p1:#e0a387; --p2:#78b0bd; --p3:#cfe08a; --p4:#efc66a; --p5:#98a6d4; --p6:#e7d3bf; --p7:#5a8c84;
+  --haut1:#ecd0b8; --haut2:#c99c78; --haut3:#8f6046; --haar:#2b2420; --hose:#1d3a41; --hose2:#47615f;
+  --boden:#0d2529; --wand:#1a4048; --papier:#f3efe4; --papier-schatten:#d8d3c3;
+}

@@ -1,0 +1,132 @@
+[
+  {
+    "id": "kopf",
+    "name": "Kopfleiste mit Logozunge",
+    "kategorie": "navigation",
+    "selektor": "header[data-abschnitt=\"kopf\"]",
+    "prinzip": "Das Logo sitzt in einer Kerbe der Leiste, Menü liegt seitlich und die Hauptaktion bleibt in Reichweite.",
+    "css": ".kopf, .kopf__*, .burger",
+    "js": "bewegung.js (data-menue, Abschnittsanzeige, gescrollt)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-tel, Burger Regeln (.burger) und die Kerbenform (.kopf__tab, clip-path) mitnehmen."
+  },
+  {
+    "id": "held",
+    "name": "Held als Rahmentafel mit gezeichneter Szene",
+    "kategorie": "hero",
+    "selektor": "section[data-abschnitt=\"held\"]",
+    "prinzip": "Eine eingerückte Tafel mit großem Radius trägt Szene, Aussage, Aktion und Telefon und setzt den Rahmen der ganzen Seite.",
+    "css": ".held, .held__*, .szene-*, .knopf--rund",
+    "js": "bewegung.js (data-abdunkeln)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole z-haus, z-pumpe, i-pfeil, i-tel; Klassen f-* und s-* sowie .knopf--rund aus stil.css mitnehmen."
+  },
+  {
+    "id": "einstieg",
+    "name": "Versprechen mit Beratungsszene und Beispielzahl",
+    "kategorie": "about",
+    "selektor": "section[data-abschnitt=\"einstieg\"]",
+    "prinzip": "Eine Szene mit Plakette (Beispielzahl) steht neben dem Versprechen, alles aus einer Hand zu liefern.",
+    "css": ".einstieg, .einstieg__*, .deko",
+    "js": "bewegung.js (data-zeig, data-zaehle)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole z-person, z-schlaufe, i-pfeil. Zahl vor der Auslieferung belegen."
+  },
+  {
+    "id": "punkte",
+    "name": "Drei Bildkarten mit Verb und Pfeilknauf",
+    "kategorie": "features",
+    "selektor": "section[data-abschnitt=\"punkte\"]",
+    "prinzip": "Drei Karten gleicher Form nennen je einen Prüfpunkt mit Verb und führen mit rundem Pfeil zum Ablauf.",
+    "css": ".punkte, .punkte__*, .punkt, .punkt__*",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Zeichnungen z-plan, z-angebot, z-kalender und Symbol i-pfeil mitnehmen."
+  },
+  {
+    "id": "vergleich",
+    "name": "Gegenüberstellung auf dunkler Tafel",
+    "kategorie": "comparison",
+    "selektor": "section[data-abschnitt=\"vergleich\"]",
+    "prinzip": "Zwei Weißkarten auf Dunkel stellen Einzelbeteiligte (Kreuze) und eine Hand (Haken) gegenüber, die Linie der guten Seite trägt die Akzentfarbe.",
+    "css": ".vergleich, .vergleich__*, .tafel, .tafel--dunkel",
+    "js": "bewegung.js (data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-kreuz, i-haken, z-schlaufe; .tafel Regeln mitnehmen."
+  },
+  {
+    "id": "leistung",
+    "name": "Akkordeon neben Zeichnung",
+    "kategorie": "services",
+    "selektor": "section[data-abschnitt=\"leistung\"]",
+    "prinzip": "Vier Leistungen als Akkordeon mit Haken, ein Punkt offen, daneben eine mitlaufende Zeichnung des Ergebnisses.",
+    "css": ".leistung, .leistung__*, .haken",
+    "js": "bewegung.js (data-exklusiv, data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-haken; Zeichnungen z-speicher, z-pumpe, z-heizkoerper mitnehmen."
+  },
+  {
+    "id": "projekte",
+    "name": "Projekte in einer Kartenspur",
+    "kategorie": "cases",
+    "selektor": "section[data-abschnitt=\"projekte\"]",
+    "prinzip": "Eine waagerechte Spur mit Einrasten und runden Pfeilen zeigt Beispiele, jede Karte trägt ein Namensschild und den Hinweis Beispiel.",
+    "css": ".projekte, .projekte__*, .projekt, .projekt__*",
+    "js": "stil.js (data-spur, Pfeile)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-pfeil, i-zurueck; stil.js (Spur) mitnehmen. Bilder und Angaben ersetzen."
+  },
+  {
+    "id": "ablauf",
+    "name": "Ablauf im Zickzack mit Rohrpfad",
+    "kategorie": "process",
+    "selektor": "section[data-abschnitt=\"ablauf\"]",
+    "prinzip": "Vier Karten wechseln links und rechts, eine dicke Linie verbindet sie, die Ziffer sitzt als Eckscheibe an der Karte, die Überschrift in einer Kerbe der Tafelkante.",
+    "css": ".ablauf, .ablauf__*, .schritt, .schritt__*, .kerbe, .kerbe__titel",
+    "js": "stil.js (data-pfad), bewegung.js (data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Pfad ist ein SVG mit Prozentwerten (viewBox 0 0 100 100, preserveAspectRatio none, non-scaling-stroke), bei anderer Kartenzahl neu zeichnen. Symbole i-pin, i-mail, i-flamme, i-haken. Unter 62 rem entfällt der Pfad."
+  },
+  {
+    "id": "beratung",
+    "name": "Beratung mit Rückrufformular auf dunkler Tafel",
+    "kategorie": "forms",
+    "selektor": "section[data-abschnitt=\"beratung\"]",
+    "prinzip": "Kerbe mit Frage, Erklärung links und ein Formular mit vier Feldern rechts senken die Hürde zum Rückruf.",
+    "css": ".beratung, .beratung__*, .formular, .formular__*, .kerbe",
+    "js": "stil.js (Formular ohne Versand)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Turnstile und Versand ergänzt der Bauablauf. Symbole i-tel, i-mail, z-schlaufe."
+  },
+  {
+    "id": "team",
+    "name": "Team aus zwei Porträtkarten",
+    "kategorie": "team",
+    "selektor": "section[data-abschnitt=\"team\"]",
+    "prinzip": "Zwei hohe Karten mit Namensschild geben der Firma Gesichter, hier als Platzhalter ohne Gesicht.",
+    "css": ".team, .team__*",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Zeichnung z-person; Fotos nur mit Freigabe der Abgebildeten."
+  },
+  {
+    "id": "standort",
+    "name": "Standortkarte über gezeichneter Karte",
+    "kategorie": "about",
+    "selektor": "section[data-abschnitt=\"standort\"]",
+    "prinzip": "Eine dunkle Karte mit Adresse und Aktion liegt über einer Kartenfläche und nennt Ort und Besuchsregel.",
+    "css": ".standort, .standort__*",
+    "js": "bewegung.js (data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-pin, i-pfeil. Karte im Projekt durch Einbettung mit Einwilligung oder ein Bild ersetzen."
+  },
+  {
+    "id": "fragen",
+    "name": "Sechs Einwände mit Plus",
+    "kategorie": "faq",
+    "selektor": "section[data-abschnitt=\"fragen\"]",
+    "prinzip": "Sechs details mit Plus, das sich zum Kreuz dreht, beantworten Einwände unmittelbar vor dem letzten Aufruf.",
+    "css": ".fragen, .fragen__*",
+    "js": "bewegung.js (data-exklusiv)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Antworten sind Beispiele und müssen je Betrieb belegt werden."
+  },
+  {
+    "id": "fuss",
+    "name": "Fuß als weiße Karte über Raumszene",
+    "kategorie": "footer",
+    "selektor": "footer[data-abschnitt=\"fuss\"]",
+    "prinzip": "Eine weiße Karte mit Navigation, Telefon und Rechtstexten liegt über einer gezeichneten Szene am Seitenende.",
+    "css": ".fuss, .fuss__*",
+    "js": "keins",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Zeichnung z-heizkoerper. Impressum und Datenschutz verlinken."
+  }
+]
