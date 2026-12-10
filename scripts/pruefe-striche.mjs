@@ -23,11 +23,13 @@
        der Ersatz für den Gedankenstrich, wenn die Tastatur keinen hat. In Überschrift,
        Button, Link und Kicker ein FEHLER, im Text von Markup- und Markdowndateien eine
        WARNUNG. Code (calc, Subtraktion) wird nicht gelesen.
-    5. Zierstrich: ein gestalteter Strich als Element, nicht als Zeichen. Gleiche Regel, anderer
+    5. Zierstrich und Zierzeichen: ein gestalteter Strich, ein Quadrat, Rechteck oder Punkt vor dem
+       Kicker oder der Überschrift (::before mit leerem content, Breite und Höhe bis 40 px, Fläche
+       oder Rand). Am Kicker ein FEHLER, an einer Überschrift eine WARNUNG. Zum Strich im Einzelnen: Gleiche Regel, anderer
        Weg ins Bild: das gelbe Linienstück vor dem Kicker ("━━ Hersteller aus Bielefeld, seit 2005"),
        gebaut als ::before oder ::after mit leerem content, kleiner Höhe, Breite und Fläche,
        als leeres Element vor dem Text oder als Tailwind before: und after: Klassen. Am Kicker ein
-       FEHLER, an einer Überschrift eine WARNUNG. Ein Punkt (Breite gleich Höhe) ist kein Strich.
+       FEHLER, an einer Überschrift eine WARNUNG. Ein Punkt oder Quadrat ist kein Strich, aber ein Zierzeichen und damit ebenso verboten.
        Auch content: "—" oder "-" vor dem Kicker ist ein FEHLER. Die Unterstreichung eines
        Navigationspunkts oder Links gehört nicht dazu, sie hängt an keinem Kicker.
 
@@ -222,6 +224,15 @@ export function zierstricheFinden(roh) {
     const rh = rand ? pixel((/^\s*([\d.]+(?:px|rem|em)?)/.exec(rand) || [])[1]) : null;
     const flaeche = eigenschaft(block, 'background|background-color|background-image');
     const dicke = h ?? rh;
+    // Zeichenmarke: kleines Quadrat, Rechteck oder Punkt vor Kicker oder Überschrift. Auch das ist
+    // ein Zierelement vor dem Text, gleich ob eckig oder rund, in jeder Farbe (Regel seit 4.32.0).
+    const keinStrich = b !== null && h !== null && (h > 8 || b < h * 2);
+    const klein = b !== null && h !== null && b <= 40 && h <= 40;
+    const ueberlagerung = /(?:^|[;\s])inset\s*:|position\s*:\s*absolute/i.test(block);
+    if (keinStrich && klein && (flaeche || rand) && !ueberlagerung) {
+      funde.push({ index, fehler: alsKicker, meldung: `Zierzeichen (${bRaw} x ${Math.round(h)} px) als ${/::?after/i.test(treffer[0]) ? '::after' : '::before'} vor ${alsKicker ? 'Kicker' : 'Überschrift'}: ${treffer[0].slice(0, 60)}` });
+      continue;
+    }
     if (dicke === null || dicke > 8) continue;
     if (!bRaw) continue;
     if (b !== null && b < dicke * 2) continue; // Punkt, kein Strich

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "kopf",
+    "name": "Dunkle Kopfleiste mit Telefon und Erstgespräch",
+    "kategorie": "navigation",
+    "selektor": "header[data-abschnitt=\"kopf\"]",
+    "prinzip": "Eine durchgehende dunkle Leiste hält fünf Menüpunkte, Telefon und die Hauptaktion immer in Reichweite, auch auf dem Handy.",
+    "css": ".kopf, .kopf__*, .burger",
+    "js": "bewegung.js (data-menue, Abschnittsanzeige)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbol i-tel aus dem SVG Block am Seitenanfang. Unter 30rem erscheint nur das Zeichen statt des Namens, damit Telefon, Knopf und Burger in eine Zeile passen."
+  },
+  {
+    "id": "held",
+    "name": "Held mit Aussage, Telefon und Ergebnisblatt",
+    "kategorie": "hero",
+    "selektor": "section[data-abschnitt=\"held\"]",
+    "prinzip": "Die Aussage steht links mit Hauptaktion und Telefon nebeneinander, rechts zeigt ein Blatt, was man nach dem Erstgespräch in der Hand hat. Das senkt das Risiko vor dem Klick.",
+    "css": ".held, .held__*, .blatt, .blatt__*",
+    "js": "ohne (CSS Einblendung, bei reduzierter Bewegung aus)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-tel und i-pfeil. Die drei Werte unter dem Knopf tragen data-beispiel und sind vor Auslieferung durch das echte Angebot zu ersetzen."
+  },
+  {
+    "id": "problem",
+    "name": "Vier Situationen auf dunkler Fläche",
+    "kategorie": "problem",
+    "selektor": "section[data-abschnitt=\"problem\"]",
+    "prinzip": "Vier kurze Alltagssituationen mit Nummer benennen das Problem in der Sprache des Besuchers, bevor eine Leistung genannt wird.",
+    "css": ".problem, .problem__*",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Ohne Symbole."
+  },
+  {
+    "id": "leistungen",
+    "name": "Vier Leistungen als Zeilen mit Ergebnis",
+    "kategorie": "services",
+    "selektor": "section[data-abschnitt=\"leistungen\"]",
+    "prinzip": "Jede Leistung steht als Zeile aus Nummer, Beschreibung und dem, was der Kunde behält. Das Ergebnis zählt, nicht die Tätigkeit.",
+    "css": ".leistungen__liste, .leistung, .leistung__*, .sektion__aktion",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbol i-pfeil im Knopf."
+  },
+  {
+    "id": "zielgruppe",
+    "name": "Für wen, mit Ausschluss",
+    "kategorie": "about",
+    "selektor": "section[data-abschnitt=\"zielgruppe\"]",
+    "prinzip": "Fünf Betriebsarten in der Wortwahl der Zielgruppe plus ein ehrlicher Satz, für wen das Angebot nicht passt, sortieren schneller als jede Behauptung.",
+    "css": ".zielgruppe, .zielgruppe__*, .marke",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Marker sind Quadrate (.marke)."
+  },
+  {
+    "id": "ablauf",
+    "name": "Drei Schritte mit betontem Erstgespräch",
+    "kategorie": "process",
+    "selektor": "section[data-abschnitt=\"ablauf\"]",
+    "prinzip": "Drei Schritte, der erste farbig und breiter: Er ist die Handlung, die verkauft wird, und nennt, was der Besucher mitbringen muss (fast nichts).",
+    "css": ".ablauf__schritte, .schritt, .schritt__*",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Ohne Symbole."
+  },
+  {
+    "id": "zustaendigkeit",
+    "name": "Zuständigkeiten und Platz für eine echte Stimme",
+    "kategorie": "trust",
+    "selektor": "section[data-abschnitt=\"zustaendigkeit\"]",
+    "prinzip": "Zwei Spalten sagen offen, was selbst gemacht und was an Partner abgegeben wird. Das schafft Vertrauen vor jedem Bewertungsbaustein. Darunter ein markierter Platz für ein belegtes Zitat.",
+    "css": ".zustaendig, .zustaendig__*, .stimme, .stimme__*",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-haken und i-pfeil. Der Block .stimme ist ein Platzhalter und trägt data-beispiel, ein echtes Zitat nur mit Name, Betrieb und Quelle."
+  },
+  {
+    "id": "ansprechpartner",
+    "name": "Ansprechperson mit direktem Draht",
+    "kategorie": "team",
+    "selektor": "section[data-abschnitt=\"ansprechpartner\"]",
+    "prinzip": "Ein Gesicht, ein Werdegang in zwei Sätzen, Telefon und E-Mail direkt neben der Hauptaktion machen aus einer Firma eine Person.",
+    "css": ".person__*, .person",
+    "js": "bewegung.js (data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Der Bildplatz ist eine HTML Fläche mit role=img und wird durch ein echtes Foto ersetzt. Symbol i-tel."
+  },
+  {
+    "id": "vergleich",
+    "name": "Anbietervergleich als Tabelle",
+    "kategorie": "comparison",
+    "selektor": "section[data-abschnitt=\"vergleich\"]",
+    "prinzip": "Eine echte Tabelle vergleicht sechs Kriterien. Jede Zelle trägt Text und Zeichen statt nur Farbe, und eine Zeile gibt zu, wo der Wettbewerber besser ist.",
+    "css": ".vergleich, .vergleich__fuss, .tabelle, .tabelle__*, .ja, .nein",
+    "js": "stil.js (Zeilen laufen nacheinander ein), bewegung.js (data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-haken, i-kreuz und i-pfeil. Die Fußnote trägt data-beispiel: jede Zeile vor Auslieferung gegen das echte Angebot prüfen."
+  },
+  {
+    "id": "fragen",
+    "name": "Einwand FAQ mit sechs Fragen",
+    "kategorie": "faq",
+    "selektor": "section[data-abschnitt=\"fragen\"]",
+    "prinzip": "Sechs echte Einwände vor dem ersten Gespräch (Kosten, Risiko, Wechselzwang, Tempo, Umfang, Grenzen) als Akkordeon aus details, jeweils nur eine Antwort offen.",
+    "css": ".fragen, .fragen__*",
+    "js": "bewegung.js (data-exklusiv, data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Antworten sind Beispiele. Funktioniert ohne JavaScript."
+  },
+  {
+    "id": "kontakt",
+    "name": "Kontakt mit Erstgespräch Formular",
+    "kategorie": "forms",
+    "selektor": "section[data-abschnitt=\"kontakt\"]",
+    "prinzip": "Fünf Felder, Feldhinweise unter E-Mail und Telefon, Versprechen und Direktdraht links: Das Formular fragt nur, was für den Terminvorschlag nötig ist.",
+    "css": ".kontakt, .kontakt__*, .formular, .formular__*, .feld__hinweis",
+    "js": "stil.js (Formular ohne Versand), bewegung.js (data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-haken und i-tel. Turnstile, Versand und Bestätigungsmail kommen im Projekt."
+  },
+  {
+    "id": "fuss",
+    "name": "Fuß mit Erstgespräch Knopf und Kontakt",
+    "kategorie": "footer",
+    "selektor": "footer[data-abschnitt=\"fuss\"]",
+    "prinzip": "Der Fuß wiederholt Hauptaktion, Telefon und Anschrift, damit auch am Seitenende der nächste Schritt offen ist.",
+    "css": ".fuss, .fuss__*",
+    "js": "ohne",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Ohne Symbole."
+  }
+]

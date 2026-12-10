@@ -1,0 +1,45 @@
+/* marke.css der Vorlage "Rahmenseite mit Kerben und Pfad": Ausgangswerte. Marke wechseln = diese Werte ändern, sonst nichts.
+   Kontrast (selbst gerechnet, WCAG): siehe Zeilen unten, jeweils Text auf Fläche, Mindestwert 4,5 zu 1. */
+:root{
+  --flaeche:#fbf6ee;            /* Warmweiß, zugleich Rahmenfarbe der Seite */
+  --flaeche-alt:#f2e7d8;        /* Sand, helle Tafel */
+  --flaeche-dunkel:#2b201c;     /* Kohle, dunkle Tafel */
+  --text:#2b201c;               /* auf Fläche 14,7 zu 1, auf Sand 13,0 zu 1 */
+  --text-leise:#5e4f46;         /* auf Fläche 7,3 zu 1, auf Sand 6,4 zu 1 */
+  --linie:#e2d4c1;
+  --akzent:#f2a63b;             /* Hauptaktion: Bernstein mit dunklem Text (7,8 zu 1) */
+  --akzent-text:#2b201c;
+  --schrift-titel:'Bricolage Grotesque',system-ui,sans-serif;
+  --schrift-text:'Hanken Grotesk',system-ui,sans-serif;
+  --radius-knopf:999px;
+  --radius-karte:20px;
+  --radius-bild:20px;
+
+  /* Zusatztokens dieser Vorlage */
+  --titel-gewicht:700;
+  --titel-spur:-0.025em;
+  --radius-tafel:28px;          /* große Rahmentafeln */
+  --rahmen:clamp(.5rem,1.1vw,1rem);  /* Abstand der Tafeln zum Seitenrand */
+  --glut:#c4491f;               /* Zeichnungen und große Flächen, nie Textfarbe auf Hell (4,5 zu 1) */
+  --glut-hell:#f6d9c8;
+  --dampf:#dcebee;              /* kühle Gegenfarbe, Flächen */
+  --kalt:#4f98ad;               /* Zeichnung: Rücklaufrohr */
+  --haus:#efe2cf;               /* Zeichnungen: Wand, Dach, Metall, Boden, Licht */
+  --dach:#8c3b20;
+  --metall:#e9e6df;
+  --metall-schatten:#bdb7aa;
+  --boden:#47362f;
+  --licht-warm:#f7d58a;
+  --haut:#d9a982;               /* Zeichnungen: Haut und Haar der Beispielfiguren */
+  --haar:#4a3228;
+  --himmel-oben:#2b201c;
+  --himmel-unten:#8d4528;
+  --rohrglanz:#e8b18d;          /* Dekorschlaufe auf Hell */
+  --text-auf-dunkel:#fbf6ee;    /* auf Kohle 14,7 zu 1 */
+  --text-leise-dunkel:#d9c8b8;  /* auf Kohle 9,7 zu 1, auf Nachtgrund 8,2 zu 1 */
+  --marke-ton:#f2a63b;          /* Aufmerksamkeitsfarbe auf Dunkel, auf Kohle 7,8 zu 1, nie Textfarbe auf Hell */
+  --nacht-grund:#3a2c26;
+  --linie-dunkel:#54433b;
+  --feld-rand:#85715f;          /* Rand der Eingabefelder auf Fläche 4,3 zu 1 (Bedienelement, mindestens 3 zu 1) */
+  --weiss:#ffffff;
+}

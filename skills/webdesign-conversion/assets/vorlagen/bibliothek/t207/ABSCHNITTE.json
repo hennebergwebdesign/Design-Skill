@@ -1,0 +1,92 @@
+[
+  {
+    "id": "kopf",
+    "name": "Kopfleiste mit Rückruf und Telefon",
+    "kategorie": "navigation",
+    "selektor": "header[data-abschnitt=\"kopf\"]",
+    "prinzip": "Eine feste dunkle Leiste hält Hauptaktion und Telefon in Reichweite, das Menü bleibt bei sechs Punkten.",
+    "css": ".kopf, .kopf__*, .burger",
+    "js": "bewegung.js (data-menue, Abschnittsanzeige)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbol i-tel aus dem SVG Block am Seitenanfang, Burger Regeln (.burger) mitnehmen."
+  },
+  {
+    "id": "held",
+    "name": "Held mit Bedarfsweiche",
+    "kategorie": "hero",
+    "selektor": "section[data-abschnitt=\"held\"]",
+    "prinzip": "Die Aussage links und die Auswahl Ich brauche X rechts führen jeden Besucher in einem Klick zu seinem Fachbereich, statt ihn Unterseiten suchen zu lassen.",
+    "css": ".held, .held__*, .weiche, .weiche__*, .kenn",
+    "js": "bewegung.js (data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-tel und i-pfeil aus dem SVG Block, .kenn Klassen mitnehmen. Die Ankerziele (#stoerung, #elektro, #netz, #pruefung) müssen im Abschnitt bereiche existieren."
+  },
+  {
+    "id": "bereiche",
+    "name": "Fachbereiche mit Direktkontakt",
+    "kategorie": "services",
+    "selektor": "section[data-abschnitt=\"bereiche\"]",
+    "prinzip": "Vier Karten gleicher Form nennen je Bedarf die Leistungen, eine Ansprechperson, eine Durchwahl und einen Rückrufknopf, der den Bedarf im Formular vorwählt.",
+    "css": ".bereiche, .bereiche__*, .bereich, .bereich__*, .kenn",
+    "js": "bewegung.js (data-zeig, data-staffel), stil.js (Bedarf vorwählen)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbol i-tel aus dem SVG Block. Das Vorwählen braucht stil.js und das Auswahlfeld #f-bedarf im Abschnitt kontakt, ohne JavaScript führt der Knopf nur zum Formular."
+  },
+  {
+    "id": "ablauf",
+    "name": "Ablauf in vier Schritten",
+    "kategorie": "process",
+    "selektor": "section[data-abschnitt=\"ablauf\"]",
+    "prinzip": "Vier nummerierte Schritte nehmen die Sorge vor dem Anruf: Man sieht, was nach der Anfrage passiert.",
+    "css": ".ablauf, .ablauf__*, .nummer",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Texte je Betrieb anpassen."
+  },
+  {
+    "id": "betrieb",
+    "name": "Betrieb mit Kennzahlen und Schema",
+    "kategorie": "about",
+    "selektor": "section[data-abschnitt=\"betrieb\"]",
+    "prinzip": "Ein Satz zur Zusammenarbeit der Fachbereiche, drei Zahlen und ein Schema statt Stockfoto zeigen Größe und Aufbau des Betriebs.",
+    "css": ".betrieb, .betrieb__*, .zahlen, .zahlen__wert, .sch-*",
+    "js": "bewegung.js (data-zeig, data-zaehle)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Zahlen sind Beispielwerte (data-beispiel), das SVG Schema ist ein Platzhalter für ein Betriebsfoto."
+  },
+  {
+    "id": "karriere",
+    "name": "Karrierefeld als zweites Ziel",
+    "kategorie": "recruiting",
+    "selektor": "section[data-abschnitt=\"karriere\"]",
+    "prinzip": "Ein einziger dunkler Platz für Recruiting mit drei Stellen, Bewerbungsknopf und Telefon hält die zweite Zielgruppe bedient, ohne die Kundenführung zu stören.",
+    "css": ".karriere, .karriere__*, .kenn--hell",
+    "js": "bewegung.js (data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbol i-tel aus dem SVG Block. Stellen sind Beispiele, Datenschutzhinweis für Bewerber ergänzen."
+  },
+  {
+    "id": "fragen",
+    "name": "Einwand FAQ",
+    "kategorie": "faq",
+    "selektor": "section[data-abschnitt=\"fragen\"]",
+    "prinzip": "Sechs Einwände als Akkordeon beantworten, was vor dem Anruf zögern lässt: Zuständigkeit, Kosten, Tempo, Objektgröße.",
+    "css": ".fragen, .fragen__*",
+    "js": "bewegung.js (data-exklusiv)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Antworten sind Beispiele, je Betrieb ersetzen."
+  },
+  {
+    "id": "kontakt",
+    "name": "Rückrufformular mit Bedarfswahl",
+    "kategorie": "forms",
+    "selektor": "section[data-abschnitt=\"kontakt\"]",
+    "prinzip": "Fünf Felder mit Bedarfswahl, Feldhinweisen unter E-Mail und Telefon und alle vier Durchwahlen daneben: Wer nicht tippen will, ruft an.",
+    "css": ".kontakt, .kontakt__*, .formular, .formular__*, .feld__hinweis",
+    "js": "stil.js (Formular ohne Versand, Bedarf vorwählen)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbol i-tel nicht nötig. stil.js mitnehmen, Versand, Turnstile und Bestätigung baut der Bauablauf."
+  },
+  {
+    "id": "fuss",
+    "name": "Fuß mit Adresse und Rechtslinks",
+    "kategorie": "footer",
+    "selektor": "footer[data-abschnitt=\"fuss\"]",
+    "prinzip": "Ein dunkler Fuß wiederholt Adresse, Zentrale und Rechtslinks, ohne eine zweite Aktion zu öffnen.",
+    "css": ".fuss, .fuss__*",
+    "js": "keins",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Rechtstexte je Kunde ergänzen."
+  }
+]

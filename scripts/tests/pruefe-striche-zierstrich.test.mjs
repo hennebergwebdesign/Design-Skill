@@ -42,10 +42,19 @@ test('Strichzeichen als content vor dem Kicker ist ein Fehler', () => {
   assert.equal(lauf('b.css', ".eyebrow::before { content: \"- \"; }\n").status, 1);
 });
 
-test('ein Punkt am Kicker ist kein Strich', () => {
-  const r = lauf('punkt.css', ".eyebrow::before { content: ''; width: .5rem; height: .5rem; border-radius: 50%; background: var(--gelb); }\n");
+test('ein Punkt oder Quadrat vor dem Kicker ist ein Zierzeichen und ein Fehler', () => {
+  const punkt = lauf('punkt.css', ".eyebrow::before { content: ''; width: .5rem; height: .5rem; border-radius: 50%; background: var(--gelb); }\n");
+  assert.equal(punkt.status, 1);
+  assert.match(punkt.stdout, /Zierzeichen/);
+  const quadrat = lauf('quadrat.css', ".eyebrow::before { content: \"\"; width: 10px; height: 10px; background: var(--rot); flex: none; }\n");
+  assert.equal(quadrat.status, 1);
+  assert.match(quadrat.stdout, /Zierzeichen/);
+});
+
+test('ein Quadrat vor der Überschrift ist eine Warnung, kein Abbruch', () => {
+  const r = lauf('titel.css', ".usp h3::before { content: ''; width: 18px; height: 18px; background: red; }\n");
   assert.equal(r.status, 0);
-  assert.doesNotMatch(r.stdout, /Zierstrich/);
+  assert.match(r.stdout, /Zierzeichen/);
 });
 
 test('die Unterstreichung eines Menüpunkts hängt an keinem Kicker und besteht', () => {

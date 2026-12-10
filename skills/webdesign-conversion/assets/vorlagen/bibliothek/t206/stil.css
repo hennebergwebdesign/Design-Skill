@@ -1,0 +1,192 @@
+/* stil.css der Vorlage "Café und Gastro mit Standorten und Gutschein". Alles eckig, keine Zierlinien, Gestaltung aus Tokens in marke.css. */
+:focus-visible{border-radius:0;outline:3px solid var(--akzent);outline-offset:3px}
+.kopf :focus-visible,.gutschein :focus-visible,.news :focus-visible,.fuss :focus-visible,.leiste :focus-visible{outline-color:var(--gold)}
+h1{font-size:clamp(2.25rem,1.2rem + 4.6vw,4.75rem);line-height:1.02}
+h2{font-size:clamp(1.75rem,1.1rem + 2.6vw,3.25rem);line-height:1.06}
+h3{font-size:var(--h3)}
+.ueber{font-size:var(--text-s);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--akzent);margin-bottom:1rem}
+.textlink{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em;font-weight:600}
+nav a[aria-current="location"]{text-decoration:none;background:rgba(251,246,238,.14)}
+[data-beispiel]{font-variant-numeric:tabular-nums}
+
+/* Knöpfe: eckig, mindestens 44 px */
+.knopf{min-height:2.875rem;border-radius:0;justify-content:center;text-align:center}
+.knopf--gold{background:var(--gold);color:var(--flaeche-dunkel)}
+.knopf--rand{box-shadow:inset 0 0 0 2px currentColor}
+.knopf--hell{background:var(--flaeche);color:var(--flaeche-dunkel)}
+@media (hover:hover) and (pointer:fine){.knopf:hover{transform:none;box-shadow:0 4px 0 rgba(42,28,22,.28)}.knopf--rand:hover{box-shadow:inset 0 0 0 2px currentColor,0 4px 0 rgba(42,28,22,.18)}}
+
+/* Kopf */
+.kopf{position:sticky;top:0;z-index:50;background:var(--flaeche-dunkel);color:var(--text-auf-dunkel)}
+.kopf__leiste{display:flex;align-items:center;gap:.75rem;min-height:3.75rem}
+.kopf__logo{margin-right:auto;display:inline-flex;align-items:center;gap:.6rem;font-family:var(--schrift-titel);font-weight:800;font-size:1.3rem;letter-spacing:-.02em;min-height:2.75rem}
+.kopf__knopf{white-space:nowrap;padding:.5rem 1rem;font-size:1rem}
+.kopf__menue{display:flex;gap:.25rem}
+.kopf__menue a{display:flex;align-items:center;min-height:2.75rem;padding-inline:.75rem;font-weight:500}
+.kopf__menue a:hover{color:var(--gold)}
+.kopf__burger{display:none;width:2.75rem;height:2.75rem;align-items:center;justify-content:center;box-shadow:inset 0 0 0 2px var(--linie-dunkel)}
+.js .kopf__burger{display:inline-flex}
+.burger,.burger::before{display:block;width:1.25rem;height:3px;background:currentColor;transition:transform var(--dauer-mittel) var(--kurve)}
+.burger{position:relative;transform:translateY(4px)}
+.burger::before{content:"";position:absolute;left:0;top:-8px}
+.kopf__burger[aria-expanded="true"] .burger{transform:rotate(45deg)}
+.kopf__burger[aria-expanded="true"] .burger::before{transform:translateY(8px) rotate(-90deg)}
+.kopf__nav{position:absolute;top:100%;left:0;right:0;padding:.5rem var(--rand) 1.25rem;background:var(--flaeche-dunkel)}
+.js .kopf__nav:not([data-offen="true"]){display:none}
+.kopf__menue{flex-direction:column}
+.kopf__menue a{min-height:3rem;font-size:1.125rem}
+@media (min-width:62rem){
+  .kopf__burger,.js .kopf__burger{display:none}
+  .kopf__nav,.js .kopf__nav,.js .kopf__nav:not([data-offen="true"]){position:static;display:block;padding:0;margin-inline:auto 0}
+  .kopf__menue{flex-direction:row;align-items:center}
+  .kopf__menue a{min-height:2.75rem;font-size:1rem}
+  .kopf__logo{margin-right:0}
+  .kopf__tel a{color:var(--gold);font-weight:700}
+}
+@media (max-width:30rem){.kopf__knopf{padding-inline:.7rem;font-size:.9375rem}.kopf__logo{font-size:1.1rem}}
+
+/* Held */
+.held{padding-block:clamp(2.5rem,6vw,5rem);background:var(--flaeche)}
+.held__raster{display:grid;gap:2rem;align-items:center}
+.held__lead{font-size:var(--text-l);color:var(--text-leise);max-width:34rem;margin-top:1.25rem}
+.held__aktion{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.held__beleg{margin-top:1.25rem;color:var(--text-leise);font-size:var(--text-s)}
+.held__bild{aspect-ratio:6/5}
+.held__bild svg{width:100%;height:100%}
+.held__bild[data-platzhalter]::after{inset:auto 0 0 0;padding:.5rem .75rem;background:var(--flaeche-dunkel);color:var(--text-auf-dunkel);opacity:1;font-size:var(--text-s)}
+.z-brioche{fill:var(--brioche)}.z-avocado{fill:var(--avocado)}.z-dotter{fill:var(--dotter)}
+@media (min-width:62rem){.held__raster{grid-template-columns:1.1fr .9fr;gap:4rem}}
+
+/* Schnellzugriff je Standort */
+.schnell{background:var(--flaeche-alt);padding-block:clamp(2.5rem,6vw,4.5rem)}
+.schnell__raster{display:grid;gap:1rem;margin-top:1.5rem}
+.schnell__karte{background:var(--flaeche);padding:1.5rem}
+.schnell__adresse{color:var(--text-leise);margin-top:.25rem}
+.schnell__zeit{margin-top:.5rem;font-weight:600}
+.schnell__tipps,.ort__tipps{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-top:1.25rem}
+.schnell__tipps .knopf{flex-direction:column;gap:0;padding-inline:.5rem}
+.schnell__nr{display:block;font-size:var(--text-s);font-weight:500}
+@media (min-width:48rem){.schnell__raster{grid-template-columns:1fr 1fr;gap:1.5rem}}
+
+/* Vibe */
+.vibe__raster{display:grid;gap:2.5rem}
+.vibe__liste{display:grid;gap:1.5rem}
+.vibe__liste li{background:var(--salbei);padding:1.5rem}
+.vibe__liste li:nth-child(2){background:var(--honig)}
+.vibe__liste li:nth-child(3){background:var(--rosa)}
+.vibe__nr{display:inline-grid;place-items:center;width:2.5rem;height:2.5rem;background:var(--flaeche-dunkel);color:var(--text-auf-dunkel);font-weight:700;margin-bottom:1rem}
+.vibe__liste p{margin-top:.5rem}
+@media (min-width:62rem){.vibe__raster{grid-template-columns:.8fr 1.2fr;gap:4rem}.vibe__liste{grid-template-columns:1fr 1fr 1fr;align-items:start}.vibe__liste li:nth-child(2){margin-top:2rem}.vibe__liste li:nth-child(3){margin-top:4rem}}
+
+/* Bestseller */
+.best{background:var(--flaeche-alt)}
+.best__raster{display:grid;gap:1.5rem;margin-top:2rem}
+.best__karte{background:var(--flaeche);padding:0 0 1.5rem}
+.best__karte h3,.best__karte p{padding-inline:1.5rem}
+.best__karte h3{margin-top:1.25rem}
+.best__karte p{margin-top:.5rem}
+.best__bild{width:100%;height:auto;aspect-ratio:8/5}
+.best__preis{font-weight:700;font-size:var(--text-l)}
+.best__aktion{margin-top:2rem}
+@media (min-width:48rem){.best__raster{grid-template-columns:repeat(3,1fr)}}
+
+/* Gutschein */
+.gutschein{background:var(--flaeche-dunkel);color:var(--text-auf-dunkel)}
+.gutschein .ueber{color:var(--gold)}
+.gutschein__raster{display:grid;gap:2.5rem;align-items:center}
+.gutschein__text p{margin-top:1rem;color:var(--text-leise-dunkel);max-width:36rem}
+.gutschein__wahl{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.betrag{min-width:5.5rem;min-height:2.875rem;padding:.5rem 1.25rem;font-weight:700;font-size:var(--text-l);color:var(--text-auf-dunkel);box-shadow:inset 0 0 0 2px var(--linie-dunkel)}
+.betrag[aria-pressed="true"]{background:var(--gold);color:var(--flaeche-dunkel);box-shadow:none}
+.gutschein__aktion{margin-top:1.5rem!important}
+.gutschein__text .gutschein__klein{font-size:var(--text-s);margin-top:1rem}
+.gutschein__karte{background:var(--honig);color:var(--text);padding:clamp(1.5rem,4vw,2.5rem);aspect-ratio:8/5;display:flex;flex-direction:column;justify-content:space-between;max-width:30rem;width:100%;margin-inline:auto;transform:rotate(-2deg)}
+.gutschein__marke{font-weight:700}
+.gutschein__titel{font-family:var(--schrift-titel);font-weight:800;font-size:clamp(1.5rem,1rem + 2vw,2.25rem);line-height:1}
+.gutschein__wert{font-family:var(--schrift-titel);font-weight:800;font-size:clamp(3rem,2rem + 4vw,5rem);line-height:1}
+.gutschein__ort{font-size:var(--text-s)}
+@media (min-width:62rem){.gutschein__raster{grid-template-columns:1.1fr .9fr;gap:4rem}}
+
+/* Stimmen */
+.stimmen__hinweis{margin-top:.75rem;color:var(--text-leise)}
+.stimmen__raster{display:grid;gap:1.5rem;margin-top:2rem}
+.stimme{background:var(--rosa);padding:1.5rem;display:flex;flex-direction:column;justify-content:space-between;gap:1.25rem}
+.stimme:nth-child(2){background:var(--salbei)}
+.stimme:nth-child(3){background:var(--honig)}
+.stimme blockquote{font-size:var(--text-l);line-height:1.4}
+.stimme figcaption{font-size:var(--text-s);font-weight:700}
+@media (min-width:48rem){.stimmen__raster{grid-template-columns:repeat(3,1fr)}}
+
+/* Standorte */
+.standorte{background:var(--flaeche-alt)}
+.standorte__raster{display:grid;gap:1.5rem;margin-top:2rem}
+.ort{background:var(--flaeche);padding:clamp(1.5rem,3vw,2.25rem)}
+.ort__adresse{color:var(--text-leise);margin-top:.25rem}
+.ort__zeiten{width:100%;border-collapse:separate;border-spacing:0 4px;margin-top:1.25rem;font-size:var(--text-m)}
+.ort__zeiten th,.ort__zeiten td{text-align:left;padding:.75rem;background:var(--flaeche-alt);font-weight:600}
+.ort__zeiten td{text-align:right}
+.ort__zeiten .ist-heute th,.ort__zeiten .ist-heute td{background:var(--gold);color:var(--flaeche-dunkel)}
+.ort__heute{font-weight:700}
+.ort__hinweis{margin-top:1rem;color:var(--text-leise)}
+@media (min-width:62rem){.standorte__raster{grid-template-columns:1fr 1fr;gap:2rem}}
+
+/* Fragen */
+.fragen__raster{display:grid;gap:2rem}
+.fragen__liste{display:grid;gap:.5rem;align-content:start}
+.fragen__liste details{background:var(--flaeche-alt)}
+.fragen__liste summary{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:3.25rem;padding:.75rem 1.25rem;cursor:pointer;font-weight:600;font-size:var(--text-l);list-style:none}
+.fragen__liste summary::-webkit-details-marker{display:none}
+.fragen__liste summary::after{content:"+";font-size:1.75rem;line-height:1;transition:transform var(--dauer-mittel) var(--kurve)}
+.fragen__liste details[open] summary::after{transform:rotate(45deg)}
+.fragen__liste details p{padding:0 1.25rem 1.25rem;color:var(--text-leise);max-width:40rem}
+@media (min-width:62rem){.fragen__raster{grid-template-columns:.7fr 1.3fr;gap:4rem}}
+
+/* Reservieren */
+.reservieren{background:var(--akzent);color:var(--akzent-text)}
+.reservieren__raster{display:grid;gap:2rem}
+.reservieren__text p{margin-top:1rem;font-size:var(--text-l);max-width:30rem}
+.formular{display:grid;gap:1.25rem;background:var(--flaeche);color:var(--text);padding:clamp(1.25rem,3vw,2rem)}
+.formular__feld{display:grid;gap:.4rem;align-content:start}
+.formular label{font-weight:600}
+.formular input,.formular textarea,.formular select{width:100%;min-height:3rem;padding:.7rem 1rem;border:2px solid var(--feld-rand);border-radius:0;background:var(--weiss);color:var(--text);font:inherit}
+.formular .feld__hinweis,.news .feld__hinweis{font-size:1rem;line-height:1.4;color:var(--text-leise)}
+.formular__recht{font-size:1rem;color:var(--text-leise)}
+.formular__meldung{padding:.75rem 1rem;background:var(--honig)}
+.formular__senden{justify-self:start}
+.reservieren .textlink{color:var(--akzent-text)}
+@media (min-width:40rem){.formular{grid-template-columns:1fr 1fr}.formular__feld--breit{grid-column:1/-1}}
+@media (min-width:62rem){.reservieren__raster{grid-template-columns:.8fr 1.2fr;gap:4rem;align-items:start}}
+
+/* Newsletter */
+.news{background:var(--flaeche-alt)}
+.news__raster{display:grid;gap:1.5rem;align-items:center}
+.news__raster p{margin-top:.5rem;color:var(--text-leise)}
+.news__form{display:grid;gap:.5rem}
+.news__form label{font-weight:600}
+.news__zeile{display:flex;flex-wrap:wrap;gap:.75rem}
+.news__zeile input{flex:1 1 14rem;min-height:3rem;padding:.7rem 1rem;border:2px solid var(--feld-rand);border-radius:0;background:var(--weiss);color:var(--text);font:inherit}
+.news .knopf--gold{background:var(--flaeche-dunkel);color:var(--text-auf-dunkel)}
+@media (min-width:62rem){.news__raster{grid-template-columns:1fr 1fr;gap:4rem}}
+
+/* Fuß */
+.fuss{background:var(--flaeche-dunkel);color:var(--text-auf-dunkel);padding-top:clamp(3rem,6vw,5rem)}
+.fuss__raster{display:grid;gap:2rem}
+.fuss__logo{font-family:var(--schrift-titel);font-weight:800;font-size:1.5rem}
+.fuss__marke p{margin-bottom:1rem;color:var(--text-leise-dunkel);max-width:26rem}
+.fuss__marke .fuss__logo{color:var(--text-auf-dunkel)}
+.fuss__titel{font-weight:700;margin-bottom:.5rem}
+.fuss__raster p{color:var(--text-leise-dunkel)}
+.fuss__raster .fuss__titel{color:var(--text-auf-dunkel)}
+.fuss .textlink{color:var(--gold)}
+.fuss__recht{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding-block:2rem;color:var(--text-leise-dunkel);font-size:var(--text-s)}
+.fuss__recht ul{display:flex;flex-wrap:wrap;gap:.25rem 1rem}
+.fuss__recht a{display:inline-flex;align-items:center;min-height:2.75rem}
+@media (min-width:48rem){.fuss__raster{grid-template-columns:1.4fr 1fr 1fr}}
+
+/* Mobile Leiste: die zwei wichtigsten Wege, nur auf kleinen Bildschirmen */
+.leiste{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 1fr;gap:.5rem;padding:.5rem;background:var(--flaeche-dunkel)}
+.leiste .knopf{padding-inline:.5rem;font-size:.9375rem}
+.leiste .knopf:not(.knopf--hell){background:var(--gold);color:var(--flaeche-dunkel)}
+@media (max-width:47.99rem){body{padding-bottom:4.5rem}}
+@media (min-width:48rem){.leiste{display:none}}
+@media (prefers-reduced-motion:reduce){.gutschein__karte{transform:none}.kopf__nav,.burger,.burger::before,.fragen__liste summary::after{transition:none}}

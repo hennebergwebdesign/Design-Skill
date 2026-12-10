@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lichtplanung für Wohnräume mit Projekten | Markenname</title>
+<meta name="description" content="Lichtkonzept, Visualisierung und eigene Leuchten aus einer Hand. Sehen Sie gebaute Projekte mit Namen und vereinbaren Sie Ihr Erstgespräch zum eigenen Vorhaben.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../_basis/schriften.css">
+<link rel="stylesheet" href="marke.css">
+<link rel="stylesheet" href="../_basis/basis.css">
+<link rel="stylesheet" href="stil.css">
+<!-- Strukturierte Daten: Beispielwerte, vor der Auslieferung durch echte Angaben ersetzen. Keine Bewertungen erfunden. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Markenname Lichtplanung",
+  "description": "Lichtplanung für Wohnräume mit Konzept, Visualisierung, eigenen Leuchten und Steuerung.",
+  "url": "https://beispiel.invalid/",
+  "telephone": "+490000000000",
+  "areaServed": "Musterregion",
+  "address": { "@type": "PostalAddress", "streetAddress": "Musterstraße 1", "postalCode": "00000", "addressLocality": "Musterstadt", "addressCountry": "DE" }
+}
+</script>
+</head>
+<body>
+<a class="sprunglink" href="#inhalt">Zum Inhalt springen</a>
+
+<!-- Zeichnungen: eigene Flächen aus Rechtecken und Verläufen, Lichtstärke je Gruppe über --l-decke, --l-spots, --l-pendel, --l-regal -->
+<svg class="svg-block" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="g-decke" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2b24a" stop-opacity=".62"/><stop offset="1" stop-color="#f2b24a" stop-opacity="0"/></linearGradient>
+    <linearGradient id="g-kegel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d9a2" stop-opacity=".6"/><stop offset="1" stop-color="#f2b24a" stop-opacity=".05"/></linearGradient>
+    <linearGradient id="g-regal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d9a2"/><stop offset="1" stop-color="#f2b24a"/></linearGradient>
+  </defs>
+  <symbol id="z-raum" viewBox="0 0 640 480">
+    <rect width="640" height="360" fill="#2a2c33"/>
+    <rect y="360" width="640" height="120" fill="#1b1c21"/>
+    <g style="opacity:var(--l-decke,1)"><rect width="640" height="170" fill="url(#g-decke)"/><rect x="40" y="10" width="560" height="8" fill="#f7d9a2"/></g>
+    <g style="opacity:var(--l-spots,1)">
+      <rect x="132" y="14" width="28" height="8" fill="#f7d9a2"/><polygon points="136,22 156,22 214,360 80,360" fill="url(#g-kegel)"/>
+      <rect x="292" y="14" width="28" height="8" fill="#f7d9a2"/><polygon points="296,22 316,22 374,360 240,360" fill="url(#g-kegel)"/>
+    </g>
+    <g style="opacity:var(--l-regal,1)">
+      <rect x="470" y="110" width="132" height="204" fill="#1f2025"/>
+      <rect x="482" y="122" width="108" height="52" fill="url(#g-regal)"/><rect x="482" y="184" width="108" height="52" fill="url(#g-regal)"/><rect x="482" y="246" width="108" height="52" fill="url(#g-regal)"/>
+    </g>
+    <rect x="150" y="292" width="300" height="14" fill="#6b5841"/><rect x="172" y="306" width="10" height="58" fill="#6b5841"/><rect x="418" y="306" width="10" height="58" fill="#6b5841"/>
+    <g style="opacity:var(--l-pendel,1)">
+      <rect x="229" y="0" width="2" height="168" fill="#8d8575"/><rect x="204" y="168" width="52" height="22" fill="#d9c9a8"/><polygon points="204,190 256,190 308,292 152,292" fill="url(#g-kegel)"/>
+      <rect x="369" y="0" width="2" height="168" fill="#8d8575"/><rect x="344" y="168" width="52" height="22" fill="#d9c9a8"/><polygon points="344,190 396,190 448,292 292,292" fill="url(#g-kegel)"/>
+    </g>
+    <rect x="24" y="262" width="108" height="100" fill="#3a3d47"/><rect x="24" y="300" width="108" height="62" fill="#454955"/>
+  </symbol>
+  <symbol id="z-kueche" viewBox="0 0 640 480">
+    <rect width="640" height="480" fill="#2a2c33"/><rect y="380" width="640" height="100" fill="#1b1c21"/>
+    <rect x="60" y="30" width="520" height="120" fill="url(#g-regal)" fill-opacity=".9"/><rect x="60" y="150" width="520" height="150" fill="url(#g-decke)"/>
+    <rect x="60" y="210" width="130" height="170" fill="#1f2025"/><rect x="200" y="210" width="130" height="170" fill="#1f2025"/><rect x="340" y="210" width="240" height="170" fill="#1f2025"/>
+    <rect x="60" y="290" width="520" height="22" fill="#6b5841"/>
+    <rect x="360" y="226" width="200" height="8" fill="#f7d9a2"/><rect x="360" y="246" width="200" height="8" fill="#f7d9a2" fill-opacity=".6"/>
+  </symbol>
+  <symbol id="z-haus" viewBox="0 0 640 480">
+    <rect width="640" height="480" fill="#202228"/><rect y="400" width="640" height="80" fill="#17181c"/>
+    <polygon points="60,200 320,90 580,200" fill="#2e3139"/><rect x="60" y="200" width="520" height="200" fill="#2a2c33"/>
+    <rect x="100" y="240" width="110" height="90" fill="url(#g-regal)"/><rect x="265" y="240" width="110" height="90" fill="url(#g-regal)" fill-opacity=".8"/><rect x="430" y="240" width="110" height="90" fill="url(#g-regal)" fill-opacity=".55"/>
+    <rect x="300" y="340" width="40" height="60" fill="#17181c"/><polygon points="300,400 340,400 400,480 240,480" fill="url(#g-kegel)"/>
+    <rect x="70" y="420" width="16" height="16" fill="#f7d9a2"/><rect x="150" y="440" width="16" height="16" fill="#f7d9a2"/><rect x="470" y="440" width="16" height="16" fill="#f7d9a2"/><rect x="552" y="420" width="16" height="16" fill="#f7d9a2"/>
+  </symbol>
+  <symbol id="z-loft" viewBox="0 0 640 480">
+    <rect width="640" height="480" fill="#2a2c33"/><rect y="390" width="640" height="90" fill="#1b1c21"/>
+    <rect x="90" y="0" width="2" height="150" fill="#8d8575"/><rect x="66" y="150" width="50" height="26" fill="#d9c9a8"/><polygon points="66,176 116,176 150,390 30,390" fill="url(#g-kegel)"/>
+    <rect x="260" y="0" width="2" height="110" fill="#8d8575"/><rect x="236" y="110" width="50" height="26" fill="#d9c9a8"/><polygon points="236,136 286,136 330,390 190,390" fill="url(#g-kegel)"/>
+    <rect x="430" y="0" width="2" height="190" fill="#8d8575"/><rect x="406" y="190" width="50" height="26" fill="#d9c9a8"/><polygon points="406,216 456,216 500,390 360,390" fill="url(#g-kegel)"/>
+    <rect x="520" y="60" width="90" height="330" fill="#1f2025"/><rect x="532" y="76" width="66" height="14" fill="#f7d9a2"/><rect x="532" y="140" width="66" height="14" fill="#f7d9a2" fill-opacity=".7"/><rect x="532" y="204" width="66" height="14" fill="#f7d9a2" fill-opacity=".45"/>
+  </symbol>
+</svg>
+
+<header class="kopf" data-abschnitt="kopf">
+  <div class="wrap kopf__innen">
+    <a class="kopf__marke" href="#start" aria-label="Markenname Lichtplanung, zum Seitenanfang"><span class="kopf__zeichen" aria-hidden="true"></span>Markenname</a>
+    <nav class="kopf__nav" aria-label="Hauptnavigation" id="menue" data-menue-ziel>
+      <ul role="list">
+        <li><a href="#projekte">Projekte</a></li>
+        <li><a href="#ablauf">Ablauf</a></li>
+        <li><a href="#leuchten">Leuchten</a></li>
+        <li><a href="#stimmen">Stimmen</a></li>
+        <li><a href="#fragen">Fragen</a></li>
+      </ul>
+    </nav>
+    <div class="kopf__aktion">
+      <a class="kopf__tel" href="tel:+490000000000">0000 000 000</a>
+      <a class="knopf kopf__knopf" href="#kontakt">Erstgespräch vereinbaren</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menue" data-menue>Menü</button>
+    </div>
+  </div>
+</header>
+
+<main id="inhalt">
+
+<!-- Heldformel: Wer = Hausbesitzer und Bauherren, die ein Zuhause neu planen oder umbauen. Ergebnis = Licht, das zum Alltag passt. Weg = Konzept, Visualisierung, eigene Leuchten, Steuerung aus einer Hand. Beweis = gebaute Projekte mit Namen. Eine Aktion = Erstgespräch zum eigenen Projekt. -->
+<section class="held" id="start" aria-labelledby="held-titel" data-abschnitt="held">
+  <div class="wrap held__raster">
+    <div class="held__text">
+      <h1 id="held-titel">Licht, das zu Ihrem Alltag passt, geplant und gebaut aus einer Hand</h1>
+      <p class="held__lead">Von der ersten Skizze bis zur Steuerung per Handy. Was es nicht zu kaufen gibt, bauen wir selbst.</p>
+      <div class="held__aktion">
+        <a class="knopf" href="#kontakt">Erstgespräch vereinbaren</a>
+        <a class="held__tel" href="tel:+490000000000"><span>Oder gleich anrufen</span> 0000 000 000</a>
+      </div>
+      <p class="held__klein"><a href="#projekte">Zuerst die gebauten Projekte ansehen</a></p>
+      <dl class="held__belege">
+        <div data-zeig><dt>Gebaute Projekte</dt><dd><strong data-beispiel>300</strong></dd></div>
+        <div data-zeig><dt>Jahre Erfahrung</dt><dd><strong data-beispiel>30</strong></dd></div>
+        <div data-zeig><dt>Garantie auf Leuchten</dt><dd><strong data-beispiel>5 Jahre</strong></dd></div>
+      </dl>
+      <p class="held__hinweis">Zahlen sind Beispielwerte und vor der Auslieferung durch belegte Angaben zu ersetzen.</p>
+    </div>
+    <figure class="held__bild" role="img" aria-label="Zeichnung eines Wohnraums mit Deckenvoute, Strahlern, zwei Pendelleuchten und beleuchtetem Regal">
+      <svg viewBox="0 0 640 480" focusable="false"><use href="#z-raum"/></svg>
+    </figure>
+  </div>
+</section>
+
+<section class="bereiche sektion" id="bereiche" aria-labelledby="bereiche-titel" data-abschnitt="bereiche">
+  <div class="wrap">
+    <h2 id="bereiche-titel">Drei Bereiche, ein Maßstab: der Alltag in diesem Raum</h2>
+    <div class="bereiche__raster" data-staffel>
+      <article class="bereiche__karte bereiche__karte--haupt" data-zeig>
+        <h3>Wohnräume</h3>
+        <p>Küche, Bad, Wohnzimmer, Treppenhaus und Garten bekommen ein zusammenhängendes Konzept statt einzelner Lampen. Beispieltext.</p>
+        <ul role="list"><li>Neubau und Umbau</li><li>Einfamilienhaus, Villa, Wohnung</li><li>Innen und Außen aus einem Plan</li></ul>
+        <a class="bereiche__link" href="#projekte">Projekte für Wohnräume ansehen</a>
+      </article>
+      <article class="bereiche__karte" data-zeig>
+        <h3>Gewerbe</h3>
+        <p>Büro, Praxis und Showroom: gutes Arbeitslicht und ein Auftritt, der zur Marke passt. Beispieltext.</p>
+        <ul role="list"><li>Planung im laufenden Betrieb</li><li>Fester Terminplan</li></ul>
+        <a class="bereiche__link" href="#projekte">Projekte für Gewerbe ansehen</a>
+      </article>
+      <article class="bereiche__karte" data-zeig>
+        <h3>Gastronomie</h3>
+        <p>Licht, in dem Gäste länger bleiben und das Essen gut aussieht. Beispieltext.</p>
+        <ul role="list"><li>Szenen für Mittag und Abend</li><li>Warme, blendfreie Tischlichter</li></ul>
+        <a class="bereiche__link" href="#projekte">Projekte für Gastronomie ansehen</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="projekte sektion" id="projekte" aria-labelledby="projekte-titel" data-abschnitt="projekte">
+  <div class="wrap">
+    <h2 id="projekte-titel">Gebaute Projekte, mit Namen und Ergebnis</h2>
+    <div data-projekt>
+      <div class="projekte__wahl" role="group" aria-label="Projekt wählen" data-projekt-wahl-gruppe>
+        <button type="button" data-projekt-wahl="0" aria-pressed="true">Küche Wegner</button>
+        <button type="button" data-projekt-wahl="1" aria-pressed="false">Haus am Hang</button>
+        <button type="button" data-projekt-wahl="2" aria-pressed="false">Loft Hafenblick</button>
+      </div>
+
+      <article class="projekt" data-projekt-tafel="0" aria-labelledby="p0-titel">
+        <svg class="projekt__bild" viewBox="0 0 640 480" role="img" aria-label="Zeichnung einer Küche mit leuchtender Lichtdecke und Regalstreifen" focusable="false"><use href="#z-kueche"/></svg>
+        <div class="projekt__text">
+          <h3 id="p0-titel">Küche Wegner</h3>
+          <dl class="projekt__daten">
+            <div><dt>Ort</dt><dd data-beispiel>Musterstadt</dd></div>
+            <div><dt>Raumtyp</dt><dd data-beispiel>Wohnküche, 38 m²</dd></div>
+            <div><dt>Leistung</dt><dd data-beispiel>Konzept, Visualisierung, Montage, Steuerung</dd></div>
+            <div><dt>Jahr</dt><dd data-beispiel>2025</dd></div>
+          </dl>
+          <p><strong>Aufgabe:</strong> Eine Küche, in der gekocht und gegessen wird, ohne Schatten auf der Arbeitsfläche. Beispieltext.</p>
+          <p><strong>Lösung:</strong> Lichtdecke über der Zeile, Streifen unter den Oberschränken, getrennte Szene für das Essen. Beispieltext.</p>
+          <p><strong>Ergebnis:</strong> Drei Szenen auf einem Taster und per App. Beispieltext, durch das echte Ergebnis ersetzen.</p>
+          <a class="knopf" href="#kontakt">Erstgespräch vereinbaren</a>
+        </div>
+      </article>
+
+      <article class="projekt" data-projekt-tafel="1" aria-labelledby="p1-titel">
+        <svg class="projekt__bild" viewBox="0 0 640 480" role="img" aria-label="Zeichnung eines Hauses am Abend mit beleuchteten Fenstern und Wegleuchten" focusable="false"><use href="#z-haus"/></svg>
+        <div class="projekt__text">
+          <h3 id="p1-titel">Haus am Hang</h3>
+          <dl class="projekt__daten">
+            <div><dt>Ort</dt><dd data-beispiel>Musterberg</dd></div>
+            <div><dt>Raumtyp</dt><dd data-beispiel>Einfamilienhaus mit Garten</dd></div>
+            <div><dt>Leistung</dt><dd data-beispiel>Konzept innen und außen, Wegebeleuchtung</dd></div>
+            <div><dt>Jahr</dt><dd data-beispiel>2024</dd></div>
+          </dl>
+          <p><strong>Aufgabe:</strong> Ein Hang mit Treppe, den man abends sicher begehen will, ohne das Haus anzustrahlen. Beispieltext.</p>
+          <p><strong>Lösung:</strong> Niedrige Wegeleuchten, warmes Licht an der Fassade, Bewegungsmelder an der Treppe. Beispieltext.</p>
+          <p><strong>Ergebnis:</strong> Ein Lichtplan für Haus und Garten, ein Schaltbild. Beispieltext, durch das echte Ergebnis ersetzen.</p>
+          <a class="knopf" href="#kontakt">Erstgespräch vereinbaren</a>
+        </div>
+      </article>
+
+      <article class="projekt" data-projekt-tafel="2" aria-labelledby="p2-titel">
+        <svg class="projekt__bild" viewBox="0 0 640 480" role="img" aria-label="Zeichnung eines Lofts mit drei Pendelleuchten in unterschiedlicher Höhe und einem beleuchteten Regal" focusable="false"><use href="#z-loft"/></svg>
+        <div class="projekt__text">
+          <h3 id="p2-titel">Loft Hafenblick</h3>
+          <dl class="projekt__daten">
+            <div><dt>Ort</dt><dd data-beispiel>Musterhafen</dd></div>
+            <div><dt>Raumtyp</dt><dd data-beispiel>Altbau Loft, 120 m²</dd></div>
+            <div><dt>Leistung</dt><dd data-beispiel>Konzept, drei Sonderleuchten aus der Werkstatt</dd></div>
+            <div><dt>Jahr</dt><dd data-beispiel>2025</dd></div>
+          </dl>
+          <p><strong>Aufgabe:</strong> Hohe Decken, Sichtbeton, keine Möglichkeit für Deckenleuchten. Beispieltext.</p>
+          <p><strong>Lösung:</strong> Pendelleuchten in drei Höhen, gebaut für diese Raumhöhe, dazu indirektes Licht am Regal. Beispieltext.</p>
+          <p><strong>Ergebnis:</strong> Ein Raum, der abends wie drei kleinere wirkt. Beispieltext, durch das echte Ergebnis ersetzen.</p>
+          <a class="knopf" href="#kontakt">Erstgespräch vereinbaren</a>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="projekte__weitere-titel">Weitere Projekte</h3>
+    <ul class="projekte__weitere" role="list" data-staffel>
+      <li data-zeig><a href="#kontakt"><strong>Praxis Lindenhof</strong><span data-beispiel>Gewerbe, Musterstadt</span></a></li>
+      <li data-zeig><a href="#kontakt"><strong>Zur alten Mühle</strong><span data-beispiel>Gastronomie, Musterdorf</span></a></li>
+      <li data-zeig><a href="#kontakt"><strong>Wohnung Nordpark</strong><span data-beispiel>Wohnung, 4 Zimmer</span></a></li>
+      <li data-zeig><a href="#kontakt"><strong>Villa Seeblick</strong><span data-beispiel>Villa mit Außenanlage</span></a></li>
+    </ul>
+    <p class="projekte__hinweis">Alle Projekte sind Beispiele. Echte Projekte mit Fotos der fertigen Räume und Einverständnis der Bauherren einsetzen.</p>
+  </div>
+</section>
+
+<section class="ablauf sektion" id="ablauf" aria-labelledby="ablauf-titel" data-abschnitt="ablauf">
+  <div class="wrap">
+    <h2 id="ablauf-titel">So starten Sie Ihr Lichtprojekt</h2>
+    <ol class="ablauf__liste" data-staffel>
+      <li data-zeig>
+        <span class="ablauf__nr" aria-hidden="true">1</span>
+        <h3>Erstgespräch</h3>
+        <p>Wir hören zu, sehen Pläne oder den Raum an und sagen ehrlich, was möglich ist. Kostenlos und unverbindlich. Beispieltext.</p>
+        <p class="ablauf__dauer"><span data-beispiel>Dauer: 45 Minuten</span></p>
+      </li>
+      <li data-zeig>
+        <span class="ablauf__nr" aria-hidden="true">2</span>
+        <h3>Planung</h3>
+        <p>Sie erhalten ein Lichtkonzept mit Leuchtenplan und festem Angebot. Beispieltext.</p>
+        <p class="ablauf__dauer"><span data-beispiel>Dauer: 1 bis 2 Wochen</span></p>
+      </li>
+      <li data-zeig>
+        <span class="ablauf__nr" aria-hidden="true">3</span>
+        <h3>Visualisierung</h3>
+        <p>Sie sehen Ihren Raum in drei Lichtszenen, bevor etwas gebaut wird. Beispieltext.</p>
+        <p class="ablauf__dauer"><span data-beispiel>Dauer: 1 Woche</span></p>
+      </li>
+      <li data-zeig>
+        <span class="ablauf__nr" aria-hidden="true">4</span>
+        <h3>Umsetzung</h3>
+        <p>Eigene Monteure, abgestimmt mit Elektrik und Gewerken, danach Einweisung in die Steuerung. Beispieltext.</p>
+        <p class="ablauf__dauer"><span data-beispiel>Dauer: je nach Umfang</span></p>
+      </li>
+    </ol>
+    <a class="knopf" href="#kontakt">Erstgespräch vereinbaren</a>
+  </div>
+</section>
+
+<section class="leuchten sektion" id="leuchten" aria-labelledby="leuchten-titel" data-abschnitt="leuchten">
+  <div class="wrap leuchten__raster">
+    <div class="leuchten__text">
+      <h2 id="leuchten-titel">Wenn die passende Leuchte fehlt, bauen wir sie</h2>
+      <p>Aus der eigenen Werkstatt kommen Leuchten in der Länge, Höhe und Lichtfarbe, die Ihr Raum verlangt. Das Konzept entscheidet, nicht der Katalog. Beispieltext.</p>
+      <p>Jede Leuchte ist für Dimmung und Szenen ausgelegt und mit der Steuerung getestet, bevor sie zu Ihnen kommt. Beispieltext.</p>
+    </div>
+    <ul class="leuchten__arten" role="list" data-staffel>
+      <li data-zeig>
+        <svg viewBox="0 0 160 160" role="img" aria-label="Pendelleuchte mit Lichtkegel nach unten" focusable="false"><rect class="z-licht" x="60" y="62" width="40" height="40" opacity=".35"/><rect class="z-korpus" x="78" y="0" width="4" height="50"/><rect class="z-korpus" x="56" y="50" width="48" height="16"/><polygon class="z-licht" points="56,66 104,66 140,150 20,150"/></svg>
+        <h3>Pendel</h3><p>Über Tisch und Insel, in Ihrer Höhe gebaut.</p>
+      </li>
+      <li data-zeig>
+        <svg viewBox="0 0 160 160" role="img" aria-label="Wandleuchte mit Licht nach oben und unten" focusable="false"><polygon class="z-licht" points="64,20 96,20 140,60 20,60"/><rect class="z-korpus" x="64" y="62" width="32" height="40"/><polygon class="z-licht" points="64,104 96,104 140,150 20,150"/></svg>
+        <h3>Wand</h3><p>Streiflicht an Putz, Stein und Holz.</p>
+      </li>
+      <li data-zeig>
+        <svg viewBox="0 0 160 160" role="img" aria-label="Voute am Deckenrand mit Licht nach unten" focusable="false"><rect class="z-korpus" x="0" y="20" width="160" height="14"/><polygon class="z-licht" points="0,34 160,34 160,140 0,140" opacity=".7"/></svg>
+        <h3>Voute</h3><p>Indirektes Licht ohne sichtbare Quelle.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="steuerung sektion" id="steuerung" aria-labelledby="steuerung-titel" data-abschnitt="steuerung">
+  <div class="wrap steuerung__raster">
+    <div class="steuerung__text">
+      <h2 id="steuerung-titel">Ein Raum, drei Szenen, ein Fingertipp</h2>
+      <p>Probieren Sie es aus: Die Auswahl ändert, welche Leuchten in der Zeichnung brennen.</p>
+      <div class="steuerung__wahl" role="group" aria-label="Lichtszene wählen" data-szene-wahl-gruppe>
+        <button type="button" data-szene-wahl="kochen" aria-pressed="false">Kochen</button>
+        <button type="button" data-szene-wahl="essen" aria-pressed="true">Essen</button>
+        <button type="button" data-szene-wahl="abend" aria-pressed="false">Abend</button>
+      </div>
+      <p class="steuerung__aus" role="status" data-szene-aus>Szene Essen: Pendel voll, Decke halb, Regal leicht.</p>
+      <ul class="steuerung__liste" role="list">
+        <li><strong>Kochen</strong> Decke, Strahler und Pendel voll, Regal gedimmt.</li>
+        <li><strong>Essen</strong> Pendel voll, Decke halb, Regal leicht.</li>
+        <li><strong>Abend</strong> Regal voll, alles andere weich.</li>
+      </ul>
+      <p>Bedienung über Taster, App und Zeitplan. Funkstandard und Hersteller legen wir im Konzept fest. Beispieltext, Systeme je Projekt prüfen.</p>
+    </div>
+    <figure class="steuerung__bild" data-szene="essen" data-szene-bild role="img" aria-label="Zeichnung des Wohnraums, deren Lichtstärke sich mit der gewählten Szene ändert">
+      <svg viewBox="0 0 640 480" focusable="false"><use href="#z-raum"/></svg>
+    </figure>
+  </div>
+</section>
+
+<section class="stimmen sektion" id="stimmen" aria-labelledby="stimmen-titel" data-abschnitt="stimmen">
+  <div class="wrap">
+    <h2 id="stimmen-titel">Was Bauherren über die Zusammenarbeit sagen</h2>
+    <ul class="stimmen__raster" role="list" data-staffel>
+      <li data-zeig>
+        <blockquote><p>Platzhalter für eine echte Stimme: ein Satz dazu, was sich im Alltag geändert hat, nicht nur, dass es schön aussieht.</p></blockquote>
+        <p class="stimmen__quelle"><strong>Vorname Nachname</strong> <span>Küche Wegner</span></p>
+      </li>
+      <li data-zeig>
+        <blockquote><p>Platzhalter für eine echte Stimme: ein Satz dazu, wie die Planung ablief und ob Termin und Preis gehalten haben.</p></blockquote>
+        <p class="stimmen__quelle"><strong>Vorname Nachname</strong> <span>Haus am Hang</span></p>
+      </li>
+      <li data-zeig>
+        <blockquote><p>Platzhalter für eine echte Stimme: ein Satz dazu, wie die Visualisierung bei der Entscheidung geholfen hat.</p></blockquote>
+        <p class="stimmen__quelle"><strong>Vorname Nachname</strong> <span>Loft Hafenblick</span></p>
+      </li>
+    </ul>
+    <p class="stimmen__hinweis">Alle drei Stimmen sind Platzhalter. Nur echte, schriftlich freigegebene Stimmen mit Name und Projekt einsetzen, keine erfundenen Bewertungen und keine Sternewerte ohne Quelle.</p>
+  </div>
+</section>
+
+<section class="fragen sektion" id="fragen" aria-labelledby="fragen-titel" data-abschnitt="fragen">
+  <div class="wrap fragen__raster">
+    <h2 id="fragen-titel">Was Sie vor dem Erstgespräch wissen wollen</h2>
+    <div class="fragen__liste">
+      <details><summary>Mit welchen Kosten muss ich rechnen?</summary><p>Das hängt von Fläche, Leuchten und Steuerung ab. Nach dem Erstgespräch erhalten Sie eine Spanne, nach der Planung ein festes Angebot. Beispielantwort, mit echten Richtwerten ersetzen.</p></details>
+      <details><summary>Wie lange dauert es von der Anfrage bis zum fertigen Licht?</summary><p>Für einen einzelnen Raum rechnen wir mit wenigen Wochen, für ein ganzes Haus mit mehreren Monaten, abhängig vom Baufortschritt. Beispielantwort, Zeiten je Betrieb prüfen.</p></details>
+      <details><summary>Kommen Sie zu mir nach Hause?</summary><p>Ja, die Beratung vor Ort gehört zum Erstgespräch, innerhalb der Musterregion ohne Anfahrtskosten. Beispielantwort, Einzugsgebiet eintragen.</p></details>
+      <details><summary>Geht das auch in einer Wohnung im Bestand?</summary><p>Ja. Wir planen mit dem, was die Wände und Decken zulassen, und nennen Alternativen ohne Stemmarbeiten. Beispielantwort.</p></details>
+      <details><summary>Was, wenn mir das Konzept nicht gefällt?</summary><p>Deshalb gibt es die Visualisierung vor der Umsetzung. Sie können Szenen ändern, bevor etwas gebaut wird. Beispielantwort, Leistungsumfang je Angebot festlegen.</p></details>
+      <details><summary>Welche Garantie gilt auf die Leuchten?</summary><p>Auf Leuchten aus der eigenen Werkstatt geben wir eine Garantie, die im Angebot steht. Beispielantwort, Dauer und Bedingungen einsetzen.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="kontakt sektion" id="kontakt" aria-labelledby="kontakt-titel" data-abschnitt="kontakt">
+  <div class="wrap kontakt__raster">
+    <div class="kontakt__text">
+      <h2 id="kontakt-titel">Erzählen Sie uns von Ihrem Raum</h2>
+      <p>Fünf Angaben genügen. Wir melden uns innerhalb eines Werktags und schlagen einen Termin vor. Beispieltext.</p>
+      <p class="kontakt__tel"><span>Lieber telefonisch?</span> <a href="tel:+490000000000">0000 000 000</a></p>
+      <p class="kontakt__zeiten">Erreichbar Montag bis Freitag, <span data-beispiel>9 bis 17 Uhr</span>.</p>
+    </div>
+    <!-- Cloudflare Turnstile: im Projekt hier <div class="cf-turnstile" data-sitekey="PLATZHALTER"></div> einsetzen und serverseitig prüfen. Kein Schlüssel in der Vorlage -->
+    <form class="formular" data-formular action="#" method="post" novalidate>
+      <div class="formular__feld"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" placeholder="Vor und Nachname" required></div>
+      <div class="formular__feld"><label for="f-mail">E-Mail</label><input id="f-mail" name="email" type="email" autocomplete="email" placeholder="name@beispiel.invalid" required><small class="feld__hinweis">Dorthin schicken wir den Terminvorschlag.</small></div>
+      <div class="formular__feld"><label for="f-tel">Telefon</label><input id="f-tel" name="telefon" type="tel" autocomplete="tel" placeholder="0000 000 000"><small class="feld__hinweis">Freiwillig, nur für eine kurze Rückfrage.</small></div>
+      <div class="formular__feld"><label for="f-vorhaben">Ihr Vorhaben</label><select id="f-vorhaben" name="vorhaben"><option>Neubau</option><option>Umbau oder Sanierung</option><option>Ein einzelner Raum</option><option>Gewerbe</option><option>Gastronomie</option></select></div>
+      <div class="formular__feld formular__feld--breit"><label for="f-nachricht">Was soll das Licht leisten?</label><textarea id="f-nachricht" name="nachricht" rows="4" placeholder="Zum Beispiel: Offene Küche mit Essplatz, abends zu hell und zu kalt."></textarea></div>
+      <div class="formular__recht formular__feld--breit">
+        <label class="formular__haken"><input type="checkbox" name="datenschutz" required><span>Ich stimme zu, dass meine Angaben zur Beantwortung der Anfrage verarbeitet werden. Mehr in der <a href="#fuss">Datenschutzerklärung</a>.</span></label>
+      </div>
+      <button class="knopf formular__senden" type="submit">Erstgespräch vereinbaren</button>
+      <p class="formular__meldung formular__feld--breit" data-formular-meldung role="status" hidden>Beispielformular: In dieser Vorlage wird nichts gesendet. Turnstile, Bestätigungsmail und Versand baut der Bauablauf.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="fuss" id="fuss" data-abschnitt="fuss">
+  <div class="wrap fuss__raster">
+    <div class="fuss__marke">
+      <p class="fuss__logo">Markenname</p>
+      <p>Lichtplanung für Wohnräume, Gewerbe und Gastronomie in der Musterregion.</p>
+      <p>Musterstraße 1, 00000 Musterstadt</p>
+      <p><a href="tel:+490000000000">0000 000 000</a></p>
+    </div>
+    <nav aria-label="Seitenübersicht">
+      <p class="fuss__titel">Auf dieser Seite</p>
+      <ul role="list"><li><a href="#projekte">Projekte</a></li><li><a href="#ablauf">Ablauf</a></li><li><a href="#leuchten">Leuchten</a></li><li><a href="#fragen">Fragen</a></li><li><a href="#kontakt">Kontakt</a></li></ul>
+    </nav>
+    <nav aria-label="Rechtliches">
+      <p class="fuss__titel">Rechtliches</p>
+      <ul role="list"><li><a href="#">Impressum</a></li><li><a href="#">Datenschutz</a></li></ul>
+    </nav>
+  </div>
+  <div class="wrap fuss__recht"><p>© Markenname, Musterstadt. Alle Angaben dieser Vorlage sind Beispiele.</p></div>
+</footer>
+
+<script src="../_basis/bewegung.js"></script>
+<script src="stil.js"></script>
+</body>
+</html>

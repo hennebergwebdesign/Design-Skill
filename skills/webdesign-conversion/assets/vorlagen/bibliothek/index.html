@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Template-Bibliothek, 127 Vorlagen</title>
-<meta name="description" content="127 eigenständige, branchenneutrale Startseiten-Vorlagen mit austauschbarer Marke, ohne Build und ohne Fremdserver.">
+<title>Template-Bibliothek, 142 Vorlagen</title>
+<meta name="description" content="142 eigenständige, branchenneutrale Startseiten-Vorlagen mit austauschbarer Marke, ohne Build und ohne Fremdserver.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="_basis/schriften.css">
 <style>
@@ -53,15 +53,71 @@ header p:not(.hinweis){max-width:62ch;color:var(--seite-leise);font-size:1.125re
 .text em{font-style:normal;font-size:.95rem;color:var(--akzent);font-weight:600;margin-top:.25rem}
 footer{border-top:1px solid var(--seite-linie);padding:2rem 0 3rem;color:var(--seite-leise)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+/* auswahl:css */
+.auswahl{padding:0 0 2.5rem}
+.auswahl h2{font-family:'Schibsted Grotesk',system-ui,sans-serif;font-size:clamp(1.6rem,1rem + 2vw,2.4rem);line-height:1.1;margin:0 0 .75rem;display:flex;align-items:center;gap:.8rem}
+.auswahl h2::before{content:"";width:.7em;height:.7em;background:#dc9832;flex:none}
+.auswahl__text{max-width:72ch;color:var(--seite-leise);margin:0 0 1.5rem}
+.raster--auswahl{padding-bottom:0;grid-template-columns:repeat(auto-fill,minmax(min(100%,21rem),1fr))}
+.karte--auswahl{border-radius:0;border:2px solid #dc9832}
+.karte--auswahl .ton,.karte--auswahl .vz{border-radius:0}
+.karte--auswahl .vorschau{aspect-ratio:3/4}
+/* auswahl:css-ende */
 </style>
 </head>
 <body>
 <header class="wrap">
   <h1>Template-Bibliothek</h1>
-  <p>127 eigenständige Seitenvorlagen, branchenneutral. Eine Vorlage wählen, den Ordner samt <code>_basis</code> kopieren, in <code>marke.css</code> die Marke eintragen, Texte und Bilder ersetzen.</p>
+  <p>142 eigenständige Seitenvorlagen, branchenneutral. Eine Vorlage wählen, den Ordner samt <code>_basis</code> kopieren, in <code>marke.css</code> die Marke eintragen, Texte und Bilder ersetzen.</p>
   <p class="hinweis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>Jede Vorlage öffnet in einem neuen Tab, zuerst in der Desktopansicht.</p>
 </header>
-<main class="wrap">
+<main>
+<!-- auswahl:start -->
+<section class="auswahl" aria-labelledby="auswahl-titel">
+  <div class="wrap">
+    <h2 id="auswahl-titel">Conversion Auswahl</h2>
+    <p class="auswahl__text">Sieben Vorlagen, die aus ausgelieferten Live Seiten der Agentur entstanden sind. Jede führt zu einem einzigen Ziel (Probetraining, Erstgespräch, Planungsanfrage, Termin, Reservierung, Rückruf) und erfüllt das Conversion Raster ohne Fehler: Telefon sichtbar, Einwand FAQ, Formular mit höchstens fünf Feldern, Hauptaktion in Kopfzeile und mehrfach auf der Seite. Als Prinzip nachgebaut, mit eigenen Texten, alles eckig. Die Wirkung auf Anfragen ist nicht gemessen.</p>
+    <div class="raster raster--auswahl" id="raster-auswahl" data-g="desktop">
+    <a class="karte karte--auswahl" href="ansicht.html?t=t201" data-branche="dienst" target="_blank" rel="noopener" data-ton="hell">
+      <span class="vorschau"><img class="b-desktop" src="vorschau/t201-desktop.webp" width="720" height="900" loading="lazy" decoding="async" alt="Vorschau T201, Desktop"><img class="b-abschnitte" data-src="vorschau/t201-abschnitte.webp" width="870" height="1098" decoding="async" alt="Abschnitte von T201"><img class="b-mobil" data-src="vorschau/t201-mobil.webp" width="293" height="633" decoding="async" alt="Vorschau T201, Mobil">
+        <span class="auf"><span>In neuem Tab öffnen<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span></span>
+      <span class="text"><span class="kopf"><b>T201</b><span class="ton ton-hell">Hell</span></span><strong>Fitnessstudio mit Preisanker und Probetraining</strong><span class="use">Fitnessstudio oder Studiokette mit zwei Tarifen, die den Einstiegspreis gegen den Normalpreis stellt, den Gesamtbetrag der Erstlaufzeit vorrechnet und Interessenten über ein Probetraining statt über einen Vertrag gewinnt. Standorte, Kurse und Wellness Pässe stützen die Entscheidung.</span><em>Dunkle Kopfleiste mit Probetraining buchen, Held mit Preisanker 12 statt 24 Euro auf Signalorange, Rechner für die Erstlaufzeit, zwei Tarifkarten, Ablauf in drei Schritten, Kursplan, drei Studios, Einwand FAQ, Formular mit fünf Feldern, feste Handyleiste</em></span>
+    </a>
+    <a class="karte karte--auswahl" href="ansicht.html?t=t202" data-branche="beratung" target="_blank" rel="noopener" data-ton="hell">
+      <span class="vorschau"><img class="b-desktop" src="vorschau/t202-desktop.webp" width="720" height="900" loading="lazy" decoding="async" alt="Vorschau T202, Desktop"><img class="b-abschnitte" data-src="vorschau/t202-abschnitte.webp" width="870" height="1098" decoding="async" alt="Abschnitte von T202"><img class="b-mobil" data-src="vorschau/t202-mobil.webp" width="293" height="633" decoding="async" alt="Vorschau T202, Mobil">
+        <span class="auf"><span>In neuem Tab öffnen<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span></span>
+      <span class="text"><span class="kopf"><b>T202</b><span class="ton ton-hell">Hell</span></span><strong>Beratung mit Erstgespräch und Anbietervergleich</strong><span class="use">Beratung und Dienstleistung für kleine Betriebe (Buchhaltung, Backoffice, Gründung, Prozesse), die ein unverbindliches Erstgespräch verkauft: Problem, vier Leistungen, Zielgruppe, drei Schritte, Zuständigkeiten, feste Ansprechperson, ehrlicher Anbietervergleich und Einwand FAQ.</span><em>Heller Held mit Ergebnisblatt des Erstgesprächs, Telefon in Kopf und Held, dunkle Problemfläche, Leistungszeilen, Anbietervergleich als Tabelle mit Text und Zeichen, grüner Kontaktabschluss, alles eckig</em></span>
+    </a>
+    <a class="karte karte--auswahl" href="ansicht.html?t=t203" data-branche="handwerk" target="_blank" rel="noopener" data-ton="hell">
+      <span class="vorschau"><img class="b-desktop" src="vorschau/t203-desktop.webp" width="720" height="900" loading="lazy" decoding="async" alt="Vorschau T203, Desktop"><img class="b-abschnitte" data-src="vorschau/t203-abschnitte.webp" width="870" height="1098" decoding="async" alt="Abschnitte von T203"><img class="b-mobil" data-src="vorschau/t203-mobil.webp" width="293" height="633" decoding="async" alt="Vorschau T203, Mobil">
+        <span class="auf"><span>In neuem Tab öffnen<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span></span>
+      <span class="text"><span class="kopf"><b>T203</b><span class="ton ton-hell">Hell</span></span><strong>Hersteller mit Produktlinien, Katalog und Planungsanfrage</strong><span class="use">Leuchten oder anderer Hersteller für Planer, Architekten und Händler (B2B), der Produktlinien, Oberflächen und Katalog zeigt und die Besucher nicht in einen Shop, sondern zu einer Planungsanfrage oder zur Katalogbestellung führt. Das Formular steht auf der Startseite.</span><em>Helle Kopfleiste mit Planungsanfrage, dunkler Held mit Leuchtenzeichnung, drei Wege nach Zielgruppe, Neuheiten, Linienwechsel mit Datenblatt, Oberflächenwahl ohne Skript, Katalogtitel, Planung in vier Schritten, Formular mit fünf Feldern, alles eckig</em></span>
+    </a>
+    <a class="karte karte--auswahl" href="ansicht.html?t=t204" data-branche="handwerk" target="_blank" rel="noopener" data-ton="dunkel">
+      <span class="vorschau"><img class="b-desktop" src="vorschau/t204-desktop.webp" width="720" height="900" loading="lazy" decoding="async" alt="Vorschau T204, Desktop"><img class="b-abschnitte" data-src="vorschau/t204-abschnitte.webp" width="870" height="1098" decoding="async" alt="Abschnitte von T204"><img class="b-mobil" data-src="vorschau/t204-mobil.webp" width="293" height="633" decoding="async" alt="Vorschau T204, Mobil">
+        <span class="auf"><span>In neuem Tab öffnen<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span></span>
+      <span class="text"><span class="kopf"><b>T204</b><span class="ton ton-dunkel">Dunkel</span></span><strong>Planer und Handwerk mit Projektreferenzen</strong><span class="use">Planer und Handwerksbetriebe mit eigenen Projekten, etwa Lichtplanung, Innenausbau, Küchen oder Gartenbau, die über benannte Referenzen, einen klaren Ablauf und ein Erstgespräch zum eigenen Vorhaben gewinnen.</span><em>Dunkler Held mit Raumzeichnung, Projektwechsel mit Aufgabe, Lösung und Ergebnis, Lichtszenen zum Ausprobieren, vier Schritte, Fragen und kurzes Formular</em></span>
+    </a>
+    <a class="karte karte--auswahl" href="ansicht.html?t=t205" data-branche="beratung" target="_blank" rel="noopener" data-ton="hell">
+      <span class="vorschau"><img class="b-desktop" src="vorschau/t205-desktop.webp" width="720" height="900" loading="lazy" decoding="async" alt="Vorschau T205, Desktop"><img class="b-abschnitte" data-src="vorschau/t205-abschnitte.webp" width="870" height="1098" decoding="async" alt="Abschnitte von T205"><img class="b-mobil" data-src="vorschau/t205-mobil.webp" width="293" height="633" decoding="async" alt="Vorschau T205, Mobil">
+        <span class="auf"><span>In neuem Tab öffnen<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span></span>
+      <span class="text"><span class="kopf"><b>T205</b><span class="ton ton-hell">Hell</span></span><strong>Praxis mit zwei Zielgruppen und Termin</strong><span class="use">Praxis für Therapie oder Beratung, die Privatpersonen und Institutionen wie Jugendämter bedient und beide über eine Weiche gleich zu Beginn zu Termin oder Fallanfrage führt.</span><em>Weiche mit zwei Karten direkt unter dem Held, Ablauf je Zielgruppe per Wahl, Grenzen der Methode offen benannt, Notfallhinweis, ein Formular mit zwei Wegen, alles eckig</em></span>
+    </a>
+    <a class="karte karte--auswahl" href="ansicht.html?t=t206" data-branche="gastro" target="_blank" rel="noopener" data-ton="hell">
+      <span class="vorschau"><img class="b-desktop" src="vorschau/t206-desktop.webp" width="720" height="900" loading="lazy" decoding="async" alt="Vorschau T206, Desktop"><img class="b-abschnitte" data-src="vorschau/t206-abschnitte.webp" width="870" height="1098" decoding="async" alt="Abschnitte von T206"><img class="b-mobil" data-src="vorschau/t206-mobil.webp" width="293" height="633" decoding="async" alt="Vorschau T206, Mobil">
+        <span class="auf"><span>In neuem Tab öffnen<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span></span>
+      <span class="text"><span class="kopf"><b>T206</b><span class="ton ton-hell">Hell</span></span><strong>Café und Gastro mit Standorten und Gutschein</strong><span class="use">Café oder Restaurant mit zwei oder mehr Standorten, das Tischreservierung, Anfahrt je Standort, Gutscheinverkauf und Newsletter auf einer Seite bündelt. Alles Wichtige je Standort (Zeiten, Telefon, Route) ist mobil in zwei Tipps erreichbar.</span><em>Dunkle Kopfleiste mit Reservieren, Held mit gezeichnetem Frühstücksbrett, Schnellzugriff Anrufen und Route je Standort, Gutscheinkarte mit Betragswahl, Zeitentabelle mit heutigem Tag, mobile Leiste</em></span>
+    </a>
+    <a class="karte karte--auswahl" href="ansicht.html?t=t207" data-branche="dienst" target="_blank" rel="noopener" data-ton="hell">
+      <span class="vorschau"><img class="b-desktop" src="vorschau/t207-desktop.webp" width="720" height="900" loading="lazy" decoding="async" alt="Vorschau T207, Desktop"><img class="b-abschnitte" data-src="vorschau/t207-abschnitte.webp" width="870" height="1098" decoding="async" alt="Abschnitte von T207"><img class="b-mobil" data-src="vorschau/t207-mobil.webp" width="293" height="633" decoding="async" alt="Vorschau T207, Mobil">
+        <span class="auf"><span>In neuem Tab öffnen<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span></span>
+      <span class="text"><span class="kopf"><b>T207</b><span class="ton ton-hell">Hell</span></span><strong>Mittelständischer Leistungsbetrieb mit Fachbereichen und Direktkontakt</strong><span class="use">Betrieb mit mehreren Fachbereichen oder Gewerken, etwa Gebäudetechnik, Sicherheit, Prüfung oder Rettungsdienst, der Besucher nicht in Unterseiten schickt, sondern nach Bedarf (Ich brauche X) in einen Bereich mit eigener Durchwahl und Rückruf führt. Recruiting als zweites Ziel mit einem Platz.</span><em>Dunkle Kopfleiste mit Rückruf anfordern, Held mit Bedarfsweiche A bis D, vier Fachbereichskarten mit dunkler Kontaktleiste und Durchwahl, Ablauf in vier Schritten, Gebäudeschema als Platzhalter, Karrierefeld, Einwand FAQ, Formular mit Vorauswahl</em></span>
+    </a>
+    </div>
+  </div>
+</section>
+<!-- auswahl:ende -->
+<div class="wrap">
   <div class="leiste" role="group" aria-label="Filter">
     <label>Branche
       <select id="f-b">
@@ -724,13 +780,52 @@ footer{border-top:1px solid var(--seite-linie);padding:2rem 0 3rem;color:var(--s
         <span class="auf"><span>In neuem Tab öffnen<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span></span>
       <span class="text"><span class="kopf"><b>T127</b><span><span class="ton ton-hell">Hell</span></span></span><strong>Ökosystem aus Geräten und App</strong><span class="use">Produktsystem aus mehreren Geräten und einer App für Haushalte, etwa Pflanzenpflege, Haustier, Garten oder Smart Home, die jedes Einzelne (Pflanze, Tier, Raum) statt des Durchschnitts kennt und per Starterset und Rückruf verkauft.</span><em>Dunkle schwebende Kopfleiste über Bildbühne, drei hohe Gerätekarten, Profilwechsel an Beispielen, waagerechte Kartenspuren, Reihe versetzter Handys, Zahlen zählen hoch</em></span>
     </a>
+    <a class="karte" href="ansicht.html?t=t128" target="_blank" rel="noopener" data-branche="handwerk" data-ton="hell">
+      <span class="vorschau"><img class="b-desktop" src="vorschau/t128-desktop.webp" width="720" height="900" loading="lazy" decoding="async" alt="Vorschau T128, Desktop"><img class="b-abschnitte" data-src="vorschau/t128-abschnitte.webp" width="870" height="1098" decoding="async" alt="Abschnitte von T128"><img class="b-mobil" data-src="vorschau/t128-mobil.webp" width="293" height="633" decoding="async" alt="Vorschau T128, Mobil">
+        <span class="auf"><span>In neuem Tab öffnen<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span></span>
+      <span class="text"><span class="kopf"><b>T128</b><span><span class="ton ton-hell">Hell</span></span></span><strong>Rahmenseite mit Kerben und Pfad</strong><span class="use">Heizungstausch, Badsanierung oder Dachsanierung als Handwerksangebot aus einer Hand, das über Rahmentafeln, einen Vergleich, einen Ablauf im Zickzack und ein Rückrufformular zur Beratung führt.</span><em>Seite als Rahmen mit abgerundeten Tafeln, Logo und Überschriften in Kerben der Tafelkante, zwei Weißkarten im Vergleich, Ablauf aus vier Karten im Zickzack mit Rohrpfad, der sich beim Scrollen aufdeckt</em></span>
+    </a>
+    <a class="karte" href="ansicht.html?t=t129" target="_blank" rel="noopener" data-branche="beratung" data-ton="hell">
+      <span class="vorschau"><img class="b-desktop" src="vorschau/t129-desktop.webp" width="720" height="900" loading="lazy" decoding="async" alt="Vorschau T129, Desktop"><img class="b-abschnitte" data-src="vorschau/t129-abschnitte.webp" width="870" height="1098" decoding="async" alt="Abschnitte von T129"><img class="b-mobil" data-src="vorschau/t129-mobil.webp" width="293" height="633" decoding="async" alt="Vorschau T129, Mobil">
+        <span class="auf"><span>In neuem Tab öffnen<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span></span>
+      <span class="text"><span class="kopf"><b>T129</b><span><span class="ton ton-hell">Hell</span></span></span><strong>Förderberatung fürs Handwerk</strong><span class="use">B2B Beratung mit erklärungsbedürftigem Angebot (Fördermittel, Versicherung, Vorsorge) für Betriebe, die per Erstgespräch gewonnen wird: Stimmen früh, Gewerke im Orbit, Prüfpunkte als Bento, Schrittlinie, Team, Einsatzgebiet.</span><em>Durchsichtige Kopfzeile über Dämmerungsszene, Stimmenband direkt nach dem Held, Gewerke schweben um das Zeichen, Ergebniskarte in Kupfer, Linie verbindet drei Schritte</em></span>
+    </a>
+    <a class="karte" href="ansicht.html?t=t130" target="_blank" rel="noopener" data-branche="beratung" data-ton="dunkel">
+      <span class="vorschau"><img class="b-desktop" src="vorschau/t130-desktop.webp" width="720" height="900" loading="lazy" decoding="async" alt="Vorschau T130, Desktop"><img class="b-abschnitte" data-src="vorschau/t130-abschnitte.webp" width="870" height="1098" decoding="async" alt="Abschnitte von T130"><img class="b-mobil" data-src="vorschau/t130-mobil.webp" width="293" height="633" decoding="async" alt="Vorschau T130, Mobil">
+        <span class="auf"><span>In neuem Tab öffnen<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span></span>
+      <span class="text"><span class="kopf"><b>T130</b><span><span class="ton ton-dunkel">Dunkel</span></span></span><strong>Preis gegen Nutzen für Arbeitgeber</strong><span class="use">Beratung und Vermittlung eines Mitarbeiterbenefits an Arbeitgeber (hier Mobilitätsbudget, ebenso Weiterbildung oder Gesundheit), bei der ein kleiner Betrag gegen einen großen Nutzen gestellt, Einführung und Betreuung aus einer Hand versprochen und per Erstgespräch verkauft wird.</span><em>Zentrierte Aussage über einem ganzen Team mit schwebenden Symbolchips, Kundenstimmen gleich danach, Preis gegen Nutzen als Balken mit Beispielrechner, Vorteile für zwei Seiten, nummerierter Weg mit wachsender Mittellinie</em></span>
+    </a>
+    <a class="karte" href="ansicht.html?t=t131" target="_blank" rel="noopener" data-branche="beratung" data-ton="hell">
+      <span class="vorschau"><img class="b-desktop" src="vorschau/t131-desktop.webp" width="720" height="900" loading="lazy" decoding="async" alt="Vorschau T131, Desktop"><img class="b-abschnitte" data-src="vorschau/t131-abschnitte.webp" width="870" height="1098" decoding="async" alt="Abschnitte von T131"><img class="b-mobil" data-src="vorschau/t131-mobil.webp" width="293" height="633" decoding="async" alt="Vorschau T131, Mobil">
+        <span class="auf"><span>In neuem Tab öffnen<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span></span>
+      <span class="text"><span class="kopf"><b>T131</b><span><span class="ton ton-hell">Hell</span></span></span><strong>Stufenmodell einer Weiterbildung</strong><span class="use">Weiterbildung oder Ausbildung mit aufeinander aufbauenden Stufen, online und vor Ort, die über ein Beratungsgespräch verkauft wird, etwa Meistervorbereitung, Sprachkurs, Fachwirt oder Zertifikatslehrgang.</span><em>Helle Seite mit Millimeterpapier, Treppe aus vier Blöcken im Held, Gegenargument auf Tafelfläche, ansteigende Stufenkarten mit gestrichelter Linie, Zitate als Überschriften, Online gegen Präsenz nebeneinander</em></span>
+    <a class="karte" href="ansicht.html?t=t301" target="_blank" rel="noopener" data-branche="beratung" data-ton="dunkel">
+      <span class="vorschau"><img class="b-desktop" src="vorschau/t301-desktop.webp" width="720" height="900" loading="lazy" decoding="async" alt="Vorschau T301, Desktop"><img class="b-abschnitte" data-src="vorschau/t301-abschnitte.webp" width="870" height="1098" decoding="async" alt="Abschnitte von T301"><img class="b-mobil" data-src="vorschau/t301-mobil.webp" width="293" height="633" decoding="async" alt="Vorschau T301, Mobil">
+        <span class="auf"><span>In neuem Tab öffnen<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span></span>
+      <span class="text"><span class="kopf"><b>T301</b><span><span class="ton ton-dunkel">Dunkel</span></span></span><strong>Beratung Startseite mit Rädern und Fallbühne</strong><span class="use">Startseite einer Beratung, Agentur oder eines Dienstleisters mit erklärungsbedürftigem Angebot und hohem Auftragswert, die über ein kostenloses Erstgespräch verkauft und ihre Wirkung mit Vorher und Nachher Zahlen belegt.</span><em>Zentrierter Held mit Logoband und Videobühne, linksstehende Aussage mit vier Vorher Nachher Tafeln, Fallbühne mit Umsatz davor und aktuell, Zahlenband, Expertenkarten mit erhöhter Mitte, Stimmenspur mit Zähler, Hub mit Dokumentkarten, Quiz als Terminstrecke</em></span>
+    </a>
+    <a class="karte" href="ansicht.html?t=t302" target="_blank" rel="noopener" data-branche="beratung" data-ton="dunkel">
+      <span class="vorschau"><img class="b-desktop" src="vorschau/t302-desktop.webp" width="720" height="900" loading="lazy" decoding="async" alt="Vorschau T302, Desktop"><img class="b-abschnitte" data-src="vorschau/t302-abschnitte.webp" width="870" height="1098" decoding="async" alt="Abschnitte von T302"><img class="b-mobil" data-src="vorschau/t302-mobil.webp" width="293" height="633" decoding="async" alt="Vorschau T302, Mobil">
+        <span class="auf"><span>In neuem Tab öffnen<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span></span>
+      <span class="text"><span class="kopf"><b>T302</b><span><span class="ton ton-dunkel">Dunkel</span></span></span><strong>Beratung Leistungsseite mit Stufenmodell</strong><span class="use">Leistungsseite für ein beratendes Angebot (Mentoring, Coaching, Consulting) mit mehreren Programmen je Phase des Kunden, das Fachgebiete, Ablauf und ehrliche Eignung zeigt und über ein Erstgespräch verkauft.</span><em>Held mit Bildgruppe und Zahlenkarte, sechs nummerierte Beratungsfelder, vier Phasen mit Arbeitsergebnissen, These mit Wortlicht, Stufenzeilen mit Eckdaten und Feldern, Berater, Fallkarten, Passt und passt nicht in Gold und Grau, Goldfläche als Abschluss</em></span>
+    </a>
+    <a class="karte" href="ansicht.html?t=t303" target="_blank" rel="noopener" data-branche="beratung" data-ton="dunkel">
+      <span class="vorschau"><img class="b-desktop" src="vorschau/t303-desktop.webp" width="720" height="900" loading="lazy" decoding="async" alt="Vorschau T303, Desktop"><img class="b-abschnitte" data-src="vorschau/t303-abschnitte.webp" width="870" height="1098" decoding="async" alt="Abschnitte von T303"><img class="b-mobil" data-src="vorschau/t303-mobil.webp" width="293" height="633" decoding="async" alt="Vorschau T303, Mobil">
+        <span class="auf"><span>In neuem Tab öffnen<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span></span>
+      <span class="text"><span class="kopf"><b>T303</b><span><span class="ton ton-dunkel">Dunkel</span></span></span><strong>Lead Magnet Seite mit Dokumentstapel</strong><span class="use">Kostenlose Vorlage, Checkliste oder Leitfaden gegen Kontaktdaten, für Anbieter beratungsintensiver Leistungen, die über eine Reihe belegter Ergebnisse und ein zweistufiges Formular Gespräche anbahnen.</span><em>Schlanke Kopfleiste mit zwei Sprungmarken, Held mit Dokumentstapel und Video, drei Hebel mit gezeichneten Mini Grafiken, Zahlenstimmen, vier Bausteine, drei Messwerte, Passt und passt nicht, Quiz als Formularkarte</em></span>
+    </a>
+    <a class="karte" href="ansicht.html?t=t304" target="_blank" rel="noopener" data-branche="beratung" data-ton="dunkel">
+      <span class="vorschau"><img class="b-desktop" src="vorschau/t304-desktop.webp" width="720" height="900" loading="lazy" decoding="async" alt="Vorschau T304, Desktop"><img class="b-abschnitte" data-src="vorschau/t304-abschnitte.webp" width="870" height="1098" decoding="async" alt="Abschnitte von T304"><img class="b-mobil" data-src="vorschau/t304-mobil.webp" width="293" height="633" decoding="async" alt="Vorschau T304, Mobil">
+        <span class="auf"><span>In neuem Tab öffnen<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span></span>
+      <span class="text"><span class="kopf"><b>T304</b><span><span class="ton ton-dunkel">Dunkel</span></span></span><strong>Förderseite mit Rechner und Lehrplan</strong><span class="use">Seite für ein berufsbegleitendes oder gefördertes Weiterbildungs- oder Beratungsprogramm mit Zuschuss, die über einen Förderrechner, einen Lehrplan, Quotentabelle und einen klaren Ablauf in ein kostenloses Gespräch führt.</span><em>Zentrierter Held mit Kennzahlenleiste, Förderrechner in drei Fragen mit Ergebnisspanne, dunkle Begründung mit drei Zahlen, drei Bausteine, vier Module, Wochenraster, Profile, Quotentabelle mit Beispielrechnung, vier Schritte, Partnerkarte, Goldfläche</em></span>
+    </a>
   </div>
 </main>
 <footer class="wrap"><p>Beispieltexte, Beispielzahlen und Beispielfotos sind nicht für die Auslieferung. Herkunft und Grenzen: HERKUNFT.md und README.md.</p></footer>
 <script>
 (function(){
   var f={ton:'alle',branche:'alle'},raster=document.getElementById('raster');
-  function anwenden(){document.querySelectorAll('.karte').forEach(function(k){
+  function anwenden(){document.querySelectorAll('.raster:not(.raster--auswahl) .karte').forEach(function(k){
     var a=f.ton==='alle'||k.dataset.ton===f.ton, b=f.branche==='alle'||(' '+k.dataset.branche+' ').indexOf(' '+f.branche+' ')>-1;
     k.hidden=!(a&&b);});}
   /* Laden nach Bedarf: die Abschnittsübersicht erst beim Überfahren oder Fokus, die Mobilansicht erst, wenn sie gewählt ist und die Karte sichtbar wird. Die Desktopvorschau lädt der Browser selbst beim Scrollen (loading=lazy). */
@@ -745,7 +840,7 @@ footer{border-top:1px solid var(--seite-linie);padding:2rem 0 3rem;color:var(--s
   mobilBeobachten();
   document.getElementById('f-f').addEventListener('change',function(e){f.ton=e.target.value;anwenden();});
   document.getElementById('f-b').addEventListener('change',function(e){f.branche=e.target.value;anwenden();});
-  document.getElementById('f-g').addEventListener('change',function(e){raster.dataset.g=e.target.value;if(e.target.value==='mobil')mobilBeobachten();});
+  document.getElementById('f-g').addEventListener('change',function(e){raster.dataset.g=e.target.value;document.getElementById('raster-auswahl').dataset.g=e.target.value;if(e.target.value==='mobil')mobilBeobachten();});
 })();
 </script>
 </body>

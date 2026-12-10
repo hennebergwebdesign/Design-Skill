@@ -1,0 +1,28 @@
+/* marke.css der Vorlage "Fitnessstudio mit Preisanker und Probetraining": Ausgangswerte. Marke wechseln = diese Werte ändern, sonst nichts.
+   Kontrast (selbst gerechnet, WCAG): jeweils Text auf Fläche, Mindestwert 4,5 zu 1. Alles eckig: alle Radien sind 0. */
+:root{
+  --flaeche:#f1f0ea;            /* Betonweiß */
+  --flaeche-alt:#e2e1d9;        /* Kartenflächen auf Betonweiß */
+  --flaeche-dunkel:#15181b;     /* Stahlschwarz */
+  --text:#15181b;               /* auf Fläche 15,6 zu 1, auf Fläche alt 13,6 zu 1 */
+  --text-leise:#4b5056;         /* auf Fläche 7,1 zu 1, auf Fläche alt 6,2 zu 1 */
+  --linie:#c9c8bf;
+  --akzent:#ff5a1f;             /* Signalorange, nur als Fläche oder Text auf Stahlschwarz, nie als Text auf Hell (2,7 zu 1) */
+  --akzent-text:#15181b;        /* Text auf Signalorange 5,7 zu 1 */
+  --schrift-titel:'Archivo',system-ui,sans-serif;
+  --schrift-text:'Hanken Grotesk',system-ui,sans-serif;
+  --radius-knopf:0;
+  --radius-karte:0;
+  --radius-bild:0;
+
+  /* Zusatztokens dieser Vorlage */
+  --titel-gewicht:800;
+  --titel-spur:-0.03em;
+  --nacht-grund:#1f2428;        /* Karten auf Stahlschwarz */
+  --text-auf-dunkel:#f1f0ea;    /* auf Stahlschwarz 15,6 zu 1, auf Nachtgrund 13,7 zu 1 */
+  --text-leise-dunkel:#b4b9be;  /* auf Stahlschwarz 9,0 zu 1, auf Nachtgrund 7,9 zu 1 */
+  --linie-dunkel:#3a4046;
+  --feld-rand:#6b7075;          /* Rand der Eingabefelder auf Fläche 4,4 zu 1, auf Fläche alt 3,8 zu 1 (Bedienelement, mindestens 3 zu 1) */
+  --weiss:#ffffff;
+  --fokus:#15181b;              /* Fokusrahmen auf Hell 15,6 zu 1, auf Dunkel wird er Signalorange (5,7 zu 1) */
+}

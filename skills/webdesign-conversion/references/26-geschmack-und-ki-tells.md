@@ -237,8 +237,9 @@ Befund.
 | Zählung auf Bildern und Kacheln | „01 / 04" | weglassen, außer bei einer bedienbaren Bildfolge | `pruefe-geschmack.mjs` |
 | Scrollhinweis | „Scrollen ↓", „Mehr entdecken", animierte Maus | angeschnittene Kante der nächsten Sektion, siehe `02-design-ux.md` | `pruefe-geschmack.mjs` |
 | Orts-, Zeit- und Wetterleiste | „Hannover 14:23 · 18 °C" | die Adresse im Fuß reicht. Nur bei echtem Ortsbezug (Hotel, Veranstaltungsort) | angesehen |
+| Zierzeichen vor Kicker, Subheadline oder Kartenüberschrift | Quadrat, Rechteck, Kreis oder Punkt (`::before`, leeres Element) vor der Zeile oder über dem Kartentitel | der Text steht allein, Abstand und Schrift gliedern. Verboten in jeder Form und Farbe, geprüft von `pruefe-striche.mjs` am Kicker und an Überschriften (Kartenrahmen `.karte::before` sieht das Skript nicht, dort von Hand prüfen) | `pruefe-striche.mjs` |
 | Zierstrich vor dem Kicker | gelbes Linienstück (`::before`, leeres Element, Tailwind `before:`) vor dem Text „Hersteller aus Bielefeld, seit 2005" | das Label steht ohne Präfix. Der Strich ist der Gedankenstrich als Element, harte Grenze in `SKILL.md`, Begründung in `12-copywriting.md` | `pruefe-striche.mjs` |
-| Zierpunkt vor jedem Eintrag | farbiger Punkt vor jedem Menüpunkt, jeder Zeile, jedem Badge | nur bei echtem Zustand (geöffnet, verfügbar), einmal je Sektion. Ein Punkt als bewusstes Markenelement am Kicker (`12-copywriting.md`) ist eine Entscheidung, ein Punkt vor allem ist Deko | angesehen |
+| Zierpunkt vor jedem Eintrag | farbiger Punkt vor jedem Menüpunkt, jeder Zeile, jedem Badge | nur bei echtem Zustand (geöffnet, verfügbar), einmal je Sektion. Ein Punkt vor einem Kicker ist seit 4.32.0 nie erlaubt (`12-copywriting.md`), ein Punkt vor allem ist Deko | angesehen |
 | Mittelpunktketten | „Beratung · Planung · Montage · Service" | höchstens ein Mittelpunkt je Zeile, sonst Zeilen, Spalten oder Linien | angesehen |
 | Etiketten auf Fotos | „Projekt · 02" als Pille über dem Bild | das Bild allein, oder eine Bildunterschrift darunter | angesehen |
 | Zier-Bildunterschrift | „Studie Nr. 12 · Fotografin M." unter einem Archivbild | nur echte Fotonachweise mit Recht; sonst eine funktionale Unterschrift oder keine | angesehen |
@@ -420,6 +421,7 @@ beiden Regelwerken im Kontext an genau den Stellen dieser Tabelle zwischen ihnen
 - `18-motion-handschrift.md` und `09-motion-gsap.md`: Bewegung mit Begründung, Pinning
 - `21-sektionshintergruende-hierarchie.md`: Flächenwechsel, geplante dunkle Sektion
 - `24-designsystem-vorrang.md`: was jede Regel hier schlägt
+- `58-abschnittsaufbau-ohne-unterzeile-und-stichpunkte.md`: Unterzeile, Stichpunktliste und Icon nach Funktion, Wechsel der Sektionsform
 - `27-redesign-bestand.md`: dieselben Regeln auf eine bestehende Seite angewendet
 - `28-ki-bildentwuerfe.md`: generierte Entwürfe als Vorlage, und wo sie nichts belegen dürfen
 - `45-huerde-laenge-und-leserfuehrung.md`: informative Überschriften statt Slogans, entschiedene Widersprüche zu Schriften, Palette und Breite

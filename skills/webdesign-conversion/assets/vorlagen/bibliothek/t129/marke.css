@@ -1,0 +1,37 @@
+/* marke.css der Vorlage "Förderberatung fürs Handwerk": Ausgangswerte. Marke wechseln = diese Werte ändern, sonst nichts.
+   Kontrast (selbst gerechnet, WCAG): jeweils Text auf Fläche, Mindestwert 4,5 zu 1. */
+:root{
+  --flaeche:#f5f7f7;            /* kühles Kreideweiß */
+  --flaeche-alt:#e9eff0;
+  --flaeche-dunkel:#12293a;     /* Tintenblau */
+  --text:#14222c;               /* auf Fläche 15,1 zu 1, auf Fläche alt 14,0 zu 1 */
+  --text-leise:#46565f;         /* auf Fläche 7,1 zu 1, auf Fläche alt 6,6 zu 1 */
+  --linie:#d2dce0;
+  --akzent:#e98a3c;             /* Hauptaktion: Kupferorange mit dunklem Text (6,3 zu 1) */
+  --akzent-text:#14222c;
+  --schrift-titel:'Familjen Grotesk',system-ui,sans-serif;
+  --schrift-text:'Hanken Grotesk',system-ui,sans-serif;
+  --radius-knopf:999px;
+  --radius-karte:22px;
+  --radius-bild:22px;
+
+  /* Zusatztokens dieser Vorlage */
+  --titel-gewicht:500;
+  --titel-spur:-0.025em;
+  --petrol:#1d5870;             /* Zahlen, Links, Zeichnungen, auf Fläche 7,3 zu 1, auf Fläche alt 6,7 zu 1 */
+  --petrol-hell:#d3e4ea;        /* Chips, Zeichenflächen, Text darauf 12,4 zu 1 */
+  --marke-ton:#f3b27c;          /* Aufmerksamkeitsfarbe auf Dunkel (Fokus, Symbole), auf Tintenblau 8,2 zu 1, nie Textfarbe auf Hell */
+  --tinte-2:#1b3a50;            /* Karten auf Tintenblau */
+  --text-auf-dunkel:#f5f7f7;    /* auf Tintenblau 13,9 zu 1, auf Tinte 2 11,0 zu 1 */
+  --text-leise-dunkel:#b9c9d3;  /* auf Tintenblau 8,8 zu 1, auf Tinte 2 7,0 zu 1 */
+  --linie-dunkel:#35546a;
+  --feld-rand:#6a7d88;          /* Rand der Eingabefelder auf Weiß 4,3 zu 1 (Bedienelement, mindestens 3 zu 1) */
+  --weiss:#ffffff;
+  --haut-1:#e2b99a;             /* Zeichnungen: Haut, Haar, Jacken, Dämmerung, Dach */
+  --haut-2:#c68e6a;
+  --haut-3:#efcdb3;
+  --daemmerung-oben:#213f57;
+  --daemmerung-mitte:#5f86a0;
+  --daemmerung-horizont:#f0b27a;
+  --dach:#0a1823;
+}

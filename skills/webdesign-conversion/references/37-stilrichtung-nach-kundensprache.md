@@ -46,6 +46,12 @@ Stylescape (`../../agentur-website-builder/references/moodboard-und-stylescape.m
    Dekoration (Prinzip aus `SKILL.md`: Design ohne Strategie ist Dekoration).
 5. **Die Richtung darf Regeln dehnen, nicht brechen:** Kontrast 4,5:1, Tastaturbedienung, `prefers-reduced-motion`
    bleiben bei jeder Richtung hart.
+6. **Die Richtung wechselt von Projekt zu Projekt.** Wer dreimal hintereinander dieselbe Hülle liefert (dunkel,
+   ein Akzent, eckig, Quadrate als Zeichen, Kondensschrift in Versalien), hat eine Gewohnheit, keine Richtung. Vor der
+   Wahl: drei Kandidaten aus verschiedenen Zeilen der Tabelle in Abschnitt 1, je mit Begründung aus Kunde und Branche, die
+   gewählte benannt. Gesetzt sind nur Kundenvorgaben (Farben, Schriften, Logo). Formensprache, Farbaufbau, Schriftpaar,
+   Rastertyp und Zeichensatz aus dem letzten Projekt oder aus dem Agenturdesign werden nicht mitgenommen. Das Agenturdesign
+   gilt nur für die Agentur selbst und für Projekte, in denen der Kunde es ausdrücklich verlangt.
 
 **Einschätzung (nicht aus dem Video):** Für Handwerk, lokale Dienstleister und Gastronomie sind Klar und Warm meist
 tragfähige Ausgangspunkte, weil sie mit begrenztem Bildmaterial funktionieren. Wow lohnt eher bei einem physischen

@@ -1,0 +1,35 @@
+/* marke.css der Vorlage "Hersteller mit Produktlinien, Katalog und Planungsanfrage": Ausgangswerte. Marke wechseln = diese Werte ändern, sonst nichts.
+   Haus Regel der Agentur: alles eckig, alle Radien sind 0. Kontrast (selbst gerechnet, WCAG): jeweils Text auf Fläche, Mindestwert 4,5 zu 1. */
+:root{
+  --flaeche:#f4f2ee;            /* warmes Grauweiß */
+  --flaeche-alt:#e7e4dd;
+  --flaeche-dunkel:#16191c;     /* Graphit */
+  --text:#16191c;              /* auf Fläche 15,8 zu 1, auf Fläche alt 13,9 zu 1 */
+  --text-leise:#4a4f56;        /* auf Fläche 7,4 zu 1, auf Fläche alt 6,5 zu 1 */
+  --linie:#cfcbc2;
+  --akzent:#16191c;            /* Hauptaktion auf Hell: Graphit mit hellem Text (15,8 zu 1) */
+  --akzent-text:#f4f2ee;
+  --schrift-titel:'Archivo',system-ui,sans-serif;
+  --schrift-text:'Hanken Grotesk',system-ui,sans-serif;
+  --radius-knopf:0;
+  --radius-karte:0;
+  --radius-bild:0;
+
+  /* Zusatztokens dieser Vorlage */
+  --titel-gewicht:600;
+  --titel-spur:-0.025em;
+  --lichtton:#ffbf47;           /* Hauptaktion und Marker auf Graphit: auf Graphit 10,8 zu 1, Graphit als Text darauf 10,8 zu 1, nie Textfarbe auf Hell */
+  --lichtton-text:#16191c;
+  --nacht-grund:#21262b;        /* Karten auf Graphit */
+  --text-auf-dunkel:#f4f2ee;    /* auf Graphit 15,8 zu 1, auf Nachtgrund 13,6 zu 1 */
+  --text-leise-dunkel:#b9bec4;  /* auf Graphit 9,4 zu 1, auf Nachtgrund 8,2 zu 1 */
+  --feld-rand:#6a7078;          /* Rand der Eingabefelder auf Weiß 5,0 zu 1 (Bedienelement, mindestens 3 zu 1) */
+  --weiss:#ffffff;
+  --metall:#8d949b;             /* Zeichnungen: Metall, Metall dunkel, Schirm, Licht */
+  --metall-dunkel:#3b4148;
+  --schirm:#f6efe0;
+  --o-weiss:#f1f0ec;            /* Oberflächen der Leuchten (Farbfelder), nie Textfarbe */
+  --o-schwarz:#232629;
+  --o-chrom:#b4bbc2;
+  --o-sand:#b9a48c;
+}

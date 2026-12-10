@@ -1,0 +1,132 @@
+[
+  {
+    "id": "kopf",
+    "name": "Papierleiste mit Hauptaktion",
+    "kategorie": "navigation",
+    "selektor": "header[data-abschnitt=\"kopf\"]",
+    "prinzip": "Eine ruhige Leiste bleibt oben stehen und hält Hauptaktion und Telefon in Reichweite, ohne die Seite zu überdecken.",
+    "css": ".kopf, .kopf__*, .burger",
+    "js": "bewegung.js (data-menue, Abschnittsanzeige)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbol i-tel aus dem SVG Block am Seitenanfang, Burger Regeln (.burger) mitnehmen."
+  },
+  {
+    "id": "held",
+    "name": "Held mit Treppenzeichnung",
+    "kategorie": "hero",
+    "selektor": "section[data-abschnitt=\"held\"]",
+    "prinzip": "Die Aussage links und eine Zeichnung aus vier ansteigenden Blöcken rechts zeigen das Stufenmodell, bevor gescrollt wird; der nächste Starttermin hängt als Karte an der Zeichnung.",
+    "css": ".held, .held__*, .z-*",
+    "js": "CSS Keyframes (steig), keine Skripte",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbol i-uhr aus dem SVG Block, die Zeichenklassen .z-* und das Millimeterraster (background-image auf .held) mitnehmen. Starttermin ist ein Beispiel."
+  },
+  {
+    "id": "zahlen",
+    "name": "Vier Kennzahlen neben Kursraum",
+    "kategorie": "trust",
+    "selektor": "section[data-abschnitt=\"zahlen\"]",
+    "prinzip": "Vier kurze Zahlen mit Trennlinien belegen Umfang auf einen Blick, daneben zeigt eine Zeichnung des Kursraums den Ort.",
+    "css": ".zahlen, .zahlen__*, .zahl",
+    "js": "bewegung.js (data-zaehle, data-staffel, data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Alle Zahlen sind Beispielwerte und vor der Auslieferung zu belegen. Die Zeichnung durch ein Foto ersetzen, Symbol z-kopf wird in der Zeichnung benutzt."
+  },
+  {
+    "id": "grund",
+    "name": "Grund Nr. 1 mit Gegenargumenten und Vergleich",
+    "kategorie": "problem",
+    "selektor": "section[data-abschnitt=\"grund\"]",
+    "prinzip": "Das häufigste Gegenargument steht als Frage links und bleibt beim Scrollen stehen, rechts entkräften drei Karten es, ein Satz mit Wortlicht und ein Vergleich von Kurs ohne und mit Übung schließen ab.",
+    "css": ".grund, .grund__*, .vergleich, .vergleich--*",
+    "js": "bewegung.js (data-licht, data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-haken, i-kreuz und die Zeichnungen z-buecher, z-faden, z-uhr, dazu die .z-* Klassen. Wirkaussagen vor der Auslieferung werberechtlich prüfen."
+  },
+  {
+    "id": "stufen",
+    "name": "Stufenmodell mit ansteigenden Karten",
+    "kategorie": "process",
+    "selektor": "section[data-abschnitt=\"stufen\"]",
+    "prinzip": "Vier Karten steigen von links nach rechts an, eine gestrichelte Linie verbindet ihre Oberkanten und wird beim Sichtbarwerden gezogen; jede Stufe nennt Dauer, Inhalt und was am Ende gekonnt wird. Auf dem Handy wird daraus eine senkrechte Folge mit Punkten.",
+    "css": ".stufen, .stufen__*, .stufe, .stufe__*",
+    "js": "bewegung.js (data-zeig, data-staffel), CSS clip-path",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Der Versatz je Stufe steht in der Regel .stufe (margin-top mit --n) und passt zur Höhe 168 px des Pfades, beides gemeinsam ändern. Wochenangaben und Aussagen zu Förderung rechtlich prüfen."
+  },
+  {
+    "id": "gespraech",
+    "name": "Beratungsgespräch als Ablauf mit Planblatt",
+    "kategorie": "process",
+    "selektor": "section[data-abschnitt=\"gespraech\"]",
+    "prinzip": "Vier nummerierte Schritte nehmen die Angst vor dem Gespräch, daneben zeigt ein Planblatt, was am Ende in der Hand liegt, und genau eine Hauptaktion folgt.",
+    "css": ".gespraech, .gespraech__*, .ablauf, .planblatt, .planblatt__*",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbol i-haken. Planblatt ist dekorativ mit aria-hidden, Inhalte stehen im Ablauf daneben."
+  },
+  {
+    "id": "stimmen",
+    "name": "Stimmen mit Zitat als Überschrift",
+    "kategorie": "testimonials",
+    "selektor": "section[data-abschnitt=\"stimmen\"]",
+    "prinzip": "Das Zitat ist die Überschrift der Karte, jede Karte füllt fast die Breite, die nächste schaut heraus; Name und Lage stehen darunter, Sterne fehlen.",
+    "css": ".stimmen, .stimmen__*, .stimme, .stimme__bild",
+    "js": "stil.js (data-spur, Pfeile)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-pfeil, i-zurueck und z-kopf mit den Varianten z-av1 bis z-av4. Texte durch freigegebene Aussagen ersetzen, stil.js (Spuren) mitnehmen."
+  },
+  {
+    "id": "gruenderin",
+    "name": "Gründerporträt mit Fachleuten",
+    "kategorie": "team",
+    "selektor": "section[data-abschnitt=\"gruenderin\"]",
+    "prinzip": "Eine große Aussage über Erfahrung und Ziel der Gründerin steht auf dunkler Fläche neben ihrem Porträt, darunter zeigen Karten mit Rollenschild und aufklappbarem Text weitere Fachleute.",
+    "css": ".gruenderin, .gruenderin__*, .team, .team__*",
+    "js": "bewegung.js (data-zeig, data-staffel), natives details",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbol z-kopf mit z-av1 bis z-av4, das Porträt ist ein gezeichneter Platzhalter. Personenfotos nur mit Einwilligung."
+  },
+  {
+    "id": "standort",
+    "name": "Standort mit gezeichneter Karte",
+    "kategorie": "about",
+    "selektor": "section[data-abschnitt=\"standort\"]",
+    "prinzip": "Eine gezeichnete Kartenskizze ersetzt die Karteneinbettung, daneben stehen Adresse, Anfahrt und Zeiten; die Markierung pulst leise.",
+    "css": ".standort, .standort__*, .z-land, .z-fluss, .z-strasse*, .z-block, .z-bahn, .z-ring, .z-pin",
+    "js": "CSS Keyframes (puls), keine Skripte",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-pin, i-bahn, i-auto, i-uhr, i-pfeil. Für eine echte Karte eine Lösung mit Einwilligung einsetzen, nicht ungefragt einbetten."
+  },
+  {
+    "id": "wege",
+    "name": "Online gegen Präsenz",
+    "kategorie": "comparison",
+    "selektor": "section[data-abschnitt=\"wege\"]",
+    "prinzip": "Zwei gleich gebaute Karten stellen zwei Lernformen mit demselben Inhalt nebeneinander und vergleichen vier Merkmale Zeile für Zeile.",
+    "css": ".wege, .wege__*, .weg, .weg__icon",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole z-laptop und z-tafel. Rhythmen und Orte sind Beispiele."
+  },
+  {
+    "id": "fragen",
+    "name": "Einwände als Akkordeon auf dunkler Fläche",
+    "kategorie": "faq",
+    "selektor": "section[data-abschnitt=\"fragen\"]",
+    "prinzip": "Sechs Einwände beantworten die Hürden direkt vor der Anmeldung, nur ein Eintrag ist offen.",
+    "css": ".fragen, .fragen__*",
+    "js": "bewegung.js (data-exklusiv)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Antworten sind Beispiele, Preis, Förderung und Zulassung rechtlich prüfen."
+  },
+  {
+    "id": "kontakt",
+    "name": "Beratungsgespräch buchen mit fünf Feldern",
+    "kategorie": "forms",
+    "selektor": "section[data-abschnitt=\"kontakt\"]",
+    "prinzip": "Fünf Felder mit Hinweisen unter E-Mail und Telefon senken die Hürde, ein Gespräch zu buchen, ohne gleich zu kaufen.",
+    "css": ".kontakt, .kontakt__*, .formular, .formular__*",
+    "js": "stil.js (Formular ohne Versand)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbole i-tel, i-mail, i-pin. Turnstile und Versand ergänzen, stil.js (Formular ohne Versand) mitnehmen."
+  },
+  {
+    "id": "fuss",
+    "name": "Fuß mit Starttermin Abo",
+    "kategorie": "footer",
+    "selektor": "footer[data-abschnitt=\"fuss\"]",
+    "prinzip": "Ein dunkler Fuß sammelt Navigation, Telefon und eine leise zweite Aktion (Starttermine per E-Mail) ein, ohne die Hauptaktion zu verdrängen.",
+    "css": ".fuss, .fuss__*",
+    "js": "stil.js (Formular ohne Versand)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Rechtstexte je Kunde ergänzen, stil.js (Formular ohne Versand) mitnehmen."
+  }
+]

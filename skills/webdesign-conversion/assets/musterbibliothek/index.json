@@ -4,8 +4,8 @@
     "Die Wahrheit steht in muster/<id>.md, das hier ist die durchsuchbare Ableitung."
   ],
   "schema": 1,
-  "erzeugt": "2026-11-27",
-  "anzahl": 30,
+  "erzeugt": "2026-12-10",
+  "anzahl": 38,
   "muster": [
     {
       "id": "bewertungen-als-eigene-sektion",
@@ -112,6 +112,44 @@
       ],
       "quelle_url": "https://second-ride.de/en/fahrzeuge",
       "aufgenommen": "2026-11-27"
+    },
+    {
+      "id": "fallbuehne-mit-umsatz-davor-und-aktuell",
+      "name": "Fallbühne: ein großer Fall, Reiter für weitere, Umsatz davor und aktuell",
+      "kategorie": "cases",
+      "sektionstyp": [
+        "cases",
+        "testimonials"
+      ],
+      "tags": [
+        "fallbuehne",
+        "reiter",
+        "umsatz",
+        "davor-danach",
+        "zahl"
+      ],
+      "stil": [
+        "clean",
+        "expressive"
+      ],
+      "branchenbezug": [
+        "beratung",
+        "agentur",
+        "coaching"
+      ],
+      "ux_zweck": "Ein Fall trägt die Seite, die Reiter zeigen, dass es mehrere gibt, und der Weg von X nach Y macht das Ergebnis ablesbar",
+      "conversion_zweck": "verbindet Gesicht, Satz und Zahl zu einem belegten Ergebnis und führt von dort zum Gespräch",
+      "komplexitaet": "mittel",
+      "responsiv": "unbekannt, nur HTML Stand und Sektionsbilder bei 1440 Pixel erfasst",
+      "barrierefreiheit": "Die Reiter sind echte Schaltflächen (button) mit aria-selected, Tastatur mit Pfeiltasten, ohne JavaScript stehen alle Fälle untereinander",
+      "konfidenz": "niedrig",
+      "freigabe": "global",
+      "verwandt": [
+        "fallstudienliste-mit-tags",
+        "kennzahl-mit-eigenem-diagramm"
+      ],
+      "quelle_url": "https://agentur-consulting.de/",
+      "aufgenommen": "2026-12-10"
     },
     {
       "id": "fallstudienliste-mit-tags",
@@ -258,6 +296,44 @@
       ],
       "quelle_url": "https://www.voldogfood.com/",
       "aufgenommen": "2026-11-27"
+    },
+    {
+      "id": "foerderrechner-in-drei-fragen",
+      "name": "Förderrechner in drei Fragen mit Ergebnisspanne",
+      "kategorie": "interactive",
+      "sektionstyp": [
+        "interactive",
+        "pricing"
+      ],
+      "tags": [
+        "rechner",
+        "foerderung",
+        "schritte",
+        "ergebnis",
+        "beispielrechnung"
+      ],
+      "stil": [
+        "clean",
+        "technical-mono"
+      ],
+      "branchenbezug": [
+        "weiterbildung",
+        "beratung",
+        "b2b"
+      ],
+      "ux_zweck": "Der Besucher erfährt in einer Minute, ob und wie hoch eine Förderung für ihn ausfallen kann",
+      "conversion_zweck": "macht aus einer abstrakten Förderaussage eine eigene Zahl und führt mit dieser Zahl ins Gespräch",
+      "komplexitaet": "mittel",
+      "responsiv": "unbekannt, nur HTML Stand und Sektionsbilder bei 1440 Pixel erfasst",
+      "barrierefreiheit": "Fragen sind Radiogruppen mit Fieldset und Legende, Ergebnis steht in einer Live Region, Schätzung ist als solche gekennzeichnet, ohne JavaScript stehen alle Fragen untereinander",
+      "konfidenz": "mittel",
+      "freigabe": "global",
+      "verwandt": [
+        "quiz-als-terminstrecke-in-schritten",
+        "problem-grosse-zahl-mit-quelle"
+      ],
+      "quelle_url": "https://agentur-consulting.de/qcg-foerderung",
+      "aufgenommen": "2026-12-10"
     },
     {
       "id": "hero-foto-mit-textkasten",
@@ -482,6 +558,44 @@
       "aufgenommen": "2026-11-27"
     },
     {
+      "id": "mandat-in-vier-phasen-mit-arbeitsergebnissen",
+      "name": "Beratungsmandat in vier Phasen mit gezeigten Arbeitsergebnissen",
+      "kategorie": "process",
+      "sektionstyp": [
+        "process",
+        "portfolio"
+      ],
+      "tags": [
+        "phasen",
+        "nummern",
+        "arbeitsergebnisse",
+        "dokument",
+        "mandat"
+      ],
+      "stil": [
+        "clean",
+        "corporate"
+      ],
+      "branchenbezug": [
+        "beratung",
+        "agentur",
+        "coaching"
+      ],
+      "ux_zweck": "Der Ablauf einer Zusammenarbeit ist vor dem Gespräch klar, und was am Ende jeder Phase auf dem Tisch liegt, ist sichtbar",
+      "conversion_zweck": "senkt die Angst vor dem Unbekannten und macht das Erstgespräch zum ersten Schritt eines bekannten Wegs",
+      "komplexitaet": "mittel",
+      "responsiv": "unbekannt, nur HTML Stand und Sektionsbilder bei 1440 Pixel erfasst",
+      "barrierefreiheit": "Die Phasen sind eine geordnete Liste (ol), die Arbeitsergebnisse haben Alt Text oder sind als dekorativ markiert, aktive Phase ist nicht nur an der Farbe erkennbar (Nummer plus Beschriftung)",
+      "konfidenz": "mittel",
+      "freigabe": "global",
+      "verwandt": [
+        "stufenmodell-je-wachstumsphase",
+        "nummerierter-kapitelkopf"
+      ],
+      "quelle_url": "https://agentur-consulting.de/consulting/mentoring-fuer-agenturen",
+      "aufgenommen": "2026-12-10"
+    },
+    {
       "id": "manifest-buehne-ein-satz-pro-bildschirm",
       "name": "Pinnende Bühne, ein Satz oder eine Aussage pro Bildschirm",
       "kategorie": "interactive",
@@ -662,6 +776,45 @@
       "aufgenommen": "2026-09-18"
     },
     {
+      "id": "passt-und-passt-nicht-tafeln",
+      "name": "Eignung in zwei Tafeln: passt, wenn, und passt nicht, wenn",
+      "kategorie": "comparison",
+      "sektionstyp": [
+        "comparison",
+        "trust"
+      ],
+      "tags": [
+        "eignung",
+        "filter",
+        "zwei-tafeln",
+        "ehrlichkeit",
+        "ausschluss"
+      ],
+      "stil": [
+        "clean",
+        "corporate"
+      ],
+      "branchenbezug": [
+        "beratung",
+        "agentur",
+        "coaching",
+        "b2b"
+      ],
+      "ux_zweck": "Der Leser erkennt in Sekunden, ob das Angebot zu ihm passt, und fühlt sich ernst genommen",
+      "conversion_zweck": "filtert ungeeignete Anfragen vor dem Gespräch und macht die übrigen Anfragen glaubwürdiger",
+      "komplexitaet": "niedrig",
+      "responsiv": "unbekannt, nur HTML Stand und Sektionsbilder bei 1440 Pixel erfasst",
+      "barrierefreiheit": "Beide Tafeln sind Listen mit Überschrift, der Unterschied ist nicht nur an der Farbe erkennbar (Text \"passt\" und \"passt nicht\" steht in der Überschrift)",
+      "konfidenz": "mittel",
+      "freigabe": "global",
+      "verwandt": [
+        "faq-zweispaltig-mit-kontaktausweg",
+        "vertrauensreihe-vor-dem-angebot"
+      ],
+      "quelle_url": "https://agentur-consulting.de/consulting/mentoring-fuer-agenturen",
+      "aufgenommen": "2026-12-10"
+    },
+    {
       "id": "problem-grosse-zahl-mit-quelle",
       "name": "Das Problem als eine große Zahl mit Quellenzeile",
       "kategorie": "problem",
@@ -735,6 +888,45 @@
       ],
       "quelle_url": "https://www.goodlifemeds.com/",
       "aufgenommen": "2026-11-27"
+    },
+    {
+      "id": "quiz-als-terminstrecke-in-schritten",
+      "name": "Termin über ein Quiz in Schritten statt eines langen Formulars",
+      "kategorie": "forms",
+      "sektionstyp": [
+        "forms",
+        "interactive"
+      ],
+      "tags": [
+        "quiz",
+        "schritte",
+        "terminstrecke",
+        "auswahl",
+        "fortschritt"
+      ],
+      "stil": [
+        "clean",
+        "corporate"
+      ],
+      "branchenbezug": [
+        "beratung",
+        "agentur",
+        "coaching",
+        "b2b"
+      ],
+      "ux_zweck": "Wer ein Gespräch will, beantwortet erst leichte Auswahlfragen und gibt Name und Mail erst am Ende an",
+      "conversion_zweck": "senkt die Einstiegshürde, qualifiziert nebenbei und holt Kontaktdaten erst nach einer Zusage ab",
+      "komplexitaet": "mittel",
+      "responsiv": "unbekannt, nur HTML Stand und Sektionsbilder bei 1440 Pixel erfasst",
+      "barrierefreiheit": "Jeder Schritt hat Überschrift und Fortschrittsangabe als Text, Fokus springt in den neuen Schritt, Fehlertext steht am Feld, ohne JavaScript stehen alle Schritte untereinander",
+      "konfidenz": "mittel",
+      "freigabe": "global",
+      "verwandt": [
+        "foerderrechner-in-drei-fragen",
+        "faq-zweispaltig-mit-kontaktausweg"
+      ],
+      "quelle_url": "https://agentur-consulting.de/",
+      "aufgenommen": "2026-12-10"
     },
     {
       "id": "route-als-scroll-ziel",
@@ -837,10 +1029,47 @@
       "konfidenz": "mittel",
       "freigabe": "global",
       "verwandt": [
-        "produktkarten-auf-fotobuehne"
+        "produktkarten-auf-fotobuehne",
+        "schrittfolge-mit-verbtiteln-und-linie"
       ],
       "quelle_url": "https://www.goodlifemeds.com/",
       "aufgenommen": "2026-11-27"
+    },
+    {
+      "id": "schrittfolge-mit-verbtiteln-und-linie",
+      "name": "Schrittfolge mit Verben als Titel und einer Linie dazwischen",
+      "kategorie": "process",
+      "sektionstyp": [
+        "process"
+      ],
+      "tags": [
+        "schritte",
+        "linie",
+        "zickzack",
+        "verbtitel"
+      ],
+      "stil": [
+        "clean",
+        "refined"
+      ],
+      "branchenbezug": [
+        "handwerk",
+        "beratung",
+        "bildung"
+      ],
+      "ux_zweck": "der Ablauf zeigt Fortschritt und Reihenfolge, ohne dass Nummern in Kreisen tragen müssen",
+      "conversion_zweck": "nimmt die Angst vor dem Aufwand, die Linie zeigt, wie nah das Ziel ist",
+      "komplexitaet": "mittel",
+      "responsiv": "unbekannt, bei den Vorlagen untereinander mit durchgehender Linie gebaut",
+      "barrierefreiheit": "Die Reihenfolge steht im Quelltext als geordnete Liste, die Linie ist Schmuck und aria-hidden, bei reduzierter Bewegung ist sie ganz gezeichnet",
+      "konfidenz": "mittel",
+      "freigabe": "global",
+      "verwandt": [
+        "schritte-auf-bildgrund",
+        "zeitachse-mit-stehendem-bild"
+      ],
+      "quelle_url": "https://maro-gt.de/",
+      "aufgenommen": "2026-12-08"
     },
     {
       "id": "schrumpfender-held",
@@ -878,6 +1107,45 @@
       ],
       "quelle_url": "https://conwest.com/",
       "aufgenommen": "2026-11-27"
+    },
+    {
+      "id": "stufenmodell-je-wachstumsphase",
+      "name": "Stufenmodell: ein Programm je Wachstumsphase des Kunden",
+      "kategorie": "services",
+      "sektionstyp": [
+        "services",
+        "pricing"
+      ],
+      "tags": [
+        "stufen",
+        "programme",
+        "phase",
+        "eckdaten",
+        "zeile"
+      ],
+      "stil": [
+        "clean",
+        "corporate"
+      ],
+      "branchenbezug": [
+        "beratung",
+        "agentur",
+        "coaching",
+        "software"
+      ],
+      "ux_zweck": "Interessenten finden ihre Phase und damit das passende Programm, statt Pakete zu vergleichen",
+      "conversion_zweck": "verkürzt die Auswahl auf eine Frage (wo stehe ich?) und führt jedes Programm in ein eigenes Gespräch",
+      "komplexitaet": "mittel",
+      "responsiv": "unbekannt, nur HTML Stand und Sektionsbilder bei 1440 Pixel erfasst",
+      "barrierefreiheit": "Jede Zeile ist ein eigener Block mit Überschrift, Eckdaten als Liste, Link mit Namen des Programms im Label",
+      "konfidenz": "mittel",
+      "freigabe": "global",
+      "verwandt": [
+        "mandat-in-vier-phasen-mit-arbeitsergebnissen",
+        "fallstudienliste-mit-tags"
+      ],
+      "quelle_url": "https://agentur-consulting.de/dienstleistungen",
+      "aufgenommen": "2026-12-10"
     },
     {
       "id": "tags-im-bild-projektkarte",
@@ -952,6 +1220,40 @@
       ],
       "quelle_url": "https://second-ride.de/en/fahrzeuge",
       "aufgenommen": "2026-11-27"
+    },
+    {
+      "id": "vergleich-in-zwei-karten-mit-haken",
+      "name": "Zwei Karten statt einer Stichpunktliste, Haken gegen Kreuz",
+      "kategorie": "comparison",
+      "sektionstyp": [
+        "comparison",
+        "benefits"
+      ],
+      "tags": [
+        "vergleich",
+        "zwei-karten",
+        "haken",
+        "entscheidungshilfe"
+      ],
+      "stil": [
+        "clean",
+        "corporate"
+      ],
+      "branchenbezug": [
+        "handwerk",
+        "beratung",
+        "dienstleistung"
+      ],
+      "ux_zweck": "der Besucher sieht den Unterschied zwischen zwei Möglichkeiten auf einen Blick, statt ihn aus einer Liste zu schließen",
+      "conversion_zweck": "räumt den Einwand \"warum nicht der günstigere Anbieter\" aus, bevor die Anfrage verlangt wird",
+      "komplexitaet": "niedrig",
+      "responsiv": "unbekannt, bei t128 und t130 untereinander gestapelt gebaut, an der Referenz nicht gemessen",
+      "barrierefreiheit": "Haken und Kreuz tragen die Aussage nie allein, der Satz daneben sagt es mit. Kontrast der Zeichen selbst gerechnet (t131: 6,0 und 6,7 zu 1)",
+      "konfidenz": "mittel",
+      "freigabe": "global",
+      "verwandt": [],
+      "quelle_url": "https://maro-gt.de/",
+      "aufgenommen": "2026-12-08"
     },
     {
       "id": "versuchsuebersicht-mit-transparenz",
@@ -1095,7 +1397,8 @@
       "konfidenz": "mittel",
       "freigabe": "global",
       "verwandt": [
-        "merkmalsliste-mit-stehender-tafel"
+        "merkmalsliste-mit-stehender-tafel",
+        "schrittfolge-mit-verbtiteln-und-linie"
       ],
       "quelle_url": "https://traced.life/",
       "aufgenommen": "2026-11-27"

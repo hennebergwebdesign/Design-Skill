@@ -11,7 +11,7 @@ conversion_zweck: der Ablauf wirkt kurz, weil jeder Schritt einen Satz hat und d
 responsiv: Referenz entfällt die stehende Bühne mobil nicht erfasst, nur Desktop gemessen
 komplexitaet: mittel
 barrierefreiheit: Die Schrittfolge ist eine nummerierte Liste im Quelltext, das stehende Bild ist Zierde und trägt keine Information, die nur dort steht
-verwandt: [merkmalsliste-mit-stehender-tafel]
+verwandt: [merkmalsliste-mit-stehender-tafel, schrittfolge-mit-verbtiteln-und-linie]
 quelle_url: https://traced.life/
 quelle_erfasst: 2026-11-27
 konfidenz: mittel
