@@ -1,0 +1,30 @@
+/* marke.css der Vorlage "Mittelständischer Leistungsbetrieb mit Fachbereichen und Direktkontakt": Ausgangswerte.
+   Marke wechseln = diese Werte ändern, sonst nichts. Alles eckig: alle Radien sind 0, das ist Agenturregel.
+   Kontrast (selbst gerechnet, WCAG 2.x, Text auf Fläche, Mindestwert 4,5 zu 1): jeweils in der Zeile. */
+:root{
+  --flaeche:#f3f4f1;            /* helles Betongrau */
+  --flaeche-alt:#e3e7e3;
+  --flaeche-dunkel:#12252d;     /* Anlagenpetrol */
+  --text:#121d1b;               /* auf Fläche 15,6 zu 1, auf Fläche alt 13,8 zu 1 */
+  --text-leise:#46534f;         /* auf Fläche 7,3 zu 1, auf Fläche alt 6,4 zu 1, auf Weiß 8,0 zu 1 */
+  --linie:#c3cbc7;
+  --akzent:#a83a08;             /* Hauptaktion auf Hell: Rostorange mit weißem Text (6,4 zu 1), als Text auf Fläche 5,8 zu 1 */
+  --akzent-text:#ffffff;
+  --schrift-titel:'Archivo',system-ui,sans-serif;
+  --schrift-text:'Hanken Grotesk',system-ui,sans-serif;
+  --radius-knopf:0;
+  --radius-karte:0;
+  --radius-bild:0;
+
+  /* Zusatztokens dieser Vorlage */
+  --titel-gewicht:800;
+  --titel-spur:-0.02em;
+  --signal:#ffb26b;             /* Hauptaktion auf Dunkel mit Text Petrol (8,9 zu 1), auf Petrol als Rahmen und Fokus 8,9 zu 1 */
+  --nacht-grund:#1b343e;        /* Flächen auf Petrol */
+  --text-auf-dunkel:#f3f4f1;    /* auf Petrol 14,3 zu 1, auf Nachtgrund 11,8 zu 1 */
+  --text-leise-dunkel:#b9c8c4;  /* auf Petrol 9,1 zu 1, auf Nachtgrund 7,5 zu 1 */
+  --feld-rand:#66736f;          /* Rand der Eingabefelder auf Weiß 4,9 zu 1 (Bedienelement, mindestens 3 zu 1) */
+  --weiss:#ffffff;
+  --schema-a:#12252d;           /* Schemafläche Bereich A bis D, Zeichnung, nie Textfarbe */
+  --schema-neutral:#c9d1cd;
+}

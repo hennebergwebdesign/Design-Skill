@@ -1,0 +1,112 @@
+[
+  {
+    "id": "kopf",
+    "name": "Dunkle Kopfleiste mit Telefon und Hauptaktion",
+    "kategorie": "navigation",
+    "selektor": "header[data-abschnitt=\"kopf\"]",
+    "prinzip": "Telefon und Erstgespräch bleiben beim Scrollen in Reichweite, ohne dass die Navigation über fünf Punkte wächst.",
+    "css": ".kopf, .kopf__*, .burger",
+    "js": "bewegung.js (data-menue, Abschnittsanzeige)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Burger Regeln mitnehmen."
+  },
+  {
+    "id": "held",
+    "name": "Held mit Raumzeichnung und Belegen",
+    "kategorie": "hero",
+    "selektor": "section[data-abschnitt=\"held\"]",
+    "prinzip": "Aussage, Hauptaktion und Telefon links, Beweis rechts: Ergebnis zuerst, dann Beispielzahlen als Beleg.",
+    "css": ".held, .held__*",
+    "js": "bewegung.js (data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Symbol z-raum aus dem SVG Block mitnehmen."
+  },
+  {
+    "id": "bereiche",
+    "name": "Drei Bereiche mit Haupteinsatz",
+    "kategorie": "services",
+    "selektor": "section[data-abschnitt=\"bereiche\"]",
+    "prinzip": "Eine größere dunkle Karte neben zwei gleichen lenkt auf das Kerngeschäft, jede Karte verweist auf Projekte.",
+    "css": ".bereiche, .bereiche__*",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. "
+  },
+  {
+    "id": "projekte",
+    "name": "Projekte mit Namen, Daten und Ergebnis",
+    "kategorie": "cases",
+    "selektor": "section[data-abschnitt=\"projekte\"]",
+    "prinzip": "Referenzen tragen Namen, Ort, Raumtyp, Leistung und Ergebnis, das macht Können prüfbar statt behauptet.",
+    "css": ".projekte, .projekte__*, .projekt, .projekt__*",
+    "js": "stil.js (Projektwechsel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Ohne JavaScript stehen alle Projekte untereinander. Symbole z-kueche, z-haus, z-loft mitnehmen."
+  },
+  {
+    "id": "ablauf",
+    "name": "Vier Schritte ins Lichtprojekt",
+    "kategorie": "process",
+    "selektor": "section[data-abschnitt=\"ablauf\"]",
+    "prinzip": "Vier nummerierte Schritte mit Dauer nehmen die Angst vor dem ersten Gespräch.",
+    "css": ".ablauf, .ablauf__*",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. "
+  },
+  {
+    "id": "leuchten",
+    "name": "Eigene Leuchten aus der Werkstatt",
+    "kategorie": "product",
+    "selektor": "section[data-abschnitt=\"leuchten\"]",
+    "prinzip": "Das Handwerk wird gezeigt: drei Leuchtenarten in einfacher Zeichnung machen die Eigenfertigung greifbar.",
+    "css": ".leuchten, .leuchten__*, .z-korpus, .z-licht",
+    "js": "bewegung.js (data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Verlauf g-kegel aus dem SVG Block mitnehmen."
+  },
+  {
+    "id": "steuerung",
+    "name": "Lichtszenen zum Ausprobieren",
+    "kategorie": "interactive",
+    "selektor": "section[data-abschnitt=\"steuerung\"]",
+    "prinzip": "Der Besucher schaltet drei Szenen und sieht die Wirkung sofort, das erklärt Steuerung besser als ein Absatz.",
+    "css": ".steuerung, .steuerung__*",
+    "js": "stil.js (Lichtszenen)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Ohne JavaScript steht die Zeichnung in Szene Essen, die drei Szenen stehen als Liste."
+  },
+  {
+    "id": "stimmen",
+    "name": "Drei Kundenstimmen mit Projektbezug",
+    "kategorie": "testimonials",
+    "selektor": "section[data-abschnitt=\"stimmen\"]",
+    "prinzip": "Jede Stimme nennt das Projekt, auf das sie sich bezieht, und lässt sich so gegen die Referenzen lesen.",
+    "css": ".stimmen, .stimmen__*",
+    "js": "bewegung.js (data-zeig, data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Platzhaltertexte durch freigegebene Stimmen ersetzen."
+  },
+  {
+    "id": "fragen",
+    "name": "Einwand FAQ mit sechs Fragen",
+    "kategorie": "faq",
+    "selektor": "section[data-abschnitt=\"fragen\"]",
+    "prinzip": "Kosten, Dauer, Vor-Ort, Bestand, Gefallen und Garantie werden vor dem Formular beantwortet.",
+    "css": ".fragen, .fragen__*",
+    "js": "ohne JavaScript (details)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. "
+  },
+  {
+    "id": "kontakt",
+    "name": "Kontaktformular mit fünf Feldern und Telefon",
+    "kategorie": "forms",
+    "selektor": "section[data-abschnitt=\"kontakt\"]",
+    "prinzip": "Kurzes Formular mit Feldhinweisen und sichtbarer Telefonnummer, Antwortzeit steht daneben.",
+    "css": ".kontakt, .kontakt__*, .formular, .formular__*",
+    "js": "stil.js (Formular ohne Versand)",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. Versand, Turnstile und Bestätigung baut der Bauablauf."
+  },
+  {
+    "id": "fuss",
+    "name": "Fuß mit Adresse und Rechtlichem",
+    "kategorie": "footer",
+    "selektor": "footer[data-abschnitt=\"fuss\"]",
+    "prinzip": "Adresse, Telefon, Sprungmarken und Pflichtlinks stehen ruhig an einer Stelle.",
+    "css": ".fuss, .fuss__*",
+    "js": "ohne JavaScript",
+    "hinweis": "marke.css, ../_basis/basis.css und die Regeln des Präfix aus stil.css mitnehmen. "
+  }
+]

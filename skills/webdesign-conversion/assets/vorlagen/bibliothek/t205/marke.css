@@ -1,0 +1,32 @@
+/* marke.css der Vorlage "Praxis mit zwei Zielgruppen und Termin": Ausgangswerte. Marke wechseln = diese Werte ändern, sonst nichts.
+   Kontrast (selbst gerechnet, WCAG 2.x, Skript im Arbeitsordner, Werte auch in INFO.md): Text auf Fläche, Mindestwert 4,5 zu 1. */
+:root{
+  --flaeche:#f2f1ec;            /* warmes Papier */
+  --flaeche-alt:#e9e3d8;
+  --flaeche-dunkel:#12313a;     /* Petrol, Fläche für Fürs Amt und Abschluss */
+  --text:#16222a;               /* auf Fläche 14,3 zu 1, auf Fläche alt 12,7 zu 1 */
+  --text-leise:#4a5a62;         /* auf Fläche 6,3 zu 1, auf Fläche alt 5,6 zu 1, auf Weiß 7,2 zu 1 */
+  --linie:#cfc8ba;
+  --akzent:#9c3d1e;             /* Hauptaktion Termin: Terrakotta mit hellem Text 6,4 zu 1; als Textfarbe auf Fläche 6,0 zu 1 */
+  --akzent-text:#fff7f0;
+  --schrift-titel:'Newsreader',Georgia,serif;
+  --schrift-text:'Hanken Grotesk',system-ui,sans-serif;
+  --radius-knopf:0;
+  --radius-karte:0;
+  --radius-bild:0;
+
+  /* Zusatztokens dieser Vorlage */
+  --titel-gewicht:500;
+  --titel-spur:-0.015em;
+  --akzent-hover:#7f2f14;       /* Hover der Hauptaktion, Text darauf 8,5 zu 1 */
+  --ton-hell:#f0d5c6;           /* Karte Privatpersonen, Text darauf 11,6 zu 1, leise 5,1 zu 1 */
+  --blau-hell:#d3e0e4;          /* Karte Institutionen, Text darauf 12,0 zu 1, leise 5,3 zu 1 */
+  --sand:#ecd9c4;
+  --weiss:#ffffff;
+  --nacht:#1b4350;              /* Karten auf Petrol */
+  --text-auf-dunkel:#f2f1ec;    /* auf Petrol 12,2 zu 1 */
+  --text-leise-dunkel:#b9cbd0;  /* auf Petrol 8,2 zu 1, auf Nacht 6,4 zu 1 */
+  --marke-ton:#f2b894;          /* Aufmerksamkeit auf Petrol (Marker, Fokus), 7,9 zu 1, nie Textfarbe auf Hell */
+  --feld-rand:#6b777d;          /* Rand der Eingabefelder auf Weiß 4,6 zu 1 (Bedienelement, mindestens 3 zu 1) */
+  --glas:rgba(255,255,255,.7);
+}

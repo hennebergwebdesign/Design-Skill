@@ -1,0 +1,31 @@
+/* marke.css der Vorlage "Beratung mit Erstgespräch und Anbietervergleich": Ausgangswerte. Marke wechseln = diese Werte ändern, sonst nichts.
+   Kontrast (selbst gerechnet, WCAG): jeweils Text auf Fläche, Mindestwert 4,5 zu 1, Bedienelementränder 3 zu 1. */
+:root{
+  --flaeche:#f6f4ee;            /* Papier */
+  --flaeche-alt:#ebe7dc;        /* Text darauf 13,0 zu 1, leiser Text 6,1 zu 1 */
+  --flaeche-dunkel:#17232b;     /* Tintenschiefer */
+  --text:#17232b;               /* auf Fläche 14,6 zu 1 */
+  --text-leise:#4b565f;         /* auf Fläche 6,8 zu 1, auf Fläche alt 6,1 zu 1, auf Weiß 7,5 zu 1 */
+  --linie:#d6d0c1;
+  --akzent:#1d5a4a;             /* Hauptaktion: Tannengrün mit weißem Text (8,0 zu 1) */
+  --akzent-text:#ffffff;
+  --schrift-titel:'Familjen Grotesk',system-ui,sans-serif;
+  --schrift-text:'Hanken Grotesk',system-ui,sans-serif;
+  --radius-knopf:0;             /* Hausregel: alles eckig */
+  --radius-karte:0;
+  --radius-bild:0;
+
+  /* Zusatztokens dieser Vorlage */
+  --titel-gewicht:600;
+  --titel-spur:-0.025em;
+  --akzent-dunkel:#144a3c;      /* Hover der Hauptaktion, weißer Text darauf 10,1 zu 1 */
+  --akzent-auf-hell:#1d5a4a;    /* Marker und Links auf Fläche 7,3 zu 1, auf Weiß 8,0 zu 1, auf Fläche alt 6,5 zu 1 */
+  --messing:#e3bf5a;            /* Aufmerksamkeitsfarbe auf Dunkel (Knopf, Fokus, Marker), auf Tintenschiefer 9,0 zu 1, nie Textfarbe auf Hell */
+  --text-auf-messing:#17232b;   /* auf Messing 9,0 zu 1 */
+  --sand:#e4dccb;               /* Flächen für Beispielhinweise, Text darauf 11,7 zu 1, leiser Text 5,5 zu 1 */
+  --nacht-grund:#22323c;        /* Karten auf Tintenschiefer */
+  --text-auf-dunkel:#f6f4ee;    /* auf Tintenschiefer 14,6 zu 1, auf Nachtgrund 12,0 zu 1 */
+  --text-leise-dunkel:#b9c4cb;  /* auf Tintenschiefer 9,0 zu 1, auf Nachtgrund 7,4 zu 1 */
+  --feld-rand:#6b767e;          /* Rand der Eingabefelder auf Weiß 4,6 zu 1, auf Fläche 4,2 zu 1 (Bedienelement, mindestens 3 zu 1) */
+  --weiss:#ffffff;
+}
