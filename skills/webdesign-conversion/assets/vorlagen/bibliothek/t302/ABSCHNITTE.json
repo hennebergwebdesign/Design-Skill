@@ -1,0 +1,142 @@
+[
+  {
+    "id": "kopf",
+    "name": "Schwebende Kopfleiste",
+    "kategorie": "navigation",
+    "selektor": "header[data-abschnitt=\"kopf\"]",
+    "prinzip": "Eine abgesetzte Leiste bleibt über jedem Abschnitt lesbar und hält Hauptaktion und höchstens vier Ziele in Reichweite.",
+    "css": ".kopf, .kopf__nav, .marke",
+    "js": "bewegung.js (Abschnittsanzeige)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Symbol und Marke sind reines CSS (.marke::before). Telefon (.kopf__tel) erscheint ab 72em, Symbol i-telefon aus dem Symbolblock. "
+  },
+  {
+    "id": "held",
+    "name": "Held mit Bildgruppe und Zahlenkarte",
+    "kategorie": "hero",
+    "selektor": "section[data-abschnitt=\"held\"]",
+    "prinzip": "Links Überzeile, Aussage, zwei Marken und zwei Knöpfe, rechts drei Bilder aus der Arbeit und darunter eine Karte mit drei Zahlen: Aussage und Beweis in einem Bildschirm.",
+    "css": ".held2, .bildgruppe, .zahlenkarte",
+    "js": "bewegung.js (data-zeig, data-zaehle)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Bildplatzhalter durch echte Aufnahmen aus der Beratung ersetzen."
+  },
+  {
+    "id": "zahlenkarte",
+    "name": "Zahlenkarte mit drei Kennwerten",
+    "kategorie": "trust",
+    "selektor": "div[data-abschnitt=\"zahlenkarte\"]",
+    "prinzip": "Eine schmale Karte mit drei Zahlen direkt unter den Bildern macht die Aussage des Helden belegbar.",
+    "css": ".zahlenkarte, .zahl",
+    "js": "bewegung.js (data-zaehle)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Zahlen mit Bezugsgröße belegen."
+  },
+  {
+    "id": "felder",
+    "name": "Sechs nummerierte Beratungsfelder",
+    "kategorie": "services",
+    "selektor": "section[data-abschnitt=\"felder\"]",
+    "prinzip": "Sechs Karten mit Nummer, Titel, zwei Sätzen und Marken sagen genau, woran gearbeitet wird, ohne Fachwörter zu erklären.",
+    "css": ".feld-karte, .raster--3, .karte, .chips",
+    "js": "bewegung.js (data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Sechs ist die Obergrenze, mehr Felder gehören in eine Unterseite."
+  },
+  {
+    "id": "ablauf",
+    "name": "Vier Phasen mit Nummernquadraten",
+    "kategorie": "process",
+    "selektor": "section[data-abschnitt=\"ablauf\"]",
+    "prinzip": "Vier Schritte mit gefülltem Nummernquadrat (der aktive in Hell) und einem Satz je Schritt zeigen den Ablauf eines Mandats auf einen Blick.",
+    "css": ".schritte, .schritt, .schritt__nr",
+    "js": "bewegung.js (data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Quadrate statt Kreise (That's it. Design)."
+  },
+  {
+    "id": "arbeitsergebnisse",
+    "name": "Arbeitsergebnisse als Dokumentkarten",
+    "kategorie": "portfolio",
+    "selektor": "div[data-abschnitt=\"arbeitsergebnisse\"]",
+    "prinzip": "Drei gezeichnete Blätter mit Bildunterschrift zeigen, was nach jeder Phase auf dem Tisch liegt, ohne echte Kundendokumente zu zeigen.",
+    "css": ".ergebnisse, .dokument, .dokument__blatt",
+    "js": "keins",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Nur eigene Muster oder freigegebene Auszüge verwenden."
+  },
+  {
+    "id": "these",
+    "name": "These mit Wortlicht und drei Säulen",
+    "kategorie": "problem",
+    "selektor": "section[data-abschnitt=\"these\"]",
+    "prinzip": "Ein langer Satz, dessen Wörter beim Scrollen von leise auf voll aufhellen, plus drei Säulen darunter, stellt die Diagnose vor die Leistung.",
+    "css": ".these, .these__drei, .licht (basis.css)",
+    "js": "bewegung.js (data-licht)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Bei reduzierter Bewegung steht der Satz sofort voll."
+  },
+  {
+    "id": "stufenmodell",
+    "name": "Stufenmodell je Wachstumsphase",
+    "kategorie": "services",
+    "selektor": "section[data-abschnitt=\"stufenmodell\"]",
+    "prinzip": "Eine Zeile je Programm mit Kopf, Marken, Eckdaten und nummerierten Feldern lässt Kunden ihre Phase finden, statt Pakete zu vergleichen.",
+    "css": ".stufen, .stufe, .stufe__*",
+    "js": "bewegung.js (data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Zeilen nie über drei. Preis nennen, wenn er feststeht."
+  },
+  {
+    "id": "berater",
+    "name": "Drei Berater mit Rolle",
+    "kategorie": "team",
+    "selektor": "section[data-abschnitt=\"berater\"]",
+    "prinzip": "Drei Karten mit Porträt, Rolle in Gold und zwei Sätzen Herkunft sagen, wer mit dem Kunden arbeitet.",
+    "css": ".berater, .portrait",
+    "js": "bewegung.js (data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Echte Fotos, Rolle und Werdegang belegbar."
+  },
+  {
+    "id": "faelle",
+    "name": "Fallkarten mit Weg in Zahlen",
+    "kategorie": "cases",
+    "selektor": "section[data-abschnitt=\"faelle\"]",
+    "prinzip": "Drei Karten mit Bild, Branche, Titel und 'von X nach Y je Monat' machen Ergebnisse vergleichbar, ein Hinweis darunter benennt sie als Einzelfälle.",
+    "css": ".fallkarte, .fallkarte__*, .fussnote",
+    "js": "bewegung.js (data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Hinweis auf Einzelfälle nie weglassen."
+  },
+  {
+    "id": "passt",
+    "name": "Passt und passt nicht in zwei Tafeln",
+    "kategorie": "comparison",
+    "selektor": "section[data-abschnitt=\"passt\"]",
+    "prinzip": "Eine Tafel in Gold ('Passt, wenn') gegen eine in Grau ('Passt nicht, wenn') filtert vor dem Gespräch, spart Zeit und macht die Seite glaubwürdig.",
+    "css": ".passt, .passt__tafel--ja, .passt__tafel--nein",
+    "js": "keins",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Ausschlüsse ehrlich formulieren, nicht als versteckte Werbung."
+  },
+  {
+    "id": "faq",
+    "name": "Fragen als Karten mit Plus",
+    "kategorie": "faq",
+    "selektor": "section[data-abschnitt=\"faq\"]",
+    "prinzip": "Fünf Einwände als einzeln aufklappbare Karten ohne Trennlinien, die erste steht offen, jede Antwort hat höchstens drei Sätze.",
+    "css": ".faq, .faq details",
+    "js": "keins (details und summary)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Ohne JavaScript voll bedienbar. Antworten müssen im Projekt stimmen, nie Platzhalter lassen."
+  },
+  {
+    "id": "abschluss",
+    "name": "Abschlussfläche in Gold",
+    "kategorie": "cta",
+    "selektor": "section[data-abschnitt=\"abschluss\"]",
+    "prinzip": "Eine volle Goldfläche mit einer Aussage und zwei Knöpfen (Hauptaktion, Zweitweg) beendet die Seite eindeutig.",
+    "css": ".abschluss, .abschluss__aktion",
+    "js": "keins",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Genau ein Gold pro Seite, deshalb nur einmal als Fläche."
+  },
+  {
+    "id": "fuss",
+    "name": "Fuß mit Newsletter und Linkspalten",
+    "kategorie": "footer",
+    "selektor": "footer[data-abschnitt=\"fuss\"]",
+    "prinzip": "Eine Aussage mit Eintragsfeld links und vier kurze Linkspalten rechts halten den Fuß nützlich statt voll.",
+    "css": ".fuss, .fuss__*",
+    "js": "stil.js (Formular ohne Versand)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Eintragsfeld sendet in der Vorlage nichts, Versand mit Double Opt In baut der Bauablauf."
+  }
+]

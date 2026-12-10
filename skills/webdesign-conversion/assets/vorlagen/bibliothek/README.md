@@ -1,7 +1,7 @@
 # Template-Bibliothek
 
-Hundertsiebenundzwanzig eigenständige Seitenvorlagen, branchenneutral, ohne Build, ohne Abhängigkeit, ohne Fremdserver. Jede Vorlage ist ein Ordner
-(`t01` bis `t127`, Überblick in `index.html`) mit `index.html`, `marke.css`, `stil.css` und `INFO.md`. Gemeinsam genutzt wird `_basis/`.
+Hunderteinunddreißig eigenständige Seitenvorlagen, branchenneutral, ohne Build, ohne Abhängigkeit, ohne Fremdserver. Jede Vorlage ist ein Ordner
+(`t01` bis `t127` und `t301` bis `t304`, Überblick in `index.html`) mit `index.html`, `marke.css`, `stil.css` und `INFO.md`. Gemeinsam genutzt wird `_basis/`.
 
 ## Benutzen
 
@@ -37,7 +37,7 @@ Titel höchstens 60 und Beschreibung höchstens 160 Zeichen, Primär-CTA in der 
 
 ## Vorschaubilder erneuern
 
-Die Galerie lädt keine Seiten, sondern kleine WebP Bilder aus `vorschau/` (381 Dateien). Geladen wird nach Bedarf: die Desktopvorschau beim Scrollen, die Abschnittsübersicht erst beim Überfahren, die Mobilansicht erst nach dem Umschalten (gemessen: 24 Bilder beim Öffnen, 1 beim Überfahren). Nach einer Änderung an einer Vorlage neu erzeugen, aus dem Repository Stamm: `node scripts/bibliothek-vorschau.mjs` (braucht Playwright, startet einen lokalen Server, Bewegung auf reduziert).
+Die Galerie lädt keine Seiten, sondern kleine WebP Bilder aus `vorschau/` (393 Dateien). Geladen wird nach Bedarf: die Desktopvorschau beim Scrollen, die Abschnittsübersicht erst beim Überfahren, die Mobilansicht erst nach dem Umschalten (gemessen: 24 Bilder beim Öffnen, 1 beim Überfahren). Nach einer Änderung an einer Vorlage neu erzeugen, aus dem Repository Stamm: `node scripts/bibliothek-vorschau.mjs` (braucht Playwright, startet einen lokalen Server, Bewegung auf reduziert).
 
 ## Bewegung
 
@@ -48,7 +48,7 @@ Sticky-Abschnitte (`data-fortschritt`), leichte Parallaxe (`data-parallax`), Men
 ## Schriften
 
 Selbst gehostet unter `_basis/schriften/` (Variablenschriften, Latein, Quelle Fontsource, SIL Open Font License 1.1): Archivo, Bricolage Grotesque, Familjen
-Grotesk, Hanken Grotesk, Instrument Sans, Lexend, Manrope, Newsreader, Outfit, Schibsted Grotesk. Eine Markenschrift des Kunden wird in `marke.css` eingetragen
+Grotesk, Hanken Grotesk, Instrument Sans, Lexend, Manrope, Newsreader, Outfit, Schibsted Grotesk, dazu für t301 bis t304 League Spartan, Montserrat und Barlow Condensed (500 und 600). Eine Markenschrift des Kunden wird in `marke.css` eingetragen
 und selbst gehostet, nie über einen Anbieter geladen.
 
 Herkunft, Messstand und Grenzen: `HERKUNFT.md`.

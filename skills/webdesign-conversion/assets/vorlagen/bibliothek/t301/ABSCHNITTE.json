@@ -1,0 +1,172 @@
+[
+  {
+    "id": "kopf",
+    "name": "Schwebende Kopfleiste",
+    "kategorie": "navigation",
+    "selektor": "header[data-abschnitt=\"kopf\"]",
+    "prinzip": "Eine abgesetzte Leiste bleibt über jedem Abschnitt lesbar und hält Hauptaktion und höchstens vier Ziele in Reichweite.",
+    "css": ".kopf, .kopf__nav, .marke",
+    "js": "bewegung.js (Abschnittsanzeige)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Symbol und Marke sind reines CSS (.marke::before). Telefon (.kopf__tel) erscheint ab 72em, Symbol i-telefon aus dem Symbolblock. "
+  },
+  {
+    "id": "held",
+    "name": "Zentrierter Held mit Risikohinweis",
+    "kategorie": "hero",
+    "selektor": "section[data-abschnitt=\"held\"]",
+    "prinzip": "Eine Aussage gegen den Strich des Marktes, eine Unterzeile, ein Knopf und darunter der Satz, was es kostet (nichts, kein Druck), halten den ersten Bildschirm leer genug zum Handeln.",
+    "css": ".held, .held__text, .hinweis-klein",
+    "js": "bewegung.js (data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Logoband und Videobühne gehören als eigene Abschnitte dazu."
+  },
+  {
+    "id": "logoband",
+    "name": "Logoband unter dem Held",
+    "kategorie": "trust",
+    "selektor": "div[data-abschnitt=\"logoband\"]",
+    "prinzip": "Ein langsam laufendes Band aus Kundennamen direkt unter dem Knopf beantwortet 'für wen' vor dem ersten Scrollen.",
+    "css": ".logoband, .band, .band__spur (basis.css)",
+    "js": "keins (CSS Animation, hält bei reduzierter Bewegung an)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Platzhaltertexte durch echte Logos mit Alt Text ersetzen, nur freigegebene Kunden."
+  },
+  {
+    "id": "videobuehne",
+    "name": "Videobühne mit Playknopf",
+    "kategorie": "hero",
+    "selektor": "div[data-abschnitt=\"videobuehne\"]",
+    "prinzip": "Eine große 16 zu 9 Fläche mit einem einzigen goldenen Playknopf zeigt den Menschen hinter dem Angebot, geladen erst beim Klick.",
+    "css": ".buehne, .buehne__spiel",
+    "js": "bewegung.js (data-zeig)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Plakatbild einsetzen, Video erst nach Klick laden (Einwilligung bei Fremdanbietern beachten)."
+  },
+  {
+    "id": "raeder",
+    "name": "Aussage links, Vorher Nachher Tafeln rechts",
+    "kategorie": "comparison",
+    "selektor": "section[data-abschnitt=\"raeder\"]",
+    "prinzip": "Links bleibt die Aussage stehen, rechts laufen vier Tafeln mit Vorher gegen Nachher und einer Ergebniszahl durch, so wird 'ein System statt vier Baustellen' sichtbar.",
+    "css": ".rad-raum, .rad, .rad__*",
+    "js": "bewegung.js (data-zeig, data-staffel, data-zaehle)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Ergebniszahlen nur mit Beleg und Zeitraum. Sticky Kopf (.rad-raum__kopf) erst ab 64em."
+  },
+  {
+    "id": "zielgruppen",
+    "name": "Vier Zielgruppenkarten mit Marken",
+    "kategorie": "benefits",
+    "selektor": "section[data-abschnitt=\"zielgruppen\"]",
+    "prinzip": "Vier Karten mit je einer Selbstbeschreibung ('Du machst ... und ...') lassen den Leser sich selbst erkennen, bevor Ergebnisse kommen.",
+    "css": ".ziele, .karte, .ikone, .chips",
+    "js": "bewegung.js (data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Zeichen aus dem Symbolblock am Seitenanfang (i-person, i-koffer, i-laptop, i-gruppe)."
+  },
+  {
+    "id": "fallbuehne",
+    "name": "Fallbühne mit Umsatz davor und aktuell",
+    "kategorie": "cases",
+    "selektor": "section[data-abschnitt=\"fallbuehne\"]",
+    "prinzip": "Eine große Karte mit Gesicht, Satz, Marken und dem Weg 'vorher durchgestrichen, jetzt in Gold' trägt einen Fall, schmale Reiter daneben zeigen, dass es mehrere gibt.",
+    "css": ".fallbuehne, .fall, .fall__*, .reiter",
+    "js": "stil.js (Fallwechsel)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Ohne JavaScript stehen alle Fälle untereinander. Zahlen nur belegt und mit Hinweis auf Einzelfall."
+  },
+  {
+    "id": "zahlenband",
+    "name": "Zahlenband mit drei Kennwerten",
+    "kategorie": "trust",
+    "selektor": "section[data-abschnitt=\"zahlenband\"]",
+    "prinzip": "Drei große Zahlen mit Beschriftung und Bezugsgröße in einer Zeile ersetzen eine Aufzählung von Behauptungen.",
+    "css": ".zahlenband, .zahl, .zahl-label",
+    "js": "bewegung.js (data-zaehle)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Jede Zahl braucht Bezugsgröße und Quelle, sonst § 5 UWG."
+  },
+  {
+    "id": "auszeichnung",
+    "name": "Auszeichnung mit großem Zähler",
+    "kategorie": "trust",
+    "selektor": "section[data-abschnitt=\"auszeichnung\"]",
+    "prinzip": "Eine einzige riesige Zahl ('wie oft verliehen') mit zwei Sätzen Bedingung macht einen Meilenstein zum Beweis, ohne Kundenzitat.",
+    "css": ".club, .club__zahl",
+    "js": "bewegung.js (data-zaehle)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Nur verwenden, wenn die Auszeichnung belegt ist und die Bedingung öffentlich steht."
+  },
+  {
+    "id": "experten",
+    "name": "Drei Expertenkarten mit erhöhter Mitte",
+    "kategorie": "team",
+    "selektor": "section[data-abschnitt=\"experten\"]",
+    "prinzip": "Drei Karten gleicher Form, die mittlere um zwei Rem erhöht, geben dem Gründer Gewicht, ohne die anderen zu verstecken.",
+    "css": ".experten, .profil, .profil__bild",
+    "js": "bewegung.js (data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Porträtplatzhalter durch echte Fotos ersetzen. Erhöhung entfällt unter 56em."
+  },
+  {
+    "id": "stimmen",
+    "name": "Stimmenspur mit Zähler und Videokarten",
+    "kategorie": "testimonials",
+    "selektor": "section[data-abschnitt=\"stimmen\"]",
+    "prinzip": "Eine waagerechte Spur mit Textstimmen und Videokarten in Gold, dazu Zähler '02 / 06' und Pfeile, hält viele Stimmen auf wenig Höhe.",
+    "css": ".spur, .stimme, .stimme--video, .pfeile, .stimmen__zaehler",
+    "js": "stil.js (Spur, Zähler)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Pfeile erscheinen nur mit JavaScript, ohne bleibt die Spur wischbar. Nur echte, freigegebene Stimmen."
+  },
+  {
+    "id": "teambanner",
+    "name": "Bewerbungsbanner mitten auf der Seite",
+    "kategorie": "recruiting",
+    "selektor": "section[data-abschnitt=\"teambanner\"]",
+    "prinzip": "Ein eigener Banner mit einer Aussage und einem Knopf zu den offenen Stellen spricht Bewerber an, ohne die Navigation zu belasten.",
+    "css": ".teambanner",
+    "js": "keins",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Bild einsetzen (Overlay immer Schwarz)."
+  },
+  {
+    "id": "hub",
+    "name": "Ressourcenkarten mit Format und Downloadzahl",
+    "kategorie": "services",
+    "selektor": "section[data-abschnitt=\"hub\"]",
+    "prinzip": "Eine große hervorgehobene Karte und zwei kleine zeigen Format, Umfang und Nutzen kostenloser Dokumente und machen den ersten Kontakt niederschwellig.",
+    "css": ".hub, .hub__karte, .hub__mock",
+    "js": "bewegung.js (data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Downloadzahlen nur echt. Formular vor dem Download baut der Bauablauf."
+  },
+  {
+    "id": "wissen",
+    "name": "Drei Artikelkarten mit Titelkarte",
+    "kategorie": "editorial",
+    "selektor": "section[data-abschnitt=\"wissen\"]",
+    "prinzip": "Drei Beiträge mit einer gestalteten Titelkarte statt Foto bleiben markentreu, kosten kein Bildmaterial und laden schnell.",
+    "css": ".wissen, .beitrag, .beitrag__titelkarte",
+    "js": "bewegung.js (data-staffel)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Datum als time mit datetime."
+  },
+  {
+    "id": "quiz",
+    "name": "Terminstrecke als Quiz in vier Schritten",
+    "kategorie": "forms",
+    "selektor": "section[data-abschnitt=\"quiz\"]",
+    "prinzip": "Drei Auswahlfragen mit Fortschrittsbalken, bevor Name und Mail gefragt werden, senken die Hürde und qualifizieren nebenbei.",
+    "css": ".quiz, .wahl, .quiz__*",
+    "js": "stil.js (Quiz)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Ohne JavaScript stehen alle Schritte untereinander. Versand, Turnstile und Bestätigung baut der Bauablauf."
+  },
+  {
+    "id": "faq",
+    "name": "Fragen als Karten mit Plus",
+    "kategorie": "faq",
+    "selektor": "section[data-abschnitt=\"faq\"]",
+    "prinzip": "Fünf Einwände als einzeln aufklappbare Karten ohne Trennlinien, die erste steht offen, jede Antwort hat höchstens drei Sätze.",
+    "css": ".faq, .faq details",
+    "js": "keins (details und summary)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Ohne JavaScript voll bedienbar. Antworten müssen im Projekt stimmen, nie Platzhalter lassen."
+  },
+  {
+    "id": "fuss",
+    "name": "Fuß mit Newsletter und Linkspalten",
+    "kategorie": "footer",
+    "selektor": "footer[data-abschnitt=\"fuss\"]",
+    "prinzip": "Eine Aussage mit Eintragsfeld links und vier kurze Linkspalten rechts halten den Fuß nützlich statt voll.",
+    "css": ".fuss, .fuss__*",
+    "js": "stil.js (Formular ohne Versand)",
+    "hinweis": "marke.css, ../_basis/basis.css und den Gemeinsamen Teil von stil.css mitnehmen, dazu die Regeln des Abschnitts. Eintragsfeld sendet in der Vorlage nichts, Versand mit Double Opt In baut der Bauablauf."
+  }
+]

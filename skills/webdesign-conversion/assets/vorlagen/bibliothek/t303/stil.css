@@ -1,0 +1,250 @@
+/* ===== Gemeinsamer Teil (identisch in t301 bis t304): Kopf, Knöpfe, Überzeile, Karten, FAQ, Abschlussfläche, Fuß, Formularfelder ===== */
+body{font-family:var(--schrift-text);background:var(--flaeche);color:var(--text)}
+h1,h2,h3,h4{font-family:var(--schrift-titel)}
+.sektion{padding-block:var(--raum)}
+.sektion--alt{background:var(--flaeche-alt)}
+.sektion--hell{background:var(--hell);color:var(--text-auf-hell)}
+.sektion--hell .leise{color:var(--text-leise-auf-hell)}
+.sektion--hell .eyebrow{color:var(--akzent-auf-hell)}
+.leise{color:var(--text-leise)}
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-family:var(--schrift-kopf);font-weight:600;font-size:1.05rem;letter-spacing:.14em;text-transform:uppercase;color:var(--akzent)}
+.eyebrow::before{content:"";width:.5rem;height:.5rem;background:currentColor;flex:none}
+.kopfzeile{display:grid;gap:1.25rem 4rem;margin-bottom:clamp(2rem,4vw,3.5rem)}
+@media (min-width:56em){.kopfzeile--zwei{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:end}}
+.kopfzeile h2{font-size:var(--h2);max-width:16ch}
+.kopfzeile--mitte{justify-items:center;text-align:center}
+.kopfzeile--mitte h2{max-width:20ch}
+.kopfzeile p{color:var(--text-leise);max-width:46ch;font-size:var(--text-l)}
+.sektion--hell .kopfzeile p{color:var(--text-leise-auf-hell)}
+
+/* Knöpfe: eckig, Gold, Hover heller */
+.knopf{border-radius:0;font-family:var(--schrift-text);font-weight:700;letter-spacing:.01em;transition:background var(--dauer-kurz),transform var(--dauer-kurz)}
+.knopf:hover{background:var(--akzent-hover)}
+.knopf--rand{background:transparent;color:var(--text);box-shadow:inset 0 0 0 2px var(--text)}
+.knopf--rand:hover{background:var(--text);color:var(--flaeche)}
+.sektion--hell .knopf--rand{color:var(--text-auf-hell);box-shadow:inset 0 0 0 2px var(--text-auf-hell)}
+.sektion--hell .knopf--rand:hover{background:var(--text-auf-hell);color:var(--hell)}
+.knopf svg{width:1.1em;height:1.1em}
+.hinweis-klein{font-size:var(--text-s);color:var(--text-leise);margin-top:.9rem}
+
+/* Schwebende Kopfleiste */
+.kopf{position:fixed;z-index:50;top:1rem;left:50%;transform:translateX(-50%);width:min(100% - 2rem,64rem);display:flex;align-items:center;gap:1.5rem;padding:.6rem .6rem .6rem 1.25rem;background:var(--kopf-grund);backdrop-filter:blur(10px)}
+.marke{display:inline-flex;align-items:center;gap:.65rem;font-family:var(--schrift-titel);font-weight:900;font-size:1.1rem;letter-spacing:-.01em}
+.marke::before{content:"";width:.9rem;height:.9rem;background:var(--akzent)}
+.kopf__nav{display:none;margin-left:auto;gap:1.75rem;font-family:var(--schrift-kopf);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:1rem}
+.kopf__nav a{padding:.5rem 0;color:var(--text-leise);transition:color var(--dauer-kurz)}
+.kopf__nav a:hover,.kopf__nav a[aria-current="location"]{color:var(--text)}
+.kopf .knopf{margin-left:auto;min-height:2.6rem;padding:.55rem 1.1rem;font-size:.95rem}
+@media (min-width:56em){.kopf__nav{display:flex}.kopf .knopf{margin-left:0}}
+.marke-plakette{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--schrift-kopf);font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:.9rem;padding:.15rem .5rem;background:var(--akzent);color:var(--akzent-text)}
+
+.link-pfeil{display:inline-flex;gap:.6rem;align-items:center;font-weight:700;padding:.5rem 0}
+.link-pfeil svg{width:1.2rem;height:1.2rem;transition:transform var(--dauer-kurz)}
+.link-pfeil:hover svg{transform:translateX(4px)}
+
+/* Karten, Marken, Quadratpunkte */
+.karte{background:var(--flaeche-alt);padding:clamp(1.25rem,2.5vw,2rem)}
+.sektion--alt .karte{background:var(--flaeche)}
+.sektion--hell .karte{background:var(--weiss);color:var(--text-auf-hell)}
+.quadrat{display:inline-block;width:.55rem;height:.55rem;background:var(--akzent);flex:none}
+.sektion--hell .quadrat{background:var(--akzent-auf-hell)}
+.punkte{display:grid;gap:.7rem}
+.punkte li{display:flex;gap:.8rem;align-items:baseline}
+.punkte li::before{content:"";width:.5rem;height:.5rem;background:var(--akzent);flex:none;transform:translateY(-.05em)}
+.sektion--hell .punkte li::before{background:var(--akzent-auf-hell)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{font-family:var(--schrift-kopf);font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:.9rem;padding:.3rem .7rem;background:var(--flaeche);color:var(--text-leise)}
+.karte .chip{background:var(--flaeche)}
+.sektion--hell .chip{background:var(--hell);color:var(--text-leise-auf-hell)}
+.ikone{width:3rem;height:3rem;display:grid;place-items:center;background:var(--akzent);color:var(--akzent-text)}
+.ikone svg{width:1.5rem;height:1.5rem}
+.raster{display:grid;gap:1rem}
+@media (min-width:44em){.raster--2{grid-template-columns:repeat(2,1fr)}.raster--3{grid-template-columns:repeat(3,1fr)}.raster--4{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:72em){.raster--4{grid-template-columns:repeat(4,1fr)}}
+.zahl{font-family:var(--schrift-titel);font-weight:900;font-size:clamp(2.2rem,1.2rem + 3vw,3.75rem);line-height:1;letter-spacing:-.02em}
+.zahl-label{font-size:var(--text-s);color:var(--text-leise);margin-top:.4rem}
+.sektion--hell .zahl-label{color:var(--text-leise-auf-hell)}
+
+/* FAQ: Karten mit Abstand statt Linien */
+.faq{display:grid;gap:.6rem;max-width:52rem;margin-inline:auto}
+.faq details{background:var(--flaeche-alt)}
+.sektion--alt .faq details{background:var(--flaeche)}
+.sektion--hell .faq details{background:var(--weiss)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.15rem 1.4rem;font-weight:700;min-height:3.5rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--schrift-titel);font-weight:900;font-size:1.6rem;line-height:1;color:var(--akzent);flex:none}
+.sektion--hell .faq summary::after{color:var(--akzent-auf-hell)}
+.faq details[open] summary::after{content:"\2212"}
+.faq details>div{padding:0 1.4rem 1.4rem;color:var(--text-leise);max-width:62ch}
+.sektion--hell .faq details>div{color:var(--text-leise-auf-hell)}
+
+/* Abschlussfläche in Gold, eine Aussage, ein Knopf */
+.abschluss{background:var(--akzent);color:var(--akzent-text);padding:clamp(2rem,5vw,4.5rem);display:grid;gap:1.5rem 3rem}
+@media (min-width:56em){.abschluss{grid-template-columns:1.2fr .8fr;align-items:center}}
+.abschluss h2{font-size:var(--h2);max-width:14ch}
+.abschluss p{max-width:42ch;font-weight:500}
+.abschluss .eyebrow{color:var(--akzent-text)}
+.abschluss .knopf{background:var(--akzent-text);color:var(--akzent)}
+.abschluss .knopf:hover{background:#000}
+.abschluss__aktion{display:flex;gap:.8rem;flex-wrap:wrap}
+.abschluss .knopf--rand{background:transparent;color:var(--akzent-text);box-shadow:inset 0 0 0 2px var(--akzent-text)}
+.abschluss .knopf--rand:hover{background:var(--akzent-text);color:var(--akzent)}
+
+/* Formularfelder */
+.feld{display:grid;gap:.4rem;margin-bottom:1rem}
+.feld label{font-weight:600;font-size:var(--text-s)}
+.feld input,.feld select,.feld textarea{font:inherit;color:var(--text);background:var(--flaeche);border:0;box-shadow:inset 0 0 0 2px var(--feld-rand);padding:.85rem 1rem;min-height:3rem;border-radius:0;width:100%}
+.feld input:focus-visible,.feld select:focus-visible{outline:3px solid var(--akzent);outline-offset:2px}
+.hilfe{font-size:var(--text-s);color:var(--text-leise)}
+.meldung{padding:1rem 1.25rem;background:var(--akzent);color:var(--akzent-text);font-weight:600}
+[hidden]{display:none!important}
+
+/* Fuß mit Newsletter und Linkspalten */
+.fuss{padding-block:var(--raum) 2rem;background:var(--flaeche-alt)}
+.fuss__raster{display:grid;gap:2.5rem 3rem}
+@media (min-width:56em){.fuss__raster{grid-template-columns:1.1fr 2fr}}
+.fuss h2{font-size:clamp(1.5rem,1rem + 1.5vw,2.25rem);max-width:18ch}
+.fuss__news{display:flex;gap:.6rem;margin-top:1.5rem;flex-wrap:wrap}
+.fuss__news input{flex:1 1 14rem;font:inherit;color:var(--text);background:var(--flaeche);border:0;box-shadow:inset 0 0 0 2px var(--feld-rand);padding:.85rem 1rem;min-height:3rem;border-radius:0}
+.fuss__spalten{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem 1.5rem}
+@media (min-width:44em){.fuss__spalten{grid-template-columns:repeat(4,1fr)}}
+.fuss h3{font-family:var(--schrift-kopf);font-weight:600;font-size:.95rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text-leise);margin-bottom:.9rem}
+.fuss li{margin-bottom:.35rem}
+.fuss li a{display:inline-block;padding:.3rem 0;transition:color var(--dauer-kurz)}
+.fuss li a:hover{color:var(--akzent)}
+.fuss__unten{margin-top:3rem;display:flex;gap:1rem 2rem;flex-wrap:wrap;justify-content:space-between;font-size:var(--text-s);color:var(--text-leise)}
+
+/* Aus t301 und t302 übernommen: Logoband, Bühne, Quiz, Passt oder passt nicht */
+.logoband{margin-top:clamp(3rem,6vw,5rem);--band-abstand:4rem}
+.logoband li{font-family:var(--schrift-kopf);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:1.4rem;color:var(--text-leise);display:inline-flex;align-items:center;gap:.7rem;white-space:nowrap}
+.logoband li::before{content:"";width:.7rem;height:.7rem;background:var(--feld-rand)}
+.buehne{position:relative;margin-top:clamp(3rem,6vw,5rem);aspect-ratio:16/9;background:linear-gradient(135deg,#1a1a1a 0%,#262626 55%,#1a1a1a 100%);display:grid;place-items:center;overflow:hidden}
+.buehne::before{content:"";position:absolute;left:8%;bottom:0;width:26%;height:62%;background:#2a2a2a}
+.buehne::after{content:"";position:absolute;left:11%;bottom:60%;width:20%;aspect-ratio:1;background:#333}
+.buehne__spiel{position:relative;z-index:1;width:5rem;height:5rem;background:var(--akzent);color:var(--akzent-text);display:grid;place-items:center;transition:background var(--dauer-kurz),transform var(--dauer-kurz)}
+.buehne__spiel:hover{background:var(--akzent-hover);transform:scale(1.05)}
+.buehne__spiel svg{width:2rem;height:2rem}
+.buehne__legende{position:absolute;left:1.25rem;bottom:1rem;z-index:1;font-size:var(--text-s);color:var(--text-leise)}
+.stimmen__kopf{display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap;margin-bottom:2rem}
+.stimmen__zaehler{font-family:var(--schrift-kopf);font-weight:600;letter-spacing:.14em;color:var(--text-leise)}
+.stimmen__zaehler b{color:var(--text)}
+.pfeile{display:flex;gap:.5rem}
+.pfeile button{width:3rem;height:3rem;background:var(--flaeche-alt);display:grid;place-items:center;transition:background var(--dauer-kurz),color var(--dauer-kurz)}
+.pfeile button:hover{background:var(--akzent);color:var(--akzent-text)}
+.pfeile svg{width:1.2rem;height:1.2rem}
+.js .pfeile{display:flex}.pfeile{display:none}
+.stimme{background:var(--flaeche-alt);padding:1.5rem;display:flex;flex-direction:column;gap:1.25rem;min-height:18rem}
+.stimme__quelle{display:flex;justify-content:space-between;font-size:var(--text-s);color:var(--text-leise)}
+.stimme blockquote{font-size:1.05rem;flex:1}
+.stimme footer{font-size:var(--text-s);color:var(--text-leise)}
+.stimme footer strong{color:var(--text);display:block}
+.stimme--video{background:var(--akzent);color:var(--akzent-text);justify-content:space-between}
+.stimme--video .stimme__quelle,.stimme--video footer,.stimme--video footer strong{color:var(--akzent-text)}
+.stimme--video .buehne__spiel{background:var(--akzent-text);color:var(--akzent);width:3.5rem;height:3.5rem}
+.stimme--video .buehne__spiel svg{width:1.4rem;height:1.4rem}
+.quiz{max-width:40rem;margin-inline:auto;text-align:center}
+.quiz__fortschritt{display:grid;grid-template-columns:repeat(4,1fr);gap:.4rem;margin:2rem 0 1.5rem}
+.quiz__fortschritt i{height:.4rem;background:var(--flaeche-alt)}
+.quiz__fortschritt i.an{background:var(--akzent)}
+.quiz fieldset{border:0;margin:0;padding:0;text-align:left}
+.quiz legend{font-family:var(--schrift-titel);font-weight:900;font-size:var(--h3);margin-bottom:1.25rem;text-align:center;width:100%}
+.quiz__schritt-nr{display:block;text-align:center;font-family:var(--schrift-kopf);font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--akzent);margin-bottom:.5rem}
+.wahl{display:grid;gap:.6rem}
+.wahl label{display:flex;align-items:center;gap:1rem;padding:1rem 1.25rem;background:var(--flaeche-alt);cursor:pointer;min-height:3.5rem;font-weight:600;transition:background var(--dauer-kurz)}
+.wahl label:hover{background:#222}
+.wahl input{appearance:none;width:1.25rem;height:1.25rem;background:var(--flaeche);box-shadow:inset 0 0 0 2px var(--feld-rand);flex:none;margin:0}
+.wahl input:checked{background:var(--akzent);box-shadow:inset 0 0 0 2px var(--akzent)}
+.wahl label:has(input:checked){box-shadow:inset 0 0 0 2px var(--akzent)}
+.wahl input:focus-visible{outline:3px solid var(--akzent);outline-offset:3px}
+.quiz__aktion{display:flex;justify-content:space-between;gap:1rem;margin-top:1.5rem}
+.js .quiz [data-schritt][hidden]{display:none}
+.passt{display:grid;gap:1rem}
+.passt__tafel{padding:clamp(1.5rem,3vw,2.25rem);display:grid;gap:1.1rem;align-content:start}
+.passt__tafel--ja{background:var(--akzent);color:var(--akzent-text)}
+.passt__tafel--nein{background:var(--flaeche-alt)}
+.passt h3{font-size:1.5rem}
+.passt li{display:flex;gap:.8rem;align-items:flex-start}
+.passt li svg{width:1.3rem;height:1.3rem;flex:none;margin-top:.2rem}
+.passt__tafel--nein li{color:var(--text-leise)}
+.passt__tafel--nein li svg{color:var(--text-leise)}
+.passt ul{display:grid;gap:.8rem}
+/* ===== t303 Lead Magnet Seite: Held mit Dokumentstapel, drei Hebel, Zahlenstimmen, Bausteine, Belege, Passt oder passt nicht, Quiz als Formular ===== */
+.held3{padding-top:8.5rem;padding-bottom:clamp(2rem,5vw,4rem)}
+.held3__raster{display:grid;gap:2.5rem 4rem;align-items:center}
+@media (min-width:64em){.held3__raster{grid-template-columns:1.1fr .9fr}}
+.held3 h1{font-size:clamp(2.1rem,1.1rem + 4vw,4.25rem);margin:1rem 0 1.25rem;max-width:17ch}
+.held3 h1 em{font-style:normal;color:var(--akzent)}
+.held3 .lead{font-size:var(--text-l);color:var(--text-leise);max-width:46ch;margin-bottom:1.5rem}
+.held3 .punkte{margin-bottom:1.75rem}
+.stapel{position:relative;aspect-ratio:5/4;max-width:34rem;margin-inline:auto;width:100%}
+.stapel__blatt{position:absolute;background:var(--flaeche-alt);padding:1.25rem;display:grid;gap:.45rem;align-content:start}
+.stapel__blatt i{display:block;height:.5rem;background:#3a3a3a}
+.stapel__blatt i:nth-child(1){width:42%;background:var(--akzent)}.stapel__blatt i:nth-child(2){width:92%}.stapel__blatt i:nth-child(3){width:78%}.stapel__blatt i:nth-child(4){width:86%}.stapel__blatt i:nth-child(5){width:60%}
+.stapel__blatt:nth-child(1){inset:0 22% 18% 0;background:#202020}
+.stapel__blatt:nth-child(2){inset:10% 0 8% 18%;background:#2a2a2a}
+.stapel__video{position:absolute;inset:34% 4% 0 30%;background:var(--flaeche);display:grid;place-items:center;box-shadow:0 0 0 .5rem var(--flaeche-alt)}
+.stapel__video .buehne__spiel{position:static;width:4rem;height:4rem}
+.hebel{display:grid;gap:1rem}
+@media (min-width:56em){.hebel{grid-template-columns:repeat(3,1fr)}}
+.hebel .karte{display:flex;flex-direction:column;gap:1rem}
+.hebel__bild{aspect-ratio:16/10;background:var(--flaeche);position:relative;overflow:hidden}
+.hebel__bild svg{position:absolute;inset:0;width:100%;height:100%}
+.hebel h3{font-size:1.2rem}
+.hebel p{color:var(--text-leise)}
+.zahlenstimmen{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:1rem}
+.zahlenstimmen>*{flex:0 0 min(80%,17rem);scroll-snap-align:start}
+@media (min-width:72em){.zahlenstimmen{display:grid;grid-template-columns:repeat(4,1fr);overflow:visible}.zahlenstimmen>*{flex:none}}
+.zs{background:var(--flaeche-alt);display:flex;flex-direction:column;gap:1rem;padding:1.25rem;min-height:21rem}
+.zs__bild{aspect-ratio:4/3;background:linear-gradient(160deg,#2f2f2f,#1b1b1b);position:relative}
+.zs__bild::before{content:"";position:absolute;left:34%;top:14%;width:32%;aspect-ratio:1;background:#484848}
+.zs__bild::after{content:"";position:absolute;left:18%;right:18%;bottom:0;height:40%;background:#3a3a3a}
+.zs blockquote{font-size:var(--text-s);color:var(--text-leise);flex:1}
+.zs footer{font-size:var(--text-s)}
+.zs footer b{display:block}
+.zs__werte{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.zs__werte div{background:var(--flaeche);padding:.6rem .75rem}
+.zs__werte strong{display:block;font-family:var(--schrift-titel);font-weight:900;font-size:1.25rem;color:var(--akzent)}
+.zs__werte span{font-size:.78rem;color:var(--text-leise)}
+.bausteine{display:grid;gap:1rem}
+@media (min-width:44em){.bausteine{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:72em){.bausteine{grid-template-columns:repeat(4,1fr)}}
+.baustein{display:flex;flex-direction:column;gap:.9rem}
+.baustein__nr{font-family:var(--schrift-kopf);font-weight:600;letter-spacing:.14em;color:var(--akzent)}
+.baustein__bild{aspect-ratio:4/3;background:var(--flaeche);display:grid;gap:.4rem;padding:1rem;align-content:center}
+.baustein__bild i{display:block;height:.55rem;background:#3a3a3a}
+.baustein__bild i:nth-child(odd){width:70%}.baustein__bild i:nth-child(even){width:90%}.baustein__bild i:first-child{background:var(--akzent);width:40%}
+.baustein h3{font-size:1.1rem}
+.baustein p{color:var(--text-leise);font-size:var(--text-s)}
+.belege{display:grid;gap:1rem}
+@media (min-width:44em){.belege{grid-template-columns:repeat(3,1fr)}}
+.beleg{display:flex;flex-direction:column;gap:.9rem}
+.beleg__bild{aspect-ratio:16/10;background:var(--flaeche-alt);padding:1rem;display:flex;align-items:end;gap:.35rem}
+.beleg__bild i{flex:1;background:#3a3a3a}
+.beleg__bild i:nth-child(n+4){background:var(--akzent)}
+.beleg h3{font-size:1.05rem}
+.beleg p{color:var(--text-leise);font-size:var(--text-s)}
+.erfahrung{display:grid;gap:1.5rem 3rem;align-items:end}
+@media (min-width:56em){.erfahrung{grid-template-columns:1.5fr 1fr 1fr}}
+.erfahrung h2{font-size:clamp(1.6rem,1.1rem + 2vw,2.75rem);max-width:20ch}
+.ueber{display:grid;gap:2rem 4rem;align-items:center}
+@media (min-width:56em){.ueber{grid-template-columns:.9fr 1.1fr}}
+.ueber__bild{aspect-ratio:4/3;background:linear-gradient(160deg,#2e2e2e,#1a1a1a);position:relative}
+.ueber__bild::before{content:"";position:absolute;inset:auto 10% 0 10%;height:46%;background:#383838}
+.ueber__bild::after{content:"";position:absolute;left:18%;top:22%;width:12%;aspect-ratio:1;background:#4a4a4a;box-shadow:12rem 1.5rem 0 #4a4a4a,6rem -1rem 0 #4a4a4a}
+.ueber h2{font-size:var(--h2);max-width:14ch;margin:1rem 0}
+.ueber p{color:var(--text-leise);max-width:50ch;margin-bottom:1rem}
+.formular-karte{display:grid;gap:2rem 4rem;align-items:center}
+@media (min-width:56em){.formular-karte{grid-template-columns:1fr 1fr}}
+.formular-karte h2{font-size:var(--h2);max-width:12ch}
+.formular-karte>div>p{color:var(--text-leise);margin-top:1rem;max-width:40ch}
+.quiz--karte{background:var(--flaeche-alt);padding:clamp(1.25rem,3vw,2rem);text-align:left;margin:0;max-width:none}
+.quiz--karte legend{text-align:left;font-size:1.3rem}
+.quiz--karte .quiz__schritt-nr{text-align:left}
+@media (min-width:56em){.passt{grid-template-columns:1fr 1fr}}
+
+/* Telefon in der Kopfleiste, Feldhinweis */
+.kopf__tel{display:none;align-items:center;gap:.5rem;font-weight:600;font-size:.95rem;white-space:nowrap;color:var(--text)}
+.kopf__tel svg{width:1.1rem;height:1.1rem;color:var(--akzent)}
+@media (min-width:72em){.kopf{width:min(100% - 2rem,70rem)}.kopf__tel{display:inline-flex}.kopf__nav{margin-left:auto}.kopf .knopf{margin-left:0}}
+.feld__hinweis{display:block;margin-top:.35rem;font-size:var(--text-s);color:var(--text-leise)}
+.fuss__unten a{color:var(--text);text-decoration:underline;text-underline-offset:.2em}
