@@ -291,3 +291,11 @@ test('farbiger Verlauf über einem Bild wird gemeldet, schwarzer nicht', () => {
   assert.ok(!regeln(quelleAnalysieren('.held::after { background: linear-gradient(95deg, rgba(0, 0, 0, 0.88), rgba(0, 0, 0, 0.1)); }')).includes('farbverlauf'));
   assert.ok(!regeln(quelleAnalysieren('.held::after { background: linear-gradient(#000, #111); }')).includes('farbverlauf'));
 });
+
+test('Unterzeile unter jeder Ueberschrift ist ein Fehler, einzelne sind erlaubt', () => {
+  const sek = (u) => `<section><h2>Was wir bauen</h2>${u ? '<p>Hier erfahren Sie alles über unsere Leistungen für Sie.</p>' : ''}<div>Inhalt</div></section>`;
+  const seite = (n, mit) => `<body><header><h1>Titel</h1><p>Ein kurzer Satz zum Versprechen.</p></header>${Array.from({ length: n }, (_, i) => sek(i < mit)).join('')}</body>`;
+  assert.deepEqual(regeln(seiteAnalysieren(seite(6, 6)).fehler), ['unterzeile-quote']);
+  assert.deepEqual(regeln(seiteAnalysieren(seite(6, 1)).fehler), []);
+  assert.deepEqual(regeln(seiteAnalysieren(seite(6, 0)).fehler), []);
+});

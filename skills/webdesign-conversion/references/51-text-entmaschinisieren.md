@@ -180,7 +180,7 @@ Ein einzelnes Muster beweist wenig, die Häufung auf einer Seite und die Wiederh
 | **„Seit [Jahr]" überall** | in Kopf, Held, Über uns und Fuß | einmal, dort, wo es zählt | von Hand |
 | **Beweiszahlen ohne Quelle** | „98 % zufrieden", „über 500 Projekte", rund und glatt | nur Zahlen des Briefs, mit Einheit, im Satz | `deslop-check.mjs` (Runde Kundenzahl) zum Teil |
 | **Gleichmaß** | jede Karte gleich lang, jeder Absatz derselbe Bogen | Worte dort, wo der Brief am meisten weiß; ein Abschnitt darf lang sein, einer zwei Zeilen | von Hand |
-| **Ungeschriebener Mikrotext** | handgeschliffener Held über einer Standardfehlermeldung und einem Standarddank | beides im Register des Kunden schreiben (`formulare-und-resend.md`) | von Hand |
+| **Ungeschriebener Mikrotext** | handgeschliffener Held über einer Standardfehlermeldung und einem Standarddank | beides im Register des Kunden schreiben (`formulare-und-mailversand.md`) | von Hand |
 | **Seitenerzählung** | „Auf dieser Seite finden Sie", „Im Folgenden zeigen wir", „Hier sind drei Gründe" | den Inhalt direkt sagen | `deslop-check.mjs` (Seitenerzählung) |
 | **Veraltetes Jahr** | Copyright ein Jahr zurück | aktuelles Jahr oder ein Bereich bis heute | `pruefe-aktualitaet.mjs` |
 

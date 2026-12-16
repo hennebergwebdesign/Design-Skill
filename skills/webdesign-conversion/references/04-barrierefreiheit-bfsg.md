@@ -186,7 +186,7 @@ Grund für die Aufnahme: Die Kriterien kosten beim Bau fast nichts und fallen so
 | Anmeldung (3.3.8) | AA | Passwortmanager und Einfügen sind erlaubt, Rätsel oder Abtippen von Zeichen sind nicht die einzige Hürde. Betrifft Kundenportale | Anmeldung mit einem Passwortmanager |
 | Automatisch Wechselndes (2.2.2) | A | Zurück, Weiter und Pause. Es hält an bei Fokus und Hover und bei `prefers-reduced-motion` | Karussell mit Tab und Maus prüfen |
 
-Formularregeln aus derselben Quelle (Fokus nach Fehlern, Eingaben erhalten, Einfügen) stehen in `../../agentur-website-builder/references/formulare-und-resend.md`, Abschnitt Fehlerführung.
+Formularregeln aus derselben Quelle (Fokus nach Fehlern, Eingaben erhalten, Einfügen) stehen in `../../agentur-website-builder/references/formulare-und-mailversand.md`, Abschnitt Fehlerführung.
 
 ## Prüfwerkzeuge
 

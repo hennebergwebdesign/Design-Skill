@@ -137,7 +137,7 @@ export function seiteBasisAnalysieren(html, datei = '') {
   // 11 Einfuegen blockiert: onpaste, das abbricht, an einem Eingabefeld (Passwortmanager, WCAG 3.3.8)
   const gesperrt = [...tagsFinden(sauber, 'input'), ...tagsFinden(sauber, 'textarea')]
     .filter((t) => /\bonpaste\b/i.test(Object.keys(t.a).join(' ')) && /return\s+false|preventDefault/i.test(t.a.onpaste || ''));
-  if (gesperrt.length) w('einfuegen-gesperrt', `${gesperrt.length} Feld${gesperrt.length > 1 ? 'er' : ''} blockier${gesperrt.length > 1 ? 'en' : 't'} das Einfügen (onpaste)`, 'onpaste entfernen. Passwortmanager und Bestätigungscodes brauchen Einfügen (formulare-und-resend.md, Fehlerführung).');
+  if (gesperrt.length) w('einfuegen-gesperrt', `${gesperrt.length} Feld${gesperrt.length > 1 ? 'er' : ''} blockier${gesperrt.length > 1 ? 'en' : 't'} das Einfügen (onpaste)`, 'onpaste entfernen. Passwortmanager und Bestätigungscodes brauchen Einfügen (formulare-und-mailversand.md, Fehlerführung).');
 
   return { fehler, warnungen };
 }

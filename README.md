@@ -10,7 +10,7 @@ Zwei Claude-Skills in einem Plugin, für conversion-orientiertes Webdesign im DA
 Das Regelwerk vereint mehrere öffentliche Design- und Animations-Skills mit dem
 Website-Conversion-Playbook, den rechtlichen Pflichten (DSGVO, DDG, BFSG) und den
 Hausstandards aus produktiven Astro-Projekten. Der Bauablauf setzt darauf auf und schreibt
-den Agenturstack fest: Astro auf Cloudflare Pages, Formulare über Resend und Turnstile,
+den Agenturstack fest: Astro 7 auf Cloudflare (Worker oder Pages), Formulare über den eigenen Mail Service und Turnstile,
 eigenes Consent Banner, Google Bewertungen, optional ein Leadsystem mit Dashboard.
 
 Beide gehören zusammen. Der Bauablauf verweist an jeder inhaltlichen Stelle in das
@@ -47,7 +47,7 @@ prüfen mit Werkzeug, übergeben mit Abschlussbericht. Der häufigste Grund für
 nachgearbeitet werden muss, ist nicht fehlendes Wissen, sondern eine übersprungene Phase.
 
 **Fester Agenturstack statt Entscheidung pro Projekt.** Astro auf Cloudflare Pages,
-Formulare über Resend mit Turnstile, Honigtopf, Zeitfeld und Rate Limit, eigenes Consent
+Formulare über den eigenen Mail Service (Einrichtung per Skript) mit Turnstile, Honigtopf, Zeitfeld und Rate Limit, eigenes Consent
 Banner mit echter Skriptblockierung, Google Bewertungen serverseitig über die Places API mit
 KV-Cache, optional ein Leadsystem auf D1 mit schlankem Dashboard. Zu jedem Punkt liegt
 einsatzfertiger Code bei, keine Beschreibung.
@@ -175,7 +175,7 @@ skills/
    │  ├─ stack-und-deployment.md    Node, Astro, wrangler.toml, Variablen, Git, Budget
    │  ├─ referenzen-und-auswahl.md  Rangfolge der Quellen, Ausgangsliste, Seitenaufbau
    │  ├─ copy-im-kundenprojekt.md   gelieferte Texte, Copy-Vorschläge kennzeichnen
-   │  ├─ formulare-und-resend.md    Serverroute, Honigtopf, Turnstile, Rate Limit, Zustände
+   │  ├─ formulare-und-mailversand.md    Serverroute, Honigtopf, Turnstile, Rate Limit, Zustände
    │  ├─ leadsystem-dashboard.md    D1-Schema, Dashboard, Anmeldung, Löschfrist
    │  ├─ consent-und-dienste.md     Eigenbau, fünf Kategorien, Consent Mode, Dienstekatalog
    │  ├─ google-bewertungen.md      Places API serverseitig, KV-Cache, Darstellung

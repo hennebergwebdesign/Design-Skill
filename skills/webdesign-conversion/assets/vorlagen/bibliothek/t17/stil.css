@@ -16,7 +16,6 @@ main p{color:var(--text-leise)}
 
 /* Bausteine */
 .kicker{display:flex;align-items:center;gap:.6rem;margin-bottom:1rem;font-size:1rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--text-leise)}
-.kicker::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:currentColor;flex:none}
 .kicker--hell{color:var(--text-leise-dunkel)}
 .mitte-kopf{max-width:46rem;margin:0 auto clamp(2rem,5vw,3.5rem);text-align:center}
 .mitte-kopf .kicker{justify-content:center}

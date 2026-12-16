@@ -2,7 +2,6 @@
 :root{--rand-innen:clamp(1.25rem,4vw,3.5rem)}
 body{background:var(--flaeche)}
 .kicker{display:inline-flex;align-items:center;gap:.6rem;font-size:1rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ziegel)}
-.kicker::before{content:"";width:.55rem;height:.55rem;border-radius:50%;background:currentColor}
 .kicker--hell{color:var(--ziegel-leise)}
 .knopf--hell{background:color-mix(in srgb,#fff 14%,transparent);color:var(--text-auf-dunkel);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,#fff 55%,transparent)}
 .knopf--hell:hover{background:color-mix(in srgb,#fff 24%,transparent)}

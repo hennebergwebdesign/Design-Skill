@@ -14,7 +14,6 @@ h3{font-size:var(--h3);line-height:1.15;font-weight:500}
 
 /* Kicker: runder Punkt, kein Strich, keine Pille */
 .kicker{display:inline-flex;align-items:center;gap:.6rem;font-size:1rem;font-weight:600;color:var(--text)}
-.kicker::before{content:"";width:.6rem;height:.6rem;border-radius:50%;background:var(--signal);box-shadow:0 0 0 2px var(--text);flex:none}
 .kicker--dunkel{color:var(--text-auf-dunkel)}
 .kicker--dunkel::before{box-shadow:none}
 

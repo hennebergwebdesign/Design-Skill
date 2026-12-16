@@ -16,7 +16,6 @@ p{color:var(--text-leise)}
 
 /* Kicker: schlichter Text mit rundem Punkt */
 .kicker{display:flex;align-items:center;gap:.6rem;font-size:var(--text-m);font-weight:600;color:var(--text);margin-bottom:1.25rem}
-.kicker::before{content:"";width:.55rem;height:.55rem;border-radius:50%;background:var(--akzent);flex:none}
 
 /* Knopf mit Pfeilkreis */
 .knopf{padding:.5rem .5rem .5rem 1.4rem;min-height:3rem;line-height:1.2}

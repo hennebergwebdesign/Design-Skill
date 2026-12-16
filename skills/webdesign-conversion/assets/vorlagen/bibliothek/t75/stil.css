@@ -15,7 +15,6 @@ h2{font-size:var(--h2-m);line-height:1.08}
 .knopf--dunkel:hover{background:var(--akzent)}
 .knopf--voll{width:100%}
 .kicker{display:inline-flex;align-items:center;gap:.6rem;font-size:1rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--akzent)}
-.kicker::before{content:"";width:.6rem;height:.6rem;border-radius:50%;background:currentColor;flex:none}
 .kicker--rot,.held .kicker{color:var(--text-auf-dunkel)}
 .held .kicker::before{background:var(--akzent)}
 .held .kicker::before{box-shadow:0 0 0 .2rem #fff}

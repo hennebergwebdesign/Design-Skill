@@ -17,7 +17,7 @@ Der wichtigste Unterschied im ganzen Skill. Alles Weitere hängt daran.
 ### Homepage
 
 Unternehmensauftritt, mehrere Seiten oder Onepager, Ziel ist Sichtbarkeit, Vertrauen und
-Kontaktanfragen. Kontaktformular versendet per Resend, es wird **nichts gespeichert**, kein
+Kontaktanfragen. Kontaktformular versendet über den Mail Service, es wird **nichts gespeichert**, kein
 Dashboard, keine Datenbank. Das ist der Standardfall. Playbook:
 `../../webdesign-conversion/playbooks/homepage.md`.
 

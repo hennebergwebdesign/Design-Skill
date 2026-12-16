@@ -150,7 +150,7 @@ Seite mit zehn Ideen.
 | Landingpage mit hoher Hürde | `45-huerde-laenge-und-leserfuehrung.md` |
 | Text muss geschrieben werden | `12-copywriting.md`, `51-text-entmaschinisieren.md` |
 | Scroll Erlebnis, Video, 3D gewünscht | `50-…`, `38-…`, `54-…` |
-| Formular, Lead, Zahlung, Tracking | Bauablauf `formulare-und-resend.md`, `zahlungen-umsetzung.md`, `tracking-einbauen.md` |
+| Formular, Lead, Zahlung, Tracking | Bauablauf `formulare-und-mailversand.md`, `zahlungen-umsetzung.md`, `tracking-einbauen.md` |
 | Lokale Sichtbarkeit, Standorte | `46-lokale-sichtbarkeit.md`, `31-ki-sichtbarkeit-geo.md` |
 | Fertige Seite wirkt generisch | `55-…`, `pruefe-slop.mjs` |
 | Neue Branche ohne Profil | Profil in `assets/branchenprofile.json` ergänzen (Abschnitt 7) |

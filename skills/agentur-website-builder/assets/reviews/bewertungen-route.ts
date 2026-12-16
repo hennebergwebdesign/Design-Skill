@@ -5,6 +5,7 @@
  * Bindings: KV Namespace REVIEWS_CACHE, Secret GOOGLE_PLACES_API_KEY, PUBLIC_GOOGLE_PLACE_ID.
  */
 import type { APIRoute } from 'astro';
+import { env as workerEnv } from 'cloudflare:workers';
 
 export const prerender = false;
 
@@ -15,8 +16,10 @@ const LETZTER_STAND = 'google-bewertungen-fallback';
 type Bewertung = { autor: string; sterne: number; text: string; zeit: number; relativ: string };
 type Ergebnis = { schnitt: number; anzahl: number; profil: string; bewertungen: Bewertung[]; stand: string };
 
-export const GET: APIRoute = async ({ locals }) => {
-  const env = (locals as any).runtime?.env ?? import.meta.env;
+export const GET: APIRoute = async () => {
+  // Secrets und Bindings aus dem Worker, lokal aus .dev.vars. Nie Astro.locals.runtime
+  // (seit Astro 6 entfernt) und nie { ...import.meta.env } (landet sonst im Bundle).
+  const env = workerEnv as Record<string, any>;
   const kv = env.REVIEWS_CACHE;
 
   const zwischenspeicher = kv ? await kv.get(CACHE_SCHLUESSEL, 'json') : null;

@@ -88,5 +88,5 @@ Der Katalog hat kein eigenes Skript, weil sich das meiste nur im Browser zeigt. 
 - Design und Eingabe: `02-design-ux.md`, `06-conversion-architektur.md`
 - Barrierefreiheit: `04-barrierefreiheit-bfsg.md`
 - Drittanbieter vor Consent: `07-recht-dsgvo.md`
-- Formularvorlage: `../../agentur-website-builder/references/formulare-und-resend.md`
+- Formularvorlage: `../../agentur-website-builder/references/formulare-und-mailversand.md`
 - Bewegung: `30-motion-pruefung.md`

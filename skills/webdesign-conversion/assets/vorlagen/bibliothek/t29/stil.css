@@ -8,7 +8,6 @@ h3{font-size:clamp(1.3rem,1.1rem + .8vw,1.75rem);letter-spacing:-.035em}
 .zahl{font-family:var(--schrift-titel);font-weight:850;letter-spacing:-.04em}
 mark{background:var(--gelb-tief);color:var(--text);padding:0 .15em;border-radius:.2em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .kicker{display:inline-flex;align-items:center;gap:.55rem;font-size:1rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
-.kicker::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--akzent);flex:none}
 
 /* Knöpfe: weiße Pille mit Pfeilkreis */
 .knopf--pille{background:#fff;color:var(--text);padding:.4rem 1.4rem .4rem .4rem;box-shadow:0 1px 0 var(--linie),0 8px 20px color-mix(in srgb,var(--flaeche-dunkel) 10%,transparent)}

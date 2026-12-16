@@ -7,7 +7,6 @@ h2{font-size:var(--h2-m)}
 h3{font-size:var(--h3)}
 .zahl{font-family:var(--schrift-titel);font-weight:600;letter-spacing:-.02em}
 .kicker{display:inline-flex;align-items:center;gap:.6rem;font-size:1rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--akzent-tief)}
-.kicker::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:currentColor;flex:none}
 
 /* Knöpfe */
 .knopf{justify-content:center;text-align:center}

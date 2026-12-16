@@ -72,6 +72,7 @@ const SCHLUESSEL = [
   { regel: 'schluessel-aws', re: /\bAKIA[0-9A-Z]{16}\b/, name: 'AWS Zugangsschlüssel' },
   { regel: 'schluessel-github', re: /\b(?:ghp|gho|ghs|ghu)_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,}/, name: 'GitHub Token' },
   { regel: 'schluessel-resend', re: /\bre_[A-Za-z0-9]{20,}/, name: 'Resend API-Schlüssel' },
+  { regel: 'schluessel-mailservice-admin', re: /\bti_admin_[A-Za-z0-9_-]{16,}/, name: 'Admin Zugang des That\'s it. Mail Service' },
   { regel: 'schluessel-slack', re: /\bxox[baprs]-[A-Za-z0-9-]{10,}/, name: 'Slack Token' },
   { regel: 'schluessel-privat', re: /-----BEGIN (?:RSA |EC |OPENSSH |DSA |)PRIVATE KEY-----/, name: 'Privatschlüssel' },
 ];
@@ -180,7 +181,7 @@ export function dateiAnalysieren(rel, inhalt, optionen = {}) {
 
   /* 15 Formularroute ohne Missbrauchsschutz */
   if (istCode && /(?:^|\/)(?:pages\/api|functions)\//.test(rel) && /(?:request|req)\.(?:formData|json)\s*\(/.test(code) && !/turnstile/i.test(code) && !/whsec|stripe-signature|constructEvent/i.test(code)) {
-    add('warnung', 'formularroute-ohne-schutz', 1, 'Route liest Eingaben und verwendet kein Turnstile', 'Ein öffentliches Formular ohne Missbrauchsschutz wird als Spamschleuder benutzt. Turnstile serverseitig prüfen, dazu ein Honigtopf und eine Ursprungsprüfung (formulare-und-resend.md).');
+    add('warnung', 'formularroute-ohne-schutz', 1, 'Route liest Eingaben und verwendet kein Turnstile', 'Ein öffentliches Formular ohne Missbrauchsschutz wird als Spamschleuder benutzt. Turnstile serverseitig prüfen, dazu ein Honigtopf und eine Ursprungsprüfung (formulare-und-mailversand.md).');
   }
 
   if (stripe && istCode) befunde.push(...stripeDateiAnalysieren(rel, inhalt, code));

@@ -1,7 +1,7 @@
 # Leadsystem und Dashboard
 
 Nur bauen, wenn im Intake ausdrücklich bestätigt. Ohne Bestätigung versendet das Formular
-nur, siehe `formulare-und-resend.md`.
+nur, siehe `formulare-und-mailversand.md`.
 
 ## Inhalt
 

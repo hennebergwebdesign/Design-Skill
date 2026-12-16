@@ -175,5 +175,5 @@ Zählmeldung. Ändert sich eine serverseitige Prüfung, zieht dieser Abschnitt m
 * Was gemessen wird, Reviews, A/B-Tests: `13-messung-optimierung.md`
 * Einwilligung, Auftragsverarbeitung, Datenschutzerklärung: `07-recht-dsgvo.md`, `../../agentur-website-builder/references/consent-und-dienste.md`
 * Sicherheit der Zugangsschlüssel und Formularrouten: `52-sicherheit-der-kundenseite.md`
-* Formular, Turnstile, Mail: `../../agentur-website-builder/references/formulare-und-resend.md`
+* Formular, Turnstile, Mail: `../../agentur-website-builder/references/formulare-und-mailversand.md`
 * Ablauf und Vorlagen: `../../agentur-website-builder/references/tracking-einbauen.md`

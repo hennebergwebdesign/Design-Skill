@@ -6,7 +6,6 @@ h2{font-size:var(--h2-m);line-height:1.08}
 h3{font-size:var(--h3);line-height:1.2}
 .kopf :focus-visible,.held :focus-visible,.aktion__links :focus-visible,.leistungen :focus-visible,.fuss :focus-visible,.news-streifen :focus-visible,.kachel :focus-visible,.aktion__panel :focus-visible,.kopf__nav :focus-visible,.schritt :focus-visible{outline-color:var(--signal)}
 .kicker{display:inline-flex;align-items:center;gap:.6rem;font-size:1rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--akzent);margin-bottom:1rem}
-.kicker::before{content:"";flex:none;width:.5rem;height:.5rem;border-radius:50%;background:var(--signal)}
 .kicker--dunkel{color:var(--akzent-hell)}
 
 /* Knöpfe: eckig, kräftig, Hauptknopf in Signalgelb auf dunklem Grund */

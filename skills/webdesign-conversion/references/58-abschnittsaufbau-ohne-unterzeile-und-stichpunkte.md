@@ -93,7 +93,7 @@ Auswahl nach Aufgabe: die Aufgabe der Sektion in einem Satz nennen (zeigt Beleg,
 4. Wie viele Icons stehen in gleicher Größe nebeneinander vor Kartentiteln? Soll: keine Reihe, außer die Icons unterscheiden die Karten.
 5. Folgen zwei Sektionen mit derselben Form aufeinander? Soll: nein.
 
-**Geprüft:** bisher von Hand. Ein Prüfskript (Unterzeile nach H2, Zahl der `li` je Sektion) fehlt und ist unter `docs/OFFENE-PUNKTE.md` vermerkt. Bis dahin ist dieses Kapitel eine Selbstprüfung, keine harte Grenze.
+**Geprüft:** Frage 2 (Unterzeile je Sektion) misst `scripts/pruefe-geschmack.mjs` als Regel `unterzeile-quote` am gerenderten HTML und meldet einen Fehler (nur Absätze bis 25 Wörter direkt nach h2 oder h3, ab vier Sektionen). Die Fragen 1 und 3 bis 5 (Liste, Icons, gleiche Form) sind weiter Handprobe, ein Skript dafür fehlt (`docs/OFFENE-PUNKTE.md`). Der Satz „keine Zierzeichen vor Überschriften“ ist harte Grenze und wird von `pruefe-striche.mjs` geprüft.
 
 ## Verwandte Kapitel
 

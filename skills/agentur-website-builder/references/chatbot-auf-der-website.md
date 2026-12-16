@@ -89,7 +89,7 @@ ergänzt wurde. Ein Ergebnis, das nicht getestet wurde, steht als ungeprüft dor
 
 ## 7. Technischer Schutz
 
-Dieselben Maßnahmen wie beim Kontaktformular, siehe `formulare-und-resend.md`: Turnstile,
+Dieselben Maßnahmen wie beim Kontaktformular, siehe `formulare-und-mailversand.md`: Turnstile,
 Rate Limit, Prüfung des Origins, Obergrenze für die Länge der Eingabe und der Antwort. Ein
 Bot ohne diese Grenzen ist ein offener Zugang zu einem kostenpflichtigen Modell.
 
@@ -114,7 +114,7 @@ ist hier nicht an einem echten Bot gelaufen. Die beiden Beispielfälle stammen a
 
 ## Verwandte Kapitel
 
-* Formularschutz: `formulare-und-resend.md`
+* Formularschutz: `formulare-und-mailversand.md`
 * Dienste und Consent: `consent-und-dienste.md`
 * Secrets und Variablen: `stack-und-deployment.md`
 * Abnahme durch einen Menschen: `qa-und-abnahme.md`

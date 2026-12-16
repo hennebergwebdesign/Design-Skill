@@ -8,7 +8,6 @@
 h2{font-size:var(--h2-m)}
 .zahl{font-family:var(--schrift-titel);font-weight:600;letter-spacing:-.03em}
 .kicker{display:inline-flex;align-items:center;gap:.6rem;font-size:.9375rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--akzent-tief)}
-.kicker::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:currentColor;flex:none}
 .knopf{justify-content:center;text-align:center}
 .knopf svg{flex:none;transition:transform var(--dauer-kurz) var(--kurve)}
 .knopf:hover svg{transform:translateX(3px)}

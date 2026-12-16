@@ -17,7 +17,6 @@ section[id]{scroll-margin-top:calc(var(--kopf-h) + .5rem)}
 
 /* Kicker: runder Punkt, kein Strich, keine Pille */
 .kicker{display:inline-flex;align-items:center;gap:.6rem;font-size:1rem;font-weight:600;color:var(--text)}
-.kicker::before{content:"";width:.6rem;height:.6rem;border-radius:50%;background:var(--akzent);flex:none}
 .kicker--dunkel{color:var(--text-auf-dunkel)}
 .kicker--dunkel::before{background:var(--akzent-hell)}
 

@@ -26,6 +26,7 @@ node scripts/pruefe-tracking.mjs             # Tracking nur nach Einwilligung: T
 node scripts/bibliothek-conversion.mjs      # Template-Bibliothek: Conversion Raster je Vorlage zählen (Title, Description, Navigation, tel:, FAQ, Formularfelder, Primär CTA, Bildgewicht); vor jeder neuen Vorlage, [t69 …] oder --ab t69
 
 # Agenturwerkzeuge
+node scripts/mail-service-einrichten.mjs anlegen --kunde "Kunde GmbH" --domain kunde.de   # Mail Service je Projekt: Mandant, Domain, DNS Vorschau; dns --freigabe, status, schluessel, variablen; DNS nur nach Freigabe
 node scripts/relaunch-inventory.mjs https://alte-kundenseite.de
 node scripts/brand-extraktion.mjs https://alte-kundenseite.de / /kontakt   # nur eigene Seite, braucht Playwright
 node scripts/design-scan.mjs https://wettbewerber-oder-inspiration.de

@@ -11,7 +11,6 @@ h3{font-size:var(--h3);line-height:1.2}
 .lead{font-size:var(--text-l);color:var(--text-leise);max-width:36rem}
 .dunkel-text{color:var(--text-leise-dunkel)}
 .kicker{display:inline-flex;align-items:center;gap:.6rem;font-size:1rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
-.kicker::before{content:"";flex:none;width:.5rem;height:.5rem;border-radius:50%;background:var(--akzent)}
 
 /* Knöpfe */
 .knopf{justify-content:center;text-align:center;font-size:1rem;font-weight:700}
@@ -240,7 +239,6 @@ h3{font-size:var(--h3);line-height:1.2}
 .widgets{display:grid;gap:.75rem;margin-top:1rem}
 .widget{padding:1rem 1.1rem;border-radius:20px;background:var(--weiss);color:var(--text);font-size:1rem;line-height:1.4}
 .widget h3{font-size:1rem;font-family:var(--schrift-text);font-weight:800;margin-bottom:.35rem;display:flex;gap:.5rem;align-items:center}
-.widget h3::before{content:"";width:.6rem;height:.6rem;border-radius:50%;background:var(--ton)}
 .widget--orange{--ton:var(--szene-orange)}.widget--rosa{--ton:var(--szene-rosa)}.widget--lime{--ton:var(--szene-lime)}
 @media (min-width:48rem){
   .widgets{position:absolute;left:clamp(1.5rem,3.6vw,2.75rem);right:clamp(1.5rem,3.6vw,2.75rem);bottom:clamp(1.5rem,3.6vw,2.75rem);grid-template-columns:repeat(3,1fr);margin:0}

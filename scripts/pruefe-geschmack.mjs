@@ -52,6 +52,10 @@
        Woertern indigo, violet, purple), ohne dass der Wert in marke.json steht. WARNUNG.
   Je Quelldatei, gezaehlt:
    23. Farbiger Verlauf oder farbiges Bildoverlay (gradient, overlay, scrim mit einer Buntfarbe, Kanalabstand ueber 16). Erlaubt ist nur Schwarz. WARNUNG.
+   24. Unterzeile nach der Ueberschrift (58-abschnittsaufbau-ohne-unterzeile-und-stichpunkte.md): Ein Absatz mit
+       hoechstens 25 Woertern, der direkt auf eine h2 oder h3 folgt, in mehr als jeder dritten Sektion
+       (der Held darf eine haben). Ueberschritten ist ein FEHLER. Grund: Ueberschrift, Unterzeile, drei
+       Punkte in jeder Sektion ist die Voreinstellung des Modells, keine Entscheidung fuer den Besucher.
    20. backdrop-filter an vier oder mehr Stellen einer Datei. Glas gehoert auf fixierte oder
        sticky Elemente (26-geschmack-und-ki-tells.md, Abschnitt 9), nicht auf jede Karte. WARNUNG.
   Je gebauter Seite, zweite Generation der Textmuster (51-text-entmaschinisieren.md, Abschnitt 4a):
@@ -408,6 +412,26 @@ export function seiteAnalysieren(roh, kontext = {}) {
           tipp: 'Höchstens 20 Wörter. Passt das Versprechen nicht hinein, ist es unklar, nicht die Regel zu eng.',
         });
       }
+    }
+  }
+
+  // 24 Unterzeile nach der Ueberschrift, hoechstens jede dritte Sektion (Held zaehlt, darf eine haben)
+  if (abschnitte.length >= 4) {
+    const mitUnterzeile = abschnitte.filter((a) => {
+      const teil = html.slice(a.von, a.bis);
+      const m = teil.match(/<h[23]\b[^>]*>[\s\S]*?<\/h[23]>\s*<p\b([^>]*)>([\s\S]*?)<\/p>/i);
+      if (!m) return false;
+      if (klassenVon(`<p${m[1]}>`).some((k) => KICKER_KLASSEN.has(k.toLowerCase()))) return false;
+      const w = textVon(m[2]).split(' ').filter(Boolean).length;
+      return w >= 3 && w <= 25;
+    }).length;
+    const erlaubt = 1 + Math.floor((abschnitte.length - 1) / 3);
+    if (mitUnterzeile > erlaubt) {
+      fehler.push({
+        regel: 'unterzeile-quote',
+        meldung: `${mitUnterzeile} von ${abschnitte.length} Sektionen haben eine Unterzeile direkt unter der Überschrift, erlaubt sind ${erlaubt}`,
+        tipp: 'Unterzeile streichen, wenn der Besucher sie nicht vermisst: Eine bleibt nur, wenn sie eine Information trägt, die die Überschrift nicht tragen kann (Bedingung, Preis gegen Nutzen, Zielgruppe, Ort). Sonst folgt direkt der Inhalt. Kapitel 58.',
+      });
     }
   }
 

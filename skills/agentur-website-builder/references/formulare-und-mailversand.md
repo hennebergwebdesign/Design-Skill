@@ -1,4 +1,4 @@
-# Formulare, Resend und Turnstile
+# Formulare, Mailversand und Turnstile
 
 Die Conversionregeln für das Formular stehen in
 `../../webdesign-conversion/references/06-conversion-architektur.md`: höchstens drei bis
@@ -8,10 +8,10 @@ Dieses Kapitel regelt die technische Umsetzung im Agenturstack.
 ## Inhalt
 
 - Grundsatz
+- Mailversand über den Mail Service
 - Serverroute
 - Honigtopf
 - Validierung
-- Fehlerführung
 - Turnstile
 - Rate Limit
 - Zustände im Frontend
@@ -32,6 +32,62 @@ Jede Anfrage löst zwei Mails aus:
    einem Satz dazu, wann er mit einer Antwort rechnen kann. Diese Mail ist Standard, nicht
    Zusatz.
 
+## Mailversand über den Mail Service
+
+Jedes neue Projekt bekommt den Mailversand in Phase 3 eingerichtet, nicht erst am Ende:
+über den eigenen That's it. Mail Service unter `https://mail.thatsit.marketing` (Repo
+`Thatsitmarketing/client_mail_transfer`), nie über Resend. Grund: Entscheidung der Agentur
+vom 03.12.2026; Domains, Schlüssel und Versandprotokoll aller Kunden liegen an einer Stelle,
+und Resend hatte sein Domainlimit erreicht. Resend bleibt nur in Altprojekten, bis sie
+umgestellt werden.
+
+### Einrichtung mit dem Skript
+
+Aus der Cloud Session setzt der Proxy bei `mail.thatsit.marketing` den Admin Zugang selbst
+ein, es braucht keinen Schlüssel im Chat. Das Skript legt nichts doppelt an, schreibt DNS nur
+nach Vorschau und Freigabe und gibt den Key nie aus:
+
+```bash
+node scripts/mail-service-einrichten.mjs anlegen --kunde "Kunde GmbH" --domain kunde.de
+# Mandant und Domain angelegt, DNS Vorschau mit plan_hash. Es wurde nichts ins DNS geschrieben.
+# Plan dem Inhaber zeigen. Erst nach seiner Freigabe:
+node scripts/mail-service-einrichten.mjs dns --domain kunde.de --freigabe <plan_hash>
+node scripts/mail-service-einrichten.mjs status --domain kunde.de      # warten bis SES verified
+node scripts/mail-service-einrichten.mjs schluessel --domain kunde.de --wrangler-ordner .
+node scripts/mail-service-einrichten.mjs variablen --domain kunde.de --an postfach@kunde.de
+```
+
+| Schritt | Regel und Grund |
+| --- | --- |
+| Mandant | Name des Kunden. Das Skript sucht erst, dann legt es an. Nach einem Fehler nie erneut anlegen, erst `status`. Grund: ein Dashboard Fehler erzeugte 14 Dubletten |
+| Domain | Die Kundendomain, nie `thatsit.marketing` oder `thatsitmarketing.de` (Antwort `protected_domain`). Standardabsender `anfrage@kundendomain` |
+| DNS | Vorschau, Freigabe des Inhabers, dann schreiben. Bestehende SPF Einträge werden zusammengeführt, bestehende DMARC und abweichende DKIM nie überschrieben (Aktion `conflict`). TTL 3600 Sekunden. Liegt die Zone extern, ohne Zugriff auf Cloudflare: Einträge dem Kunden als Liste schicken oder die Zone nach Cloudflare ziehen |
+| Key | Wird nur einmal im Klartext angezeigt. Das Skript übergibt ihn per stdin an `wrangler secret put MAIL_SERVICE_KEY` und zeigt ihn nicht an. Schlägt das Ablegen fehl: Key im Mail Dashboard sperren, neu erzeugen |
+| Variablen | `MAIL_SERVICE_URL`, `MAIL_FROM`, `MAIL_TO` in `wrangler.jsonc` unter `vars`, **nicht im Cloudflare Dashboard**. Im Dashboard gesetzte Werte löscht der nächste Deploy (so passiert bei Belium) |
+| Absender | Website `anfrage@kundendomain`, Backoffice eigene Adresse. Weitere Absender über `allowed_senders` in der Domain. Unbekannte Adresse auf der eigenen Domain wird nicht mehr abgelehnt, sondern über den Standardabsender gesendet (Antwort 202 mit `warning: sender_rewritten`) |
+| Test | Echte Testanfrage über die Seite, Status im Mail Dashboard unter „Letzte Mails". Aus der Cloud Session lässt sich ein Kundenkey nicht direkt prüfen, der Proxy setzt dort immer den Admin Zugang |
+
+Aufruf aus dem Projekt: `POST {MAIL_SERVICE_URL}/v1/send` mit `authorization: Bearer
+{MAIL_SERVICE_KEY}` und JSON `{ from, to, subject, html, text?, reply_to?, attachments? }`.
+`to` darf ein Array mit bis zu 5 Adressen sein. Anhänge als Base64, höchstens 5 Dateien, je
+5 MB und zusammen 10 MB. Die Vorlage `../assets/forms/kontakt-route.ts` enthält `mailSenden()`.
+
+Grenzen des Dienstes, die die Route kennen muss: 30 Anfragen pro Minute je Key, 5 Mails pro
+Stunde je Empfänger, kein CC (eine eigene Mail je Empfänger), kein Eingang für Antworten
+(Antworten gehen über `reply_to` an das Postfach des Kunden). Die Antwort `202` heißt
+eingereiht, nicht zugestellt.
+
+Fehlercodes landen im Log und lösen eine 502 mit Kontaktweg aus, nie eine stille
+Erfolgsmeldung: `domain_not_verified`, `suppressed`, `rate_limited`, `sender_not_allowed`.
+Der SES Produktionszugang liegt seit 08.12.2026 vor (50.000 Mails am Tag). Der Dienst überspringt
+bei einem eingeschränkten Konto nicht verifizierte Empfänger mit `ses_sandbox` und antwortet
+trotzdem 202; Bestätigungen von Interessenten kamen vom 03. bis 07.12. deshalb nicht an. Vor
+dem Livegang eine Testanfrage an eine fremde Adresse schicken, nicht nur an das eigene
+Postfach.
+
+In die Datenschutzerklärung: Versand über den Mail Service von That's it. Marketing,
+Amazon SES in Stockholm, Mailkopie höchstens 30 Tage.
+
 ## Serverroute
 
 `src/pages/api/kontakt.ts` mit `export const prerender = false`. Ablauf in fester
@@ -50,6 +106,11 @@ Reihenfolge:
 
 Die geprüfte Vorlage liegt in `../assets/forms/kontakt-route.ts`, das Mailtemplate in
 `../assets/forms/mail-template.ts`.
+
+Die Vorlage liest ihre Variablen über `import { env } from 'cloudflare:workers'`, nie über
+`Astro.locals.runtime` (seit Astro 6 entfernt) und nie als verteiltes `import.meta.env`,
+siehe „Variablen in Serverrouten" in `stack-und-deployment.md`. Beim Pages Weg ohne Adapter
+wird derselbe Ablauf als Pages Function in `functions/api/kontakt.ts` geschrieben.
 
 Astros eingebauter Schutz gegen Cross-Site-Anfragen greift in Cloudflare Pages Functions
 nicht. Die Origin-Prüfung in der Vorlage ersetzt ihn und wird nie entfernt.
@@ -99,24 +160,6 @@ Kontaktformular mit Mailversand über einen Auftragsverarbeiter ist genau das de
 Häkchen bleibt, unvorbelegt, mit Link auf die Datenschutzerklärung, und wird nicht als
 optionales Conversionelement behandelt.
 
-## Fehlerführung
-
-Stand der Quelle: ui-ux-pro-max 2.15.0 (30.11.2026), Zeilen 109 und 131 bis 139 der `ux-guidelines.csv`, dazu taste-skill 2.5.1, dort die Datei `system.md` im Ordner `references`, Abschnitt Formulare.
-Als Agenturstandard gesetzt. Grund: Ein Formular, das nach einem Fehler Eingaben löscht oder den Fokus verliert, kostet genau die Anfrage, für die die Seite gebaut ist.
-
-| Regel | Umsetzung | Grund |
-|---|---|---|
-| Fokus nach fehlgeschlagenem Absenden | das erste fehlerhafte Feld bekommt den Fokus, die Statuszeile (`role="status"`) nennt die Anzahl („2 Angaben fehlen") | Tastatur und Screenreader landen sonst am Seitenanfang |
-| Lange Formulare | ab etwa sechs Feldern zusätzlich eine Fehlerzusammenfassung am Formularanfang mit Verweisen auf die Felder, der Fokus geht auf ihre Überschrift. Die Fehler am Feld bleiben | die Zusammenfassung ersetzt das Feldsignal nicht, sie ergänzt es |
-| Eingaben bleiben erhalten | nach einem Fehler steht alles, was getippt wurde, wieder im Formular, auch bei einem Serverfehler. Ausnahme: Passwörter | eine verlorene Nachricht kommt nicht wieder |
-| Zeitpunkt der Prüfung | beim Absenden, danach pro Feld nach dem Verlassen. Nicht beim ersten Tastendruck | eine Fehlermeldung vor dem Ende der Eingabe ist falsch |
-| Fehler verschwindet bei Korrektur | ein Feld mit Fehler wird bei jeder Eingabe neu geprüft, die Meldung geht weg, sobald es stimmt | eine stehende Meldung zu einem behobenen Fehler wirkt wie ein neuer Fehler |
-| Meldung nennt Feld und Weg | „Schreiben Sie eine E-Mail Adresse mit @", nicht „Ungültige Eingabe" | der Besucher weiß sonst nicht, was zu tun ist |
-| Absenden nicht vorab sperren | der Knopf ist bedienbar und zeigt die Fehler; gesperrt ist er nur, während gesendet wird | ein toter Knopf sagt nicht, was fehlt |
-| Einfügen nie blockieren | kein `onpaste` mit Abbruch, auch nicht bei E-Mail Bestätigung, Passwort oder Code | Passwortmanager und Barrierefreiheit (WCAG 3.3.8) |
-| Nachsichtiges Format | vor der Prüfung bereinigen: Leerzeichen am Rand, Leerzeichen und Bindestriche in Telefonnummern, Postleitzahl ohne Zwang | strenge Formate verlieren Anfragen. Passt zu „nicht auf ein starres Format" oben |
-| Keine Doppeleingabe | eine Angabe nur einmal verlangen (WCAG 3.3.7) | |
-
 ## Turnstile
 
 Widget im Formular über `PUBLIC_TURNSTILE_SITE_KEY`, Prüfung des Tokens serverseitig gegen
@@ -146,8 +189,7 @@ Alle vier müssen tatsächlich existieren und getestet sein:
   Mailadresse, damit eine Anfrage nicht verloren geht
 
 Bei Erfolg das Ereignis für Tracking auslösen, aber nur, wenn eine Einwilligung für
-Marketing vorliegt, mit einer `event_id` je Anfrage, die beim Wiederholen gleich bleibt
-(`tracking-einbauen.md`).
+Marketing vorliegt.
 
 Das Formular funktioniert auch ohne JavaScript: `<form method="post" action="/api/kontakt">`
 als Grundlage, die Zustandslogik legt sich darüber. Ohne diesen Weg verliert die Seite jede
@@ -162,7 +204,8 @@ Anfrage von Besuchern mit blockiertem Skript.
 * keine IP-Adresse und kein User Agent in der Mail oder im Speicher, sie werden für den
   Zweck nicht gebraucht. Die IP im Rate Limit ist ein flüchtiger Schlüssel mit Ablauf, kein
   gespeichertes Merkmal
-* Absenderdomain bei Resend verifizieren, sonst landen die Bestätigungen im Spam
+* Absenderdomain im Mail Service verifizieren, sonst lehnt der Service mit
+  `domain_not_verified` ab oder die Bestätigungen landen im Spam
 
 ## Terminbuchung
 

@@ -51,7 +51,7 @@ Ein Pre-commit-Hook fängt Schlüssel vor dem Commit ab. Einrichtung wie die Str
 | Fehler `eval`, `document-write` | ersetzen, nie mit Eingaben füttern |
 | Fehler zur Zahlung | `zahlungen-umsetzung.md`; ein Webhook ohne Signaturprüfung ist nie ein Warnhinweis |
 | Warnung `html-aus-variable` | prüfen: eigene Konstante oder JSON-LD ist in Ordnung, Inhalt von Besuchern oder CMS bereinigen |
-| Warnung `formularroute-ohne-schutz` | Turnstile, Honigtopf, Ursprungsprüfung ergänzen (`formulare-und-resend.md`) |
+| Warnung `formularroute-ohne-schutz` | Turnstile, Honigtopf, Ursprungsprüfung ergänzen (`formulare-und-mailversand.md`) |
 | Warnung `lockfile-fehlt`, `version-unfixiert` | beheben |
 | Warnung `sourcemap-ausgeliefert` | Quellkarten für die Auslieferung abschalten |
 | Hinweis `steuer-registrierung` | Frage an den Kunden (Steuerberater) |
