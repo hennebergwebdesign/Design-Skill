@@ -23,7 +23,6 @@ h3{font-size:var(--h3);line-height:1.2}
 
 /* Kicker: Text in Versalien mit rundem Punkt */
 .kicker{display:inline-flex;align-items:center;gap:.6rem;margin-bottom:1.25rem;font-size:1rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
-.kicker::before{content:"";width:.6rem;height:.6rem;border-radius:50%;background:var(--punkt,var(--akzent));flex:none}
 .kicker--hell{color:var(--text-hell)}
 .mitte{text-align:center;max-width:44rem;margin:0 auto clamp(2rem,5vw,3.5rem)}
 .einleitung{margin-top:1rem;color:var(--text-leise)}

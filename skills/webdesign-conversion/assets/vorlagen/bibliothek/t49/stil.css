@@ -9,7 +9,6 @@ h2{font-size:var(--h2-m);line-height:1.08}
 h3{font-size:var(--h3);line-height:1.2}
 .sektion{padding-block:var(--luft)}
 .kicker{display:inline-flex;align-items:center;gap:.6rem;font-size:1rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--akzent)}
-.kicker::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:currentColor;flex:none}
 .kopfzeile{display:grid;gap:1rem;justify-items:start;margin-bottom:clamp(2.5rem,5vw,4rem)}
 .kopfzeile p:not(.kicker){color:var(--text-leise);font-size:var(--text-l);max-width:40rem}
 .kopfzeile--mitte{justify-items:center;text-align:center;margin-inline:auto;max-width:46rem}

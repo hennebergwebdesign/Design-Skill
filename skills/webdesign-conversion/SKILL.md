@@ -4,7 +4,7 @@ description: "Regelwerk für conversion orientiertes Webdesign im DACH Raum. Nut
 license: MIT
 metadata:
   author: Henneberg Webdesign
-  version: 2.33.0
+  version: 2.34.0
 ---
 
 # Webdesign Conversion System
@@ -22,7 +22,7 @@ arbeitet die Seite.
 Dieses Plugin enthält zwei Skills. Dieser hier ist das Regelwerk: was gut ist und warum.
 Der Schwesterskill `agentur-website-builder` ist der Lieferablauf von That's it. Marketing:
 Phasen von der Analyse bis zur Übergabe, fester Stack aus Astro und Cloudflare Pages,
-Formulare über Resend, eigenes Consent Banner, Leadsystem, Bewertungsabruf, Abschlussbericht.
+Formulare über den eigenen Mail Service, eigenes Consent Banner, Leadsystem, Bewertungsabruf, Abschlussbericht.
 
 | Situation | Wer führt |
 |---|---|
@@ -263,21 +263,24 @@ Diese Regeln gelten immer und werden nicht wegdiskutiert:
 - **Jede Funktion ist mit der Tastatur bedienbar**, mit sichtbarem Fokusring. Fokusringe
   werden nie entfernt, nur gestaltet.
 - **Ladezeit unter 2 Sekunden**, LCP unter 2,5 s, CLS unter 0,1.
-- **Keine Gedankenstriche im Seitentext.** Kein `–` und kein `—` in Headlines,
-  Subheadlines, Buttons, Links, Alt-Texten oder Fließtext. Das gilt auch **vorangestellt**:
-  kein Strich, kein Bindestrich und kein dekoratives Strich-Element vor einer Headline,
-  Subheadline oder einem Kicker-/Eyebrow-Label (das „— Was wir machen" über einer
-  Überschrift). **Auch das Linienstück zählt:** ein gelber Balken vor dem Kicker, gebaut als
-  `::before`, leeres `<span>` oder Tailwind `before:`, ist derselbe Strich in anderer Form.
-  Ersatz: Doppelpunkt, Komma, zwei Sätze oder das Label steht einfach ohne Strich davor.
-  **Auch kein Zierzeichen:** kein Quadrat, Rechteck, Kreis oder Punkt vor Subheadline,
-  Kicker oder Kartenüberschrift, in keiner Farbe, auch nicht als Markenelement. Ein Zeichen
-  vor jeder Überschrift ist Schablone, keine Handschrift. Aufzählungspunkte in echten Listen
-  und Zustandspunkte (geöffnet, verfügbar) sind keine Überschriftenzeichen und bleiben.
-  Erlaubt bleiben der Bereichsstrich bei Zahlen („10–12 Uhr"),
-  der echte Bindestrich im Kompositum („E-Mail-Adresse") und die Unterstreichung eines
-  Menüpunkts oder Links. Geprüft mit `scripts/pruefe-striche.mjs` (Zeichen, CSS, Markup,
-  Tailwind), Begründung in `references/12-copywriting.md`.
+- **Keine Gedankenstriche im Seitentext und kein Zierzeichen vor Überschriften.** Kein `–` und
+  kein `—` in Headlines, Subheadlines, Buttons, Links, Alt-Texten oder Fließtext. Vor einer
+  Headline, Subheadline, einem Kicker oder einer Kartenüberschrift steht **nichts Dekoratives**:
+  kein Strich, Balken (auch als `::before`, leeres `<span>` oder `before:`), kein Quadrat,
+  Rechteck, Kreis oder Punkt, in keiner Farbe, auch nicht als Markenelement. Ein Zeichen vor
+  jeder Überschrift ist Schablone, keine Handschrift. Ersatz: Doppelpunkt, Komma, zwei Sätze,
+  oder das Label steht ohne Zeichen da. Bleiben dürfen Listenpunkte echter Listen,
+  Zustandspunkte (geöffnet, verfügbar), der Bereichsstrich bei Zahlen („10–12 Uhr“), der
+  Bindestrich im Kompositum und die Unterstreichung eines Menüpunkts oder Links. Geprüft mit
+  `scripts/pruefe-striche.mjs` (Zeichen, CSS, Markup, Tailwind), Begründung in
+  `references/12-copywriting.md`.
+- **Eine Unterzeile nur, wo sie etwas sagt.** Voreinstellung ist keine: auf die Überschrift
+  folgt der Inhalt. Eine Unterzeile bleibt nur, wenn sie eine Information trägt, die die
+  Überschrift nicht tragen kann (Bedingung, Preis gegen Nutzen, Zielgruppe, Ort), ein Satz,
+  höchstens 20 Wörter, in höchstens jeder dritten Sektion. Ebenso höchstens ein Kicker je drei
+  Sektionen und höchstens eine reine Stichpunktliste je Seite. Geprüft mit
+  `scripts/pruefe-geschmack.mjs` (Regeln Kicker-Quote und Unterzeile-Quote, Fehler), Aufbau und
+  Formen in `references/58-abschnittsaufbau-ohne-unterzeile-und-stichpunkte.md`.
 - **Keine Standardschrift ohne Vorgabe.** Liegt keine Kundenschrift vor, sind Inter,
   Roboto, Open Sans, Poppins, Montserrat, Lato und Plus Jakarta Sans gesperrt. Stattdessen
   zwei Kandidaten mit einer Begründung aus Branche und Zielgruppe vorschlagen. Schriften

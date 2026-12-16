@@ -9,7 +9,6 @@ h3{font-size:var(--h3);line-height:1.2}
 .mitte{text-align:center;max-width:46rem;margin:0 auto clamp(2rem,4vw,3.5rem);display:grid;gap:1rem;justify-items:center}
 .mitte p{color:var(--text-leise);font-size:var(--text-l)}
 .kicker{display:inline-flex;align-items:center;gap:.6rem;font-size:1rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text);margin-bottom:1rem}
-.kicker::before{content:"";flex:none;width:.5rem;height:.5rem;border-radius:50%;background:var(--akzent)}
 .kicker--dunkel{color:var(--text-auf-dunkel)}
 .mitte .kicker{margin-bottom:0}
 .link{display:inline-flex;align-items:center;min-height:2.75rem;font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em}

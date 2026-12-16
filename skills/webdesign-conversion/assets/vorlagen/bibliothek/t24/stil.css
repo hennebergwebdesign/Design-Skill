@@ -4,7 +4,6 @@
 h2{font-size:clamp(2rem,1.3rem + 2.8vw,3.5rem);letter-spacing:var(--titel-spur)}
 h3{font-size:var(--h3)}
 .kicker{display:inline-flex;align-items:center;gap:.6rem;font-weight:600;font-size:var(--text-s);letter-spacing:.06em;text-transform:uppercase;color:var(--text-leise)}
-.kicker::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--akzent);flex:none}
 .kicker--auf-akzent{color:var(--text-auf-akzent-leise)}
 .kicker--auf-akzent::before{background:var(--akzent-text)}
 

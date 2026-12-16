@@ -5,7 +5,6 @@ section[id]{scroll-margin-top:6rem}
 h2{font-size:var(--h2-m);line-height:1.08}
 h3{font-size:var(--h3);line-height:1.2}
 .kicker{display:inline-flex;align-items:center;gap:.6rem;font-size:1rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--akzent);margin-bottom:1rem}
-.kicker::before{content:"";flex:none;width:.55rem;height:.55rem;border-radius:50%;background:var(--akzent-himmel)}
 .kicker--dunkel{color:var(--text-auf-dunkel)}
 .chip{display:inline-block;padding:.35rem .9rem;border-radius:999px;background:var(--flaeche-dunkel);color:var(--text-auf-dunkel);font-size:1rem;font-weight:600}
 .plus{display:inline-flex;flex:none;width:2.25rem;height:2.25rem;border-radius:50%;align-items:center;justify-content:center;background:var(--flaeche-dunkel);color:var(--text-auf-dunkel);transition:transform var(--dauer-kurz) var(--kurve)}

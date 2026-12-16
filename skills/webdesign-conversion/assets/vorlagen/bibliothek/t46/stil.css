@@ -8,7 +8,6 @@ h2{font-size:var(--h2-m);line-height:1.02}
 h3{font-size:var(--h3);line-height:1.15;letter-spacing:-.03em}
 strong{font-weight:700;color:var(--text)}
 .kicker{display:inline-flex;align-items:center;gap:.6rem;font-size:1rem;font-weight:600;color:var(--akzent-tief)}
-.kicker::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--akzent);flex:none}
 .mitte{display:grid;justify-items:center;text-align:center;gap:1.1rem;margin-bottom:clamp(2rem,5vw,3.5rem)}
 .mitte h2{max-width:18ch}
 .mitte__text{max-width:36rem;font-size:var(--text-l);color:var(--text-leise)}

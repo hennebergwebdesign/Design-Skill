@@ -3,7 +3,6 @@
 body{background:var(--flaeche)}
 .icon{width:1.75rem;height:1.75rem;flex:none}
 .kicker{font-size:.875rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-leise);display:flex;align-items:center;gap:.6rem;margin-bottom:1rem}
-.kicker::before{content:"";width:.55rem;height:.55rem;border-radius:50%;background:var(--akzent);flex:none}
 .kicker--mitte{justify-content:center}
 .kicker--hell{color:var(--text-auf-dunkel)}
 .kicker--hell::before{background:var(--akzent-hell)}

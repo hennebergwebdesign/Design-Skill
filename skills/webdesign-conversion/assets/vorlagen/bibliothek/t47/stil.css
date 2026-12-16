@@ -7,7 +7,6 @@
 h2{font-size:var(--h2-m);line-height:1.05}
 h3{font-size:var(--h3);line-height:1.2;letter-spacing:-.02em}
 .kicker{display:inline-flex;align-items:center;gap:.6rem;font-size:1rem;font-weight:600}
-.kicker::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:currentColor;flex:none}
 .kicker--hell{color:var(--blau)}
 .kicker--dunkel{color:var(--text-auf-dunkel)}
 .kicker--dunkel::before{background:var(--akzent)}

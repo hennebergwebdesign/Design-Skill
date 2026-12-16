@@ -11,7 +11,6 @@ h3{font-size:var(--h3);font-weight:600}
 
 /* Kicker: schlichter Text mit rundem Punkt, keine Pille, kein Strich */
 .kicker{display:flex;align-items:center;gap:.5rem;font-weight:600;font-size:var(--text-s);color:var(--text-leise);letter-spacing:.02em}
-.kicker::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--akzent)}
 .kopfblock{display:grid;gap:1rem;margin-bottom:clamp(2rem,5vw,3.5rem);justify-items:start}
 .kopfblock--mitte{justify-items:center;text-align:center}
 .kopfblock--mitte .kicker{justify-content:center}

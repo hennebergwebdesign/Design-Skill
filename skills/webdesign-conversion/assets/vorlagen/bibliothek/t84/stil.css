@@ -7,7 +7,6 @@
 h2{font-size:var(--h2-m);line-height:1.08}
 h3{font-size:var(--h3);line-height:1.2}
 .kicker{display:inline-flex;align-items:center;gap:.6rem;font-size:1rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-leise);margin:0}
-.kicker::before{content:"";flex:none;width:.55rem;height:.55rem;border-radius:50%;background:var(--akzent);box-shadow:0 0 0 1.5px var(--text)}
 .dunkel .kicker,.newsletter .kicker{color:var(--text-leise-dunkel)}
 .dunkel .kicker::before{box-shadow:none}
 .knopf{font-family:var(--schrift-text)}

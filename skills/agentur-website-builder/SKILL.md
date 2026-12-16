@@ -1,10 +1,10 @@
 ---
 name: agentur-website-builder
-description: Baut komplette Kundenwebsites mit Astro und Cloudflare Pages nach Agenturstandard von That's it. Marketing, inklusive Designsystem, GSAP Animation, Formularen über Resend, eigenem DSGVO Consent Banner mit echter Skriptblockierung, Google Bewertungen, SEO, Barrierefreiheit und optionalem Leadsystem mit Dashboard. Diesen Skill immer verwenden, sobald es um das Erstellen, Überarbeiten, Relaunchen oder Erweitern einer Website, Landingpage, Leadseite oder Unternehmensseite geht, auch wenn nur Teile davon genannt werden wie "Sektion bauen", "Seite umsetzen", "Design in Code", "Cookie Banner einbauen", "Kontaktformular anbinden", "Website überarbeiten" oder wenn ein Designentwurf, ein Linktree, eine alte Kundenseite oder ein Screenshot zur Umsetzung übergeben wird. Auch wenn Farben, Schriften oder Logo einer bestehenden Kundenseite per URL ausgelesen oder übernommen werden sollen. Auch bei Tracking (Meta Pixel, Conversions API, GA4) und KI-Mustern („wirkt generisch").
+description: Baut komplette Kundenwebsites mit Astro 7 auf Cloudflare (Workers oder Pages) nach Agenturstandard von That's it. Marketing, inklusive Designsystem, GSAP Animation, Formularen mit Mailversand über den eigenen Mail Service, eigenem DSGVO Consent Banner mit echter Skriptblockierung, Google Bewertungen, SEO, Barrierefreiheit und optionalem Leadsystem mit Dashboard. Diesen Skill immer verwenden, sobald es um das Erstellen, Überarbeiten, Relaunchen oder Erweitern einer Website, Landingpage, Leadseite oder Unternehmensseite geht, auch wenn nur Teile davon genannt werden wie "Sektion bauen", "Seite umsetzen", "Design in Code", "Cookie Banner einbauen", "Kontaktformular anbinden", "Website überarbeiten" oder wenn ein Designentwurf, ein Linktree, eine alte Kundenseite oder ein Screenshot zur Umsetzung übergeben wird. Auch wenn Farben, Schriften oder Logo einer bestehenden Kundenseite per URL ausgelesen oder übernommen werden sollen. Auch bei Tracking (Meta Pixel, GA4) und „wirkt generisch".
 license: Proprietär, That's it. Marketing / VFDESIGN LTD
 metadata:
   author: That's it. Marketing / Henneberg Webdesign
-  version: 2.30.0
+  version: 2.31.0
 ---
 
 # Agentur Website Builder
@@ -95,12 +95,10 @@ Profil keine Referenz nennt oder eine neue vorgeschlagen wird.
 
 ### Phase 0: Schutz, Zusatzskills nur auf Wunsch
 
-Keine Zusatzskills vorab installieren. `bash scripts/install-quellskills.sh` nur, wenn der Nutzer die
-volle Tiefe verlangt (GSAP Dokumentation, durchsuchbare UI/UX Daten, shadcn Registry). Grund: Jeder
-installierte Skill legt seine Beschreibung in jeden Kontext, die Datendateien von `ui-ux-pro-max` sind
-mehrere Megabyte groß, und für den Erstentwurf liefert das Regelwerk samt Branchenprofil dasselbe
-kleiner. Wer sie installiert, sucht nie in `.claude/skills/` und greift nur über deren Suchskript zu. Schlanke Auswahl mit Lücken und Prüfung: `references/zusatzskills.md` (`install-quellskills.sh --zusatz`).
-Schlägt die Installation fehl, ohne sie weiterarbeiten.
+Keine Zusatzskills vorab. `bash scripts/install-quellskills.sh` nur auf Wunsch (GSAP Dokumentation,
+UI/UX Daten, shadcn). Grund: Jeder Skill legt seine Beschreibung in jeden Kontext, und das Regelwerk
+mit Branchenprofil liefert für den Erstentwurf dasselbe kleiner. Nie in `.claude/skills/` suchen.
+Auswahl: `references/zusatzskills.md`. Schlägt die Installation fehl, ohne sie weiterarbeiten.
 
 **Schutz vor zerstörerischen Befehlen.** In Projekten mit Kundenordnern, Deploy-Skripten oder Cloudflare-Zugängen:
 
@@ -118,9 +116,8 @@ Bevor irgendetwas gefragt wird:
 1. Repository lesen. Gibt es schon eine `astro.config.*`, ein `package.json`, eine
    Lockdatei, ein Designsystem, eine `CLAUDE.md`? Bestehende Strukturen werden respektiert,
    nicht überschrieben. Fehlt eine `astro.config.*` und liegt kein anderer bestehender Stack
-   vor, wird ohne Rückfrage ein neues Astro-Projekt mit Cloudflare-Adapter angelegt, siehe
-   „Standardstack ohne Rückfrage" in `references/stack-und-deployment.md`. Cloudflare Pages
-   Astro ist der Standardfall dieses Skills, keine Option unter mehreren.
+   vor, wird ohne Rückfrage ein neues Astro-Projekt angelegt (Worker oder Pages nach
+   `references/stack-und-deployment.md`). Das ist der Standardfall dieses Skills, keine Option.
 2. Alle gelieferten Materialien auswerten: Designentwurf aus Claude Design, Screenshots,
    Linktree, Copydokumente, Logos, Bilder im Repo. Liegt ein Designsystem in Claude Design, wird
    es über die Synchronisation geholt und nach seiner Herkunft eingestuft (Kundenmaterial oder nur
@@ -241,7 +238,7 @@ Reihenfolge, weil sie Nacharbeit spart:
    `../webdesign-conversion/references/26-geschmack-und-ki-tells.md`. Texte
    nach `references/copy-im-kundenprojekt.md`: Geliefertes wird übernommen, Ergänztes wird
    markiert
-4. Formulare und Serverrouten, siehe `references/formulare-und-resend.md`
+4. Formulare, Serverrouten und **Mailversand über den Mail Service, jetzt einrichten** (`node scripts/mail-service-einrichten.mjs anlegen ...`, DNS erst nach Freigabe), siehe `references/formulare-und-mailversand.md`
 5. Leadsystem und Dashboard, nur wenn bestätigt, siehe `references/leadsystem-dashboard.md`
 6. Consent, Skriptblockierung, Rechtstexte: `references/consent-und-dienste.md`; bei Tracking der feste Ablauf in `references/tracking-einbauen.md`
 7. Google Bewertungen, siehe `references/google-bewertungen.md`
@@ -316,13 +313,13 @@ Diese Punkte werden nicht neu verhandelt, auch nicht aus Bequemlichkeit.
 | Bereich | Vorgabe |
 | --- | --- |
 | Framework | Astro, immer |
-| Hosting | Cloudflare Pages, mit Buildbefehl und Wrangler Konfiguration im Repo |
+| Hosting | Cloudflare, Worker mit statischen Assets bei Serverrouten, sonst Pages ohne Adapter, Wahl nach `references/stack-und-deployment.md` |
 | Repository | besteht bereits, Skill legt keines an |
 | Branch | immer `main`, keine Featurebranches |
-| Runtime | neue Projekte Node 24 LTS und pnpm, bestehende folgen ihrer Lockdatei |
+| Runtime | neue Projekte Node 22 oder 24 und pnpm, bestehende folgen ihrer Lockdatei |
 | Styling | zentrale CSS Custom Properties plus komponentennahes Astro CSS, Tailwind nur wenn bereits vorhanden oder ausdrücklich gewünscht |
 | Animation | GSAP mit ScrollTrigger, weitere Plugins nur bei Bedarf. Three.js nur mit freigegebener Erlebnisidee, spät geladen, siehe `../webdesign-conversion/references/38-scrollvideo-und-einbettungen.md`, Abschnitt 5a |
-| Mailversand | Resend |
+| Mailversand | That's it. Mail Service (`mail.thatsit.marketing`), pro Projekt mit `scripts/mail-service-einrichten.mjs` eingerichtet, nie Resend |
 | Spamschutz | Cloudflare Turnstile, zusätzlich Honigtopf, Zeitfeld, Origin-Prüfung, Rate Limit |
 | Leadspeicher | Cloudflare D1, Supabase nur wenn der Kunde bereits einen Account hat |
 | Consent | Eigenbau, fünf Kategorien, echte Skriptblockierung, nie ein Keks als Symbol |
@@ -382,7 +379,8 @@ Schwesterskill.
 | `references/stack-und-deployment.md` | Projektaufbau, Build, Cloudflare, Umgebungsvariablen |
 | `references/referenzen-und-auswahl.md` | nur wenn das Branchenprofil keine Referenz nennt, neue Referenzen vorgeschlagen werden oder Abstände und Seitensystem gebraucht werden (rund 47 KB, Inhaltsliste zuerst) |
 | `references/copy-im-kundenprojekt.md` | sobald Texte eingesetzt oder ergänzt werden |
-| `references/formulare-und-resend.md` | jedes Formular |
+| `references/formulare-und-mailversand.md` | jedes Formular, Mailversand einrichten |
+| `references/backoffice-kundenpflege.md` | nur wenn der Kunde Texte, Bilder oder Produkte selbst pflegen soll |
 | `references/leadsystem-dashboard.md` | nur bei Leadseiten mit Dashboard |
 | `references/consent-und-dienste.md` | jedes Projekt |
 | `references/google-bewertungen.md` | jedes Projekt |

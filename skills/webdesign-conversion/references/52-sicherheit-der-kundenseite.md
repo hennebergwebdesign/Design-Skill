@@ -108,7 +108,7 @@ Ein Schlüssel, der ein Repository erreicht, ist verbraucht. Das gilt auch, wenn
 
 ## 5. Eingaben, Ausgaben, Formulare
 
-Die Formularroute (`formulare-und-resend.md`) ist die häufigste Funktion einer Kundenseite und der häufigste Missbrauchsweg. Ablauf, den
+Die Formularroute (`formulare-und-mailversand.md`) ist die häufigste Funktion einer Kundenseite und der häufigste Missbrauchsweg. Ablauf, den
 jede Route einhält:
 
 1. **Ursprung prüfen** (Header `Origin` gegen die eigene Domain), dann
@@ -272,7 +272,7 @@ DOM; Daten ohne Zweck, Frist und Löschweg; ein „Konto löschen", das nur ein 
 - Header, Cache, Pflichtseiten: `08-pflichtseiten-technik.md`, `03-technik-performance.md`, `assets/vorlagen/_headers`
 - Datenschutz, Einwilligung, Auftragsverarbeitung: `07-recht-dsgvo.md`
 - Zahlungen mit Stripe: `53-zahlungen-mit-stripe.md`
-- Formulare, Turnstile, Mail: `../../agentur-website-builder/references/formulare-und-resend.md`
+- Formulare, Turnstile, Mail: `../../agentur-website-builder/references/formulare-und-mailversand.md`
 - Leadsystem mit Dashboard: `../../agentur-website-builder/references/leadsystem-dashboard.md`
 - Chatbot auf der Seite: `../../agentur-website-builder/references/chatbot-auf-der-website.md`
 - Prüfung im Projekt: `../../agentur-website-builder/references/sicherheitspruefung.md`

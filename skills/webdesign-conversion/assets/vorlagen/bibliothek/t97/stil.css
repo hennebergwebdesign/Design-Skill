@@ -148,7 +148,6 @@ h3{font-size:clamp(1.25rem,1.1rem + .6vw,1.5rem);line-height:1.2}
 .plan__liste li{display:flex;align-items:center;gap:.6rem}
 .plan__hinweis{margin-top:.75rem;font-size:1rem}
 .kicker{display:flex;align-items:center;gap:.6rem;font-weight:600;color:var(--akzent);margin-bottom:.9rem}
-.kicker::before{content:"";width:.6rem;height:.6rem;border-radius:50%;background:var(--gelb);box-shadow:0 0 0 2px var(--akzent)}
 .leitfaden__text{display:grid;gap:1.25rem;justify-items:start}
 .leitfaden__text>p:not(.kicker){color:var(--text-leise);max-width:34rem}
 .leitfaden__zahlen{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin-top:1.25rem;padding-top:1.75rem;border-top:1px solid var(--linie);width:100%}

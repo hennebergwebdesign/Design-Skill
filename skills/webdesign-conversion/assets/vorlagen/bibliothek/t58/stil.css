@@ -14,7 +14,6 @@ h3{font-size:var(--h3);line-height:1.15}
 .mitte{display:grid;justify-items:center;gap:1.25rem;text-align:center;margin-bottom:clamp(2rem,5vw,3.5rem)}
 .mitte__text{max-width:40rem;color:var(--text-leise);font-size:var(--text-l)}
 .kicker{display:inline-flex;align-items:center;gap:.6rem;font-size:1rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--text)}
-.kicker::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--akzent);flex:none}
 
 /* Knöpfe: Pille plus runder Pfeilknopf */
 .knopf{justify-content:center;text-align:center;font-size:1rem;text-transform:uppercase;letter-spacing:.03em;font-weight:700}

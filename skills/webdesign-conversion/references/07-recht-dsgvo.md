@@ -61,7 +61,7 @@ häufigste Fehler in Generator-Texten und in der Sache eine Falschangabe.
 1. Verantwortliche Stelle (und Datenschutzbeauftragter, falls bestellt)
 2. Hosting und Serverprotokolle (Logdaten, Zweck, Speicherdauer, Auftragsverarbeitung)
 3. Kontaktformular (Felder, Zweck, Rechtsgrundlage, Empfänger, Speicherdauer)
-4. Versanddienstleister (z. B. Resend, Brevo): eigener Unterpunkt mit Serverstandort
+4. Versanddienstleister (der eigene That's it. Mail Service über Amazon SES, sonst z. B. Brevo): eigener Unterpunkt mit Serverstandort
 5. Spamschutz (z. B. Cloudflare Turnstile): Rechtsgrundlage berechtigtes Interesse
 6. Schriften (lokal gehostet → kein Drittkontakt; das ist ausdrücklich zu erwähnen)
 7. Karten, Videos, Einbettungen: jeweils mit Anbieter, Datenübermittlung, Einwilligung

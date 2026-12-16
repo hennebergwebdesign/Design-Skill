@@ -65,7 +65,7 @@ Conversion. Dann bleibt lediglich der Hinweis in der Datenschutzerklärung.
 
 Einwilligungsfrei im Agenturstack, weil serverseitig oder betriebsnotwendig: Cloudflare
 Hosting, Turnstile, der Bewertungsabruf über die eigene Route, selbst gehostete Schriften,
-der Mailversand über Resend nach Absenden des Formulars.
+der Mailversand über den Mail Service nach Absenden des Formulars.
 
 ## Speicherung der Entscheidung
 
@@ -116,7 +116,7 @@ Kategorie Marketing. Der ganze Ablauf mit Server-Schnittstelle und Vorlagen steh
 
 Vor dem Abschluss die tatsächlich eingebauten Dienste durchgehen und einzeln gegen die
 Datenschutzerklärung prüfen: Hosting bei Cloudflare, Serverprotokolle, Kontaktformular,
-Resend als Versanddienstleister, Turnstile, Google Places für Bewertungen, ein KI Chatbot
+Mail Service (SES Stockholm) als Versanddienstleister, Turnstile, Google Places für Bewertungen, ein KI Chatbot
 (`chatbot-auf-der-website.md`), Schriften lokal
 gehostet, gegebenenfalls GTM, GA4, Meta Pixel, Buchungssystem, Leadspeicherung, eingebettete
 Inhalte.

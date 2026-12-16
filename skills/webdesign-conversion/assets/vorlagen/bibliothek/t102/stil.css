@@ -5,7 +5,6 @@ body{font-size:max(1.0625rem,var(--text-m))}
 h2{font-size:var(--h2-m);line-height:1.08}
 h3{font-size:clamp(1.4rem,1.15rem + .9vw,1.8rem);line-height:1.15}
 .kicker{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.0625rem;color:var(--akzent)}
-.kicker::before{content:"";flex:none;width:.7rem;height:.7rem;border-radius:50%;background:var(--honig)}
 .kicker--hell{color:var(--text-auf-dunkel)}
 :focus-visible{outline-offset:3px}
 .knopf{justify-content:center;text-align:center;font-weight:700;padding:.75rem 1.5rem;min-height:3rem}

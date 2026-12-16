@@ -17,6 +17,7 @@
  * "angebot" und, wo das Konzept es verlangt, dem Turnstile-Widget.
  */
 import type { APIRoute } from 'astro';
+import { env as workerEnv } from 'cloudflare:workers';
 import Stripe from 'stripe';
 
 export const prerender = false;
@@ -26,8 +27,10 @@ const STRIPE_API_VERSION = '[[FEHLT: API-Version aus der Stripe-Dokumentation]]'
 
 const KONTAKTWEG = 'Bitte melde dich telefonisch oder per Mail bei uns.';
 
-export const POST: APIRoute = async ({ request, locals, site, clientAddress }) => {
-  const env = (locals as any).runtime?.env ?? import.meta.env;
+export const POST: APIRoute = async ({ request, site, clientAddress }) => {
+  // Secrets und Bindings aus dem Worker, lokal aus .dev.vars. Nie Astro.locals.runtime
+  // (seit Astro 6 entfernt) und nie { ...import.meta.env } (landet sonst im Bundle).
+  const env = workerEnv as Record<string, any>;
 
   for (const name of ['STRIPE_SECRET_KEY', 'STRIPE_PREISE'] as const) {
     if (!env[name]) {

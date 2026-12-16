@@ -8,7 +8,6 @@ h1,h2,h3,h4{font-family:var(--schrift-titel)}
 .sektion--hell .eyebrow{color:var(--akzent-auf-hell)}
 .leise{color:var(--text-leise)}
 .eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-family:var(--schrift-kopf);font-weight:600;font-size:1.05rem;letter-spacing:.14em;text-transform:uppercase;color:var(--akzent)}
-.eyebrow::before{content:"";width:.5rem;height:.5rem;background:currentColor;flex:none}
 .kopfzeile{display:grid;gap:1.25rem 4rem;margin-bottom:clamp(2rem,4vw,3.5rem)}
 @media (min-width:56em){.kopfzeile--zwei{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:end}}
 .kopfzeile h2{font-size:var(--h2);max-width:16ch}

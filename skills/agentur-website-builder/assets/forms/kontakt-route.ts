@@ -9,8 +9,16 @@
  * Das Honigtopffeld heisst bewusst "webadresse" und nicht "firma": ein Honigtopf mit dem
  * Namen eines echten optionalen Feldes verwirft irgendwann eine echte Anfrage, und niemand
  * merkt es, weil die Route mit Erfolg antwortet.
+ *
+ * Variablen kommen aus dem Worker (import { env } from 'cloudflare:workers'), lokal aus
+ * .dev.vars. Nie Astro.locals.runtime (seit Astro 6 entfernt) und nie { ...import.meta.env },
+ * das schreibt Astro beim Build samt lokaler Werte fest ins Worker Bundle.
+ * Versand ueber den That's it. Mail Service, siehe references/formulare-und-mailversand.md.
  */
 import type { APIRoute } from 'astro';
+import { env } from 'cloudflare:workers';
+
+const vars = env as Record<string, any>; // Typen genauer in src/env.d.ts
 import { interneMail, bestaetigungsMail } from '../../lib/mail-template';
 
 export const prerender = false;
@@ -29,18 +37,16 @@ const KONTAKTWEG = 'Bitte melde dich telefonisch oder per Mail bei uns.';
 
 const trimmen = (wert: unknown, max: number) => String(wert ?? '').trim().slice(0, max);
 
-export const POST: APIRoute = async ({ request, locals, clientAddress, site }) => {
-  const env = (locals as any).runtime?.env ?? import.meta.env;
-
+export const POST: APIRoute = async ({ request, clientAddress, site }) => {
   // 0. Konfiguration. Eine fehlende Variable darf keinen leeren 500er erzeugen.
-  for (const name of ['RESEND_API_KEY', 'MAIL_FROM', 'MAIL_TO'] as const) {
-    if (!env[name]) {
+  for (const name of ['MAIL_SERVICE_URL', 'MAIL_SERVICE_KEY', 'MAIL_FROM', 'MAIL_TO'] as const) {
+    if (!vars[name]) {
       console.error(`Umgebungsvariable ${name} fehlt`);
       return antwort(503, { fehler: `Das Formular ist gerade nicht erreichbar. ${KONTAKTWEG}` });
     }
   }
 
-  // 1. Origin. Astros Schutz gegen Cross-Site-Anfragen greift in Pages Functions nicht.
+  // 1. Origin. Astros Schutz gegen Cross-Site-Anfragen greift nicht in jedem Weg (Pages Functions).
   if (!herkunftErlaubt(request, site)) return antwort(403, { fehler: 'Ungültige Herkunft' });
 
   let daten: Eingabe;
@@ -59,7 +65,7 @@ export const POST: APIRoute = async ({ request, locals, clientAddress, site }) =
 
   // 4. Turnstile
   const token = (daten as any)['cf-turnstile-response'];
-  if (!(await turnstileGueltig(token, env.TURNSTILE_SECRET_KEY, clientAddress))) {
+  if (!(await turnstileGueltig(token, vars.TURNSTILE_SECRET_KEY, clientAddress))) {
     return antwort(400, { fehler: 'Die Sicherheitsprüfung ist fehlgeschlagen. Bitte lade die Seite neu.' });
   }
 
@@ -77,11 +83,12 @@ export const POST: APIRoute = async ({ request, locals, clientAddress, site }) =
   if (Object.keys(felder).length) return antwort(422, { felder });
 
   // 6. Rate Limit ueber KV, Binding RATE_LIMIT. Der Schluessel laeuft ab, er wird nicht gespeichert.
-  if (env.RATE_LIMIT) {
+  const kv = vars.RATE_LIMIT;
+  if (kv) {
     const schluessel = `kontakt:${clientAddress}`;
-    const anzahl = Number((await env.RATE_LIMIT.get(schluessel)) || 0);
+    const anzahl = Number((await kv.get(schluessel)) || 0);
     if (anzahl >= 5) return antwort(429, { fehler: 'Zu viele Anfragen. Bitte versuche es in einigen Minuten erneut.' });
-    await env.RATE_LIMIT.put(schluessel, String(anzahl + 1), { expirationTtl: 600 });
+    await kv.put(schluessel, String(anzahl + 1), { expirationTtl: 600 });
   }
 
   const herkunft = new URL(request.url).searchParams.get('von') || request.headers.get('referer') || '';
@@ -92,21 +99,20 @@ export const POST: APIRoute = async ({ request, locals, clientAddress, site }) =
   // 8. Mails. Die Bestaetigung an den Interessenten ist Standard, nicht Zusatz.
   try {
     await Promise.all([
-      resendSenden(env, {
-        from: env.MAIL_FROM,
-        to: env.MAIL_TO,
+      mailSenden({
+        to: vars.MAIL_TO,
         reply_to: email,
         subject: `Neue Anfrage über die Website: ${name}`,
         html: interneMail({ name, email, telefon, nachricht, herkunft, zeit: new Date().toLocaleString('de-DE') }),
       }),
-      resendSenden(env, {
-        from: env.MAIL_FROM,
+      mailSenden({
         to: email,
         subject: 'Deine Anfrage ist angekommen',
         html: bestaetigungsMail({ name }),
       }),
     ]);
   } catch (fehler) {
+    // Fehlercode des Mail Service steht im Log, z. B. ses_sandbox, domain_not_verified, rate_limited
     console.error('Mailversand fehlgeschlagen', fehler);
     return antwort(502, { fehler: `Die Anfrage konnte nicht versendet werden. ${KONTAKTWEG}` });
   }
@@ -115,7 +121,10 @@ export const POST: APIRoute = async ({ request, locals, clientAddress, site }) =
 };
 
 function antwort(status: number, koerper: unknown) {
-  return new Response(JSON.stringify(koerper), { status, headers: { 'content-type': 'application/json' } });
+  return new Response(JSON.stringify(koerper), {
+    status,
+    headers: { 'content-type': 'application/json', 'cache-control': 'no-store' },
+  });
 }
 
 /** Origin oder Referer muessen zur eigenen Domain gehoeren. */
@@ -153,12 +162,25 @@ async function turnstileGueltig(token: string | undefined, geheim: string | unde
   return ergebnis.success === true;
 }
 
-async function resendSenden(env: any, nachricht: Record<string, unknown>) {
-  const res = await fetch('https://api.resend.com/emails', {
+type Mail = {
+  to: string | string[];
+  subject: string;
+  html: string;
+  reply_to?: string;
+  /** Hoechstens 5 Anhaenge, je 5 MB und zusammen 10 MB, content als Base64 */
+  attachments?: { filename: string; content: string; content_type?: string }[];
+};
+
+/** Versand ueber den That's it. Mail Service (POST /v1/send). Wirft bei jedem Fehler. */
+async function mailSenden(mail: Mail) {
+  const basis = String(vars.MAIL_SERVICE_URL).trim().replace(/\/+$/, '');
+  const res = await fetch(`${/^https?:\/\//i.test(basis) ? basis : `https://${basis}`}/v1/send`, {
     method: 'POST',
-    headers: { authorization: `Bearer ${env.RESEND_API_KEY}`, 'content-type': 'application/json' },
-    body: JSON.stringify(nachricht),
+    headers: { authorization: `Bearer ${vars.MAIL_SERVICE_KEY}`, 'content-type': 'application/json' },
+    body: JSON.stringify({ from: vars.MAIL_FROM, ...mail }),
   });
-  if (!res.ok) throw new Error(`Resend ${res.status}: ${await res.text()}`);
-  return res.json();
+  if (!res.ok) {
+    const daten = (await res.json().catch(() => ({}))) as { error?: string; message?: string };
+    throw new Error(`Mail Service ${res.status} ${daten.error ?? ''} ${daten.message ?? ''}`.trim());
+  }
 }

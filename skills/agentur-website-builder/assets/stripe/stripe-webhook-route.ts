@@ -15,14 +15,17 @@
  *  5. Antwort 200 nur, wenn alles gut ging. Bei einem Fehler 500, Stripe versucht es erneut.
  */
 import type { APIRoute } from 'astro';
+import { env as workerEnv } from 'cloudflare:workers';
 import Stripe from 'stripe';
 
 export const prerender = false;
 
 const STRIPE_API_VERSION = '[[FEHLT: API-Version aus der Stripe-Dokumentation]]' as unknown as Stripe.LatestApiVersion;
 
-export const POST: APIRoute = async ({ request, locals }) => {
-  const env = (locals as any).runtime?.env ?? import.meta.env;
+export const POST: APIRoute = async ({ request }) => {
+  // Secrets und Bindings aus dem Worker, lokal aus .dev.vars. Nie Astro.locals.runtime
+  // (seit Astro 6 entfernt) und nie { ...import.meta.env } (landet sonst im Bundle).
+  const env = workerEnv as Record<string, any>;
 
   for (const name of ['STRIPE_SECRET_KEY', 'STRIPE_WEBHOOK_SECRET'] as const) {
     if (!env[name]) {
@@ -84,7 +87,7 @@ function antwort(status: number, koerper: unknown) {
 
 /** Zugang freischalten, Bestaetigung senden, Bestand mindern. Muss wiederholbar sein. */
 async function erfuellen(env: any, sitzung: Stripe.Checkout.Session) {
-  // [[FEHLT: Erfuellung laut Konzept, zum Beispiel Bestaetigungsmail ueber Resend mit AGB, Widerruf und Rechnung]]
+  // [[FEHLT: Erfuellung laut Konzept, zum Beispiel Bestaetigungsmail ueber den That's it. Mail Service mit AGB, Widerruf und Rechnung]]
   console.info('Zu erfüllen:', sitzung.id, sitzung.client_reference_id);
 }
 

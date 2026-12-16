@@ -11,7 +11,6 @@ h3{font-size:var(--h3);line-height:1.2}
 .mitte{text-align:center;max-width:44rem;margin:0 auto clamp(2rem,4vw,3.5rem)}
 .mitte p{color:var(--text-leise);margin-top:1rem;font-size:var(--text-l)}
 .kicker{display:inline-flex;align-items:center;gap:.6rem;font-size:1rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text);margin-bottom:1rem}
-.kicker::before{content:"";flex:none;width:.55rem;height:.55rem;border-radius:50%;background:var(--gruen-3)}
 .kicker--dunkel{color:var(--text-auf-dunkel)}
 .kicker--dunkel::before{background:var(--akzent)}
 

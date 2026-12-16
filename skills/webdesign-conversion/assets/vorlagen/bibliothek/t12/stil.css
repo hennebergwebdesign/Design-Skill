@@ -9,7 +9,6 @@ h1,h2,h3{font-weight:var(--titel-gewicht)}
 .dunkel .lead,.dunkel p{color:var(--auf-dunkel)}
 .lead{font-size:var(--text-m);color:var(--text-leise);max-width:34rem}
 .kicker{display:flex;align-items:center;gap:.5rem;margin-bottom:1.25rem;font-size:var(--text-s);font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gruen)}
-.kicker::before{content:"";width:.4rem;height:.4rem;border-radius:50%;background:currentColor}
 .kicker--hell{color:var(--lebhaft)}
 .dunkel .kicker{color:var(--lebhaft)}
 h2{font-size:var(--h2);line-height:1.04;margin-bottom:1.5rem}

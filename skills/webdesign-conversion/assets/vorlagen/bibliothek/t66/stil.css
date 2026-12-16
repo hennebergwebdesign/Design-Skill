@@ -22,7 +22,6 @@ small{font-size:1rem}
 .knopf--hell{background:var(--text-auf-dunkel);color:var(--flaeche-dunkel)}
 .knopf--hell .knopf__pfeil{background:var(--flaeche-dunkel);color:var(--text-auf-dunkel)}
 .kicker{display:inline-flex;align-items:center;gap:.6rem;font-size:1rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--text)}
-.kicker::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--akzent-warm);flex:none}
 .punkt{flex:none;width:.5rem;height:.5rem;border-radius:50%;background:currentColor}
 .kopfzeile{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1.5rem 2rem;margin-bottom:clamp(2rem,5vw,3.5rem)}
 .kopfzeile h2{margin-top:1rem;max-width:22ch}
